@@ -14,6 +14,7 @@ fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
 | [`kicad/kispaneles.pdf`](kicad/kispaneles.pdf) | **kapcsolási rajz** PDF-ben: blokkvázlat + 12 lap (lásd lent) |
 | `kicad/` | ugyanez KiCad 9 projektként (`kispaneles.kicad_pro`, a lapok `.kicad_sch`, a szimbólumok `kispaneles.kicad_sym`) |
 | [`kepek/proxis_kispaneles_elolap.jpg`](kepek/proxis_kispaneles_elolap.jpg) | a **proxis** panel előlapja, pixelre ugyanabban a helyzetben, mint a rajz előlapi fotója: rajta a kispanel és a gyárilag beültetett proxi-alkatrészek |
+| [`lakastelefon/`](lakastelefon/) | a **lakástelefon** (digitális lakáskészülék) kapcsolási rajza két változatban, PDF-ben és KiCadben, plusz két átalakítás (128-as lakás, csengőhang halkítása) |
 
 ## Megnyitás
 
@@ -38,6 +39,14 @@ relék. A lapon belül vezeték köt, a lapok között globális címke (mellett
 kijelző lapon a szegmenssínek keresztezésében a pont jelent kötést. A BAV99-ek két külön diódaként
 szerepelnek (`D401A`, `D401B`), és megmaradtak a betűs nevek (LKDEL, MIC stb.), ezért KiCadben
 **ne futtasd az Annotate-et**, mert átnevezné őket.
+
+## Lakástelefon
+
+A Codefon digitális lakáskészülék (PIC12F508 + 4051) kapcsolási rajza a
+[`lakastelefon/`](lakastelefon/) mappában van: a valódi panelről fotók és mérések alapján
+rajzolt változat ([PDF](lakastelefon/lakastelefon_foto_alapjan.pdf)), a neten keringő gyári
+rajz újrarajzolva ([PDF](lakastelefon/lakastelefon_rajz_alapjan.pdf)), a kettő eltérései, és két
+átalakítás. A rajzok kézzel készültek, a két rajz netlistájának összevetése AI-val (Claude).
 
 ## Fontos tudnivalók
 
