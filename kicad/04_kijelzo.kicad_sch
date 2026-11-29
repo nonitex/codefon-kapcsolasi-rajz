@@ -1,0 +1,3075 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1f9a84c6-eecb-5ac9-882c-610b655d269e")
+	(paper "A4")
+	(title_block
+		(title "Codefon kispaneles főpanel – Kijelző")
+		(date "2026-11-29")
+		(rev "1")
+		(company "Codefon visszafejtés")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_11_28-23-52-48.json + Codefon-kispaneles_2026_11_29-01-24-22.json")
+		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
+		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
+	(lib_symbols
+		(symbol "kispaneles:+5VDC"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "+5VDC"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Tápszimbólum: +5VDC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "+5VDC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "+5VDC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "+5VDC"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:Q_PNP_BEC"
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "Q_PNP_BEC"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "PNP transistor, base/emitter/collector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Device" "PNP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "Q_PNP_BEC_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 0.635 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 1.905)
+						(xy 0.635 -1.905))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 0.635)
+						(xy 2.54 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 -0.635)
+						(xy 2.54 -2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.286 -1.778)
+						(xy 1.778 -2.286)
+						(xy 1.27 -1.27)
+						(xy 2.286 -1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline))))
+			(symbol "Q_PNP_BEC_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:R"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:SA52-11EWA"
+			(pin_names
+				(offset 0.762))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "DS"
+				(at -5.08 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "SA52-11EWA"
+				(at -5.08 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "SA52-11EWA_0_1"
+				(rectangle
+					(start -5.08 10.16)
+					(end 5.08 -10.16)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background))))
+			(symbol "SA52-11EWA_1_1"
+				(pin passive line
+					(at -7.62 7.62 0)
+					(length 2.54)
+					(name "a"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "b"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "c"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "d"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "e"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "f"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(name "g"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -7.62 -10.16 0)
+					(length 2.54)
+					(name "dp"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 2.54)
+					(name "CA"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "CA"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27))))))))
+	(text "DS301–DS304 közös anódos 7 szegmenses kijelző (egyesek … ezresek). Q301–Q304 számjegy-meghajtók (U302 Q5–Q8), R311–R318 szegmens-ellenállások (U301 Q1–Q8).\n(Designatorok: DS, Q30x, R30x, R31x. Proxi nélküli kispanelesről visszafejtve; a csak proxison beültetett alkatrészek Beültetés mezője „proxis”.)"
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left top))
+		(uuid "9cf4e96d-1045-59cb-a0e6-3ed9260bf1cd"))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 15.24 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4374f942-d5ef-5490-ad25-b5e3d8319b71")
+		(property "Reference" "R314"
+			(at 17.78 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "330"
+			(at 17.78 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 15.24 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 15.24 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens a (U301 Q4)"
+			(at 15.24 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 15.24 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "7b3f7148-21a6-50cb-89fa-d3a8e585ec5b"))
+		(pin "2"
+			(uuid "b88bbf2a-27cb-57ed-82da-6bcda3314f2e"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R314")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 25.4 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "92b73c81-e9fc-561a-b3d8-4068a938f3f9")
+		(property "Reference" "R313"
+			(at 27.94 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "330"
+			(at 27.94 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens b (U301 Q3)"
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 25.4 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "11ffecc1-75b6-5273-8ef9-3e8ed87df28c"))
+		(pin "2"
+			(uuid "d4fad16c-912b-5481-97c2-11fd65db5c73"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R313")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 35.56 101.6 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "94231c71-aa08-58e3-ac93-bcd906c78f2e")
+		(property "Reference" "R318"
+			(at 38.1 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "330"
+			(at 38.1 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 35.56 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 35.56 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens c (U301 Q8)"
+			(at 35.56 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 35.56 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 35.56 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "16610ef7-9aee-5c47-b0bb-727f578763e5"))
+		(pin "2"
+			(uuid "974e7622-af06-5ba0-8dc9-c217e8a6bc4a"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R318")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 45.72 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fd8a2a63-990f-5a57-bcdf-d6d2ad084da2")
+		(property "Reference" "R312"
+			(at 48.26 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "330"
+			(at 48.26 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 45.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 45.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens d (U301 Q2)"
+			(at 45.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 45.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 45.72 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "8e55c8b0-fc42-53b8-845e-37283229e9cf"))
+		(pin "2"
+			(uuid "bb66f347-1d11-5b6c-806e-e7cc298b2ae4"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R312")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 55.88 101.6 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "94b5ff04-8c54-5907-9e76-bd16a6322f3a")
+		(property "Reference" "R317"
+			(at 58.42 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "330"
+			(at 58.42 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 55.88 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 55.88 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens e (U301 Q7)"
+			(at 55.88 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 55.88 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 55.88 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "3fa4d90e-43ac-5549-8f00-39205d38ebf1"))
+		(pin "2"
+			(uuid "f349b42c-4ef6-5e7c-9bf2-cbbcd81e2a53"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R317")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 66.04 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c054935b-0d55-5e4d-a324-3ce6631bec13")
+		(property "Reference" "R311"
+			(at 68.58 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "330"
+			(at 68.58 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 66.04 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 66.04 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens f (U301 Q1)"
+			(at 66.04 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 66.04 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 66.04 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "9bbde284-5665-5920-8912-36053cab4028"))
+		(pin "2"
+			(uuid "4f77cde6-4a69-51c2-92f9-6f71490341f2"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R311")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 76.2 101.6 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9cb485d-4925-52b1-ba1b-34267c82da2b")
+		(property "Reference" "R316"
+			(at 78.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "330"
+			(at 78.74 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 76.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 76.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens g (U301 Q6)"
+			(at 76.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 76.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 76.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "f018c190-2f1d-5548-8f38-5acdba2cd48c"))
+		(pin "2"
+			(uuid "25c54b89-446b-5c83-9399-831a1aa84e7f"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R316")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 86.36 101.6 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "21965c66-e5ce-5373-ba3d-ec2188ae98ad")
+		(property "Reference" "R315"
+			(at 88.9 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "330"
+			(at 88.9 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 86.36 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 86.36 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "szegmens pont (U301 Q5)"
+			(at 86.36 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "331"
+			(at 86.36 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 86.36 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "32234968-b5b6-5b44-8cd9-99fb44d5793e"))
+		(pin "2"
+			(uuid "df702f85-59e8-56cf-a7db-f631e1151799"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R315")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:SA52-11EWA")
+		(at 116.84 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a945f038-b59a-541b-88e6-33d83474dfda")
+		(property "Reference" "DS304"
+			(at 119.38 87.63 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "SA52-11EWA"
+			(at 119.38 90.17 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 116.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 116.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "kijelző, ezresek (közös anód: Q304); lábszámozás az adatlap szerint (szegmenskigyújtással ellenőrizve)"
+			(at 116.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "SA52-11EWA"
+			(at 116.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 116.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "rajzolva: DISP4"
+			(at 116.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "7"
+			(uuid "478239b7-4f0f-5abe-8b74-5187f2b9ccd4"))
+		(pin "6"
+			(uuid "a4102cc2-c978-5ebf-8db9-47f4b18f6765"))
+		(pin "4"
+			(uuid "5b961a60-5c56-5244-9209-8eaf636e8153"))
+		(pin "2"
+			(uuid "225df144-c49b-5fd6-8949-b55dddd4dcde"))
+		(pin "1"
+			(uuid "eba3fefc-39d8-564b-9c75-a3bee74cc4aa"))
+		(pin "9"
+			(uuid "19cd5374-0948-5a3c-a368-f16d96bcf99b"))
+		(pin "10"
+			(uuid "e265b337-b24d-5061-97ea-1a97501ff8d7"))
+		(pin "5"
+			(uuid "52d6dba3-f53f-5c2a-8f93-2df8d95872e1"))
+		(pin "3"
+			(uuid "3af4d6fd-df4b-53a1-bb0b-81447ae0377e"))
+		(pin "8"
+			(uuid "5ab24ce6-1b11-5cb4-9323-c767677bbfab"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "DS304")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Q_PNP_BEC")
+		(at 106.68 81.28 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "37276ba9-87ec-5c4f-9678-66e115aea298")
+		(property "Reference" "Q304"
+			(at 111.76 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BC856B"
+			(at 111.76 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 106.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 106.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "számjegy: ezresek (közös anód)"
+			(at 106.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BC856B"
+			(at 106.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 106.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "5d59dcbf-50c4-5050-a21c-45bb2ac29995"))
+		(pin "3"
+			(uuid "d3d046f1-123b-53d5-b030-846a0ee77471"))
+		(pin "2"
+			(uuid "eb1a352c-0e19-510c-9800-8f02979e3c09"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "Q304")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 99.06 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5217d4ee-1222-53a3-bcdc-fd823b29bb84")
+		(property "Reference" "R304"
+			(at 96.52 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "2.7k"
+			(at 96.52 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 99.06 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 99.06 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U302 Q8 → Q304"
+			(at 99.06 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "272"
+			(at 99.06 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 99.06 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "b95ad24a-ec5b-5016-b923-47f9ab2d38de"))
+		(pin "2"
+			(uuid "6c041787-bed4-551a-a846-d8be278a9bb6"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R304")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:SA52-11EWA")
+		(at 160.02 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f9f8d3d8-c77d-5223-812b-b462b83b7ccd")
+		(property "Reference" "DS303"
+			(at 162.56 87.63 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "SA52-11EWA"
+			(at 162.56 90.17 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 160.02 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 160.02 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "kijelző, százasok (közös anód: Q303); lábszámozás az adatlap szerint (szegmenskigyújtással ellenőrizve)"
+			(at 160.02 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "SA52-11EWA"
+			(at 160.02 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 160.02 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "rajzolva: DISP3"
+			(at 160.02 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "7"
+			(uuid "e221785d-36d6-5089-9f29-f6393fafbd21"))
+		(pin "6"
+			(uuid "9eeba793-32b3-520a-a889-161a3d57d27a"))
+		(pin "4"
+			(uuid "5ec23f69-dde0-5d24-a9f0-6da35c6db4c1"))
+		(pin "2"
+			(uuid "85471be9-31e6-592e-938c-50b3dcfbd3f5"))
+		(pin "1"
+			(uuid "8b0fbfe9-5336-5acc-b0eb-12197d5c0013"))
+		(pin "9"
+			(uuid "a11d19e0-cf4d-563c-ab45-068534194c27"))
+		(pin "10"
+			(uuid "3e2f6cb7-ab60-5011-a3fa-383f84e1e63e"))
+		(pin "5"
+			(uuid "327bc2ef-b515-51cd-9fd3-4cc314001282"))
+		(pin "3"
+			(uuid "2875672a-d863-572e-a96a-13dce8a6137c"))
+		(pin "8"
+			(uuid "d0ae2bfe-ba13-50d9-87cb-ed93b3b9d341"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "DS303")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Q_PNP_BEC")
+		(at 152.4 81.28 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0d41328-0ce8-50ff-81a3-7da339650507")
+		(property "Reference" "Q303"
+			(at 157.48 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BC856B"
+			(at 157.48 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 152.4 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 152.4 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "számjegy: százasok (közös anód)"
+			(at 152.4 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BC856B"
+			(at 152.4 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 152.4 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "8b5f2ca6-1364-5367-9443-e76a8fbac5a9"))
+		(pin "3"
+			(uuid "cf7bac68-2a40-50b6-a540-7093da665a5f"))
+		(pin "2"
+			(uuid "be408d7e-b3be-557a-9f4b-732447a10700"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "Q303")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 144.78 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1479d81-c572-56e0-bebf-4610b2800edd")
+		(property "Reference" "R303"
+			(at 142.24 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "2.7k"
+			(at 142.24 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 144.78 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 144.78 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U302 Q7 → Q303"
+			(at 144.78 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "272"
+			(at 144.78 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 144.78 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "237b5bb8-4f1d-5ec6-be1c-ecb72f4388cd"))
+		(pin "2"
+			(uuid "8b9f5fe3-c90d-5f92-83ef-878c94e90a3d"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R303")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:SA52-11EWA")
+		(at 203.2 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "22e5bc61-061f-5126-91ae-efeb4f1d73a4")
+		(property "Reference" "DS302"
+			(at 205.74 87.63 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "SA52-11EWA"
+			(at 205.74 90.17 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 203.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 203.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "kijelző, tízesek (közös anód: Q302); lábszámozás az adatlap szerint (szegmenskigyújtással ellenőrizve)"
+			(at 203.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "SA52-11EWA"
+			(at 203.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 203.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "rajzolva: DISP2"
+			(at 203.2 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "7"
+			(uuid "f8b317e3-d057-5c23-9bd8-acf2714b3004"))
+		(pin "6"
+			(uuid "05f0cec6-003f-5312-b8bf-b938c7476e81"))
+		(pin "4"
+			(uuid "815e9a89-72ed-5207-8767-d1d7f8f0d0b1"))
+		(pin "2"
+			(uuid "ab6fa432-ab1b-58d3-afd3-83418bff68bb"))
+		(pin "1"
+			(uuid "d23d6a5c-5af5-5eb1-8634-844c8a7587dc"))
+		(pin "9"
+			(uuid "0f81baab-a3fb-53dd-bca3-816a0ddead7e"))
+		(pin "10"
+			(uuid "d1c6988e-200c-5b0c-bb25-25b2dd38692f"))
+		(pin "5"
+			(uuid "675b2eab-b010-5acb-a05c-c58f61d07388"))
+		(pin "3"
+			(uuid "8c3094f3-e285-5a3e-87b0-3518205ec47f"))
+		(pin "8"
+			(uuid "f9912970-a9d6-53f0-8ad3-53e93f202df2"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "DS302")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Q_PNP_BEC")
+		(at 195.58 81.28 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d68eea7c-f17d-55fe-aed3-f9fa025680de")
+		(property "Reference" "Q302"
+			(at 200.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BC856B"
+			(at 200.66 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 195.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 195.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "számjegy: tízesek (közös anód)"
+			(at 195.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BC856B"
+			(at 195.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 195.58 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "a98bb816-38e8-5549-acd6-82b452ecdf4c"))
+		(pin "3"
+			(uuid "dc573bb7-71fa-5e65-b1fd-912950213bf9"))
+		(pin "2"
+			(uuid "3d5dd464-1ffa-58f0-bd4e-4b4e8a57c3da"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "Q302")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 187.96 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c46c924e-bfe5-5a1b-bb74-543d02b47b91")
+		(property "Reference" "R302"
+			(at 185.42 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "2.7k"
+			(at 185.42 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 187.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 187.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U302 Q6 → Q302"
+			(at 187.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "272"
+			(at 187.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 187.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "acb6ef42-46a7-531b-b3ae-ddedf7a6394d"))
+		(pin "2"
+			(uuid "9ec646dc-fc95-537b-8c08-f358c29b1c1c"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R302")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:SA52-11EWA")
+		(at 246.38 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86231000-ab1f-54c7-b5b6-b928e31b753f")
+		(property "Reference" "DS301"
+			(at 248.92 87.63 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "SA52-11EWA"
+			(at 248.92 90.17 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "kijelző, egyesek (közös anód: Q301); lábszámozás az adatlap szerint (szegmenskigyújtással ellenőrizve)"
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "SA52-11EWA"
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "rajzolva: DISP1"
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "7"
+			(uuid "811c3799-276a-53ff-8f9a-13cd81acde44"))
+		(pin "6"
+			(uuid "d5c39cd4-47c0-552b-9c76-43db19d2e084"))
+		(pin "4"
+			(uuid "ce31178d-b443-5424-9b6a-60dc4b74fd2c"))
+		(pin "2"
+			(uuid "ffb13496-f144-5f6b-8ec2-0c306ec61ded"))
+		(pin "1"
+			(uuid "4a1c6303-9283-5287-b4b0-04d3465a6189"))
+		(pin "9"
+			(uuid "1eb32f29-f8af-56df-ae4b-a40b6282f80e"))
+		(pin "10"
+			(uuid "ee1f17a2-9725-5989-8edf-5c66a5373141"))
+		(pin "5"
+			(uuid "df266c7c-d180-5d1c-a007-e13e47f21e03"))
+		(pin "3"
+			(uuid "4ec8c2c5-5d90-5674-9283-b92b71144d22"))
+		(pin "8"
+			(uuid "e8fbd41b-2aa4-511b-934b-f87a9e5b64d6"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "DS301")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Q_PNP_BEC")
+		(at 238.76 81.28 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ad47ea1b-2c7a-5e70-91ca-0be561948d9f")
+		(property "Reference" "Q301"
+			(at 243.84 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BC856B"
+			(at 243.84 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 238.76 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 238.76 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "számjegy: egyesek (közös anód)"
+			(at 238.76 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BC856B"
+			(at 238.76 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 238.76 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "edc6f73a-8f19-55aa-b229-964fabea7d5e"))
+		(pin "3"
+			(uuid "1e78fec0-e12a-572a-b20c-5ea8715be26d"))
+		(pin "2"
+			(uuid "1278691f-f7a2-59b8-ae33-90901f781ec1"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "Q301")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 231.14 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fdd805c3-8cea-5e51-b754-f08e0ab4e760")
+		(property "Reference" "R301"
+			(at 228.6 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "2.7k"
+			(at 228.6 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 231.14 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 231.14 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U302 Q5 → Q301"
+			(at 231.14 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "272"
+			(at 231.14 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 231.14 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "2b2757ce-1fce-515f-8464-f3d8eef627f2"))
+		(pin "2"
+			(uuid "d66b811c-7abb-5313-bd42-a31046166b2e"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "R301")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:+5VDC")
+		(at 109.22 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66a7bc0f-7c27-580d-a3b6-f1a3f3a7938f")
+		(property "Reference" "#PWR0071"
+			(at 109.22 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+5VDC"
+			(at 109.22 70.104 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 109.22 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 109.22 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "47f92338-37ad-5a56-b417-5200d01d4ef5"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "#PWR0071")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:+5VDC")
+		(at 154.94 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ae3b2f2-98f7-579a-a095-6317b8dbfd10")
+		(property "Reference" "#PWR0072"
+			(at 154.94 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+5VDC"
+			(at 154.94 70.104 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 154.94 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 154.94 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "41c9ec52-7b16-51e4-8cfc-92eb9d4e253d"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "#PWR0072")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:+5VDC")
+		(at 198.12 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4fda172c-38b7-53c5-9706-c54136e040b2")
+		(property "Reference" "#PWR0073"
+			(at 198.12 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+5VDC"
+			(at 198.12 70.104 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 198.12 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 198.12 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "31c2bdf0-5fe3-5a38-a120-b59aeb1d25f1"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "#PWR0073")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:+5VDC")
+		(at 241.3 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "85776253-97bc-5fd2-aea2-728bed50b1c1")
+		(property "Reference" "#PWR0074"
+			(at 241.3 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+5VDC"
+			(at 241.3 70.104 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 241.3 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 241.3 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "2d04ab10-bca4-5602-bf7a-049e73beb1ae"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/ac8bc40a-9d15-5829-a528-7d0b32ca4bbe"
+					(reference "#PWR0074")
+					(unit 1)))))
+	(global_label "U301_Q4"
+		(shape passive)
+		(at 15.24 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "eafb2946-2da9-54ee-9186-00a5ec4c8dc8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.24 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q3"
+		(shape passive)
+		(at 25.4 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "b07ee8a3-e395-55f0-87d8-41cc9e8c4449")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 25.4 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q8"
+		(shape passive)
+		(at 35.56 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "aa22e7fa-1588-5615-a2a2-008f5c75f791")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 35.56 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q2"
+		(shape passive)
+		(at 45.72 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "913b5b5a-943e-5dc3-afbc-1db3dbc4128a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q7"
+		(shape passive)
+		(at 55.88 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "4b340cf5-f3d6-5971-8fa0-442489168325")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.88 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q1"
+		(shape passive)
+		(at 66.04 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "1a088249-ec27-5073-afef-b293f6ab8df9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q6"
+		(shape passive)
+		(at 76.2 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "656f3b00-4411-54a7-91e2-b7386a8dabd1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U301_Q5"
+		(shape passive)
+		(at 86.36 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "f70ee151-c56d-596c-8e62-d189f17eb4fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.36 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U302_Q8"
+		(shape passive)
+		(at 99.06 66.04 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "83db28ec-e1ca-5b63-9700-c1963e078e6a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U302_Q7"
+		(shape passive)
+		(at 144.78 66.04 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "b39ef653-08ae-56f9-8611-62850afcf0a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U302_Q6"
+		(shape passive)
+		(at 187.96 66.04 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "ffc12df1-5c3d-58fb-a066-c7ce0d8e8d8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 187.96 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "U302_Q5"
+		(shape passive)
+		(at 231.14 66.04 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "18b6c4b8-ad93-5692-883d-aad956959285")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(no_connect
+		(at 111.76 93.98)
+		(uuid "ad3b3dc1-9064-5d5d-9123-cb085f381f05"))
+	(no_connect
+		(at 152.4 93.98)
+		(uuid "38cf1715-0e40-5c42-8dc6-9cf324a1c1e4"))
+	(no_connect
+		(at 195.58 93.98)
+		(uuid "8e5dfcbe-3252-51cb-b33b-3e858742b3e7"))
+	(no_connect
+		(at 238.76 93.98)
+		(uuid "2536699f-8cea-5240-8326-80acb8265ad9"))
+	(text "Szegmensek: a … dp (közös a négy kijelzőn); balról jobbra ezresek … egyesek."
+		(exclude_from_sim no)
+		(at 15.24 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "2d08ce47-abab-5b79-80bf-b1f2a0ac515b"))
+	(wire
+		(pts
+			(xy 15.24 95.25)
+			(xy 15.24 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8d4b7a8d-6998-5b45-acc9-98bb578a392c"))
+	(wire
+		(pts
+			(xy 15.24 105.41)
+			(xy 15.24 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b3015598-756a-590c-a62b-d526cd202791"))
+	(wire
+		(pts
+			(xy 15.24 116.84)
+			(xy 109.22 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1d06ef77-64a6-5919-ad80-f77649a34382"))
+	(wire
+		(pts
+			(xy 25.4 95.25)
+			(xy 25.4 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "36aeb836-9227-536a-8375-dadca316e79e"))
+	(wire
+		(pts
+			(xy 25.4 105.41)
+			(xy 25.4 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f676bbda-48c8-5869-8dd2-f9aafc01d03b"))
+	(wire
+		(pts
+			(xy 25.4 119.38)
+			(xy 111.76 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "df223ce2-2bb2-5b86-98d0-5c80ab510569"))
+	(wire
+		(pts
+			(xy 35.56 95.25)
+			(xy 35.56 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "42aba8c3-8753-5748-9abc-bd6d545da990"))
+	(wire
+		(pts
+			(xy 35.56 105.41)
+			(xy 35.56 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c0a590b5-23c0-5ebb-9cc5-4de3ea383dbc"))
+	(wire
+		(pts
+			(xy 35.56 121.92)
+			(xy 114.3 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "94f4a32d-06f3-5c6f-a0e7-8ee89a0448fb"))
+	(wire
+		(pts
+			(xy 45.72 95.25)
+			(xy 45.72 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8bbb7b5d-d786-53a6-b1e6-d5f991e7a1c6"))
+	(wire
+		(pts
+			(xy 45.72 105.41)
+			(xy 45.72 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4ee843cb-63f0-543d-9bd5-6847a0bcc8f2"))
+	(wire
+		(pts
+			(xy 45.72 124.46)
+			(xy 116.84 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d16a10d8-e55c-5eb9-87c5-0df3778c8b8c"))
+	(wire
+		(pts
+			(xy 55.88 95.25)
+			(xy 55.88 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2e55a191-3044-5f6d-b6c1-e85808e811a6"))
+	(wire
+		(pts
+			(xy 55.88 105.41)
+			(xy 55.88 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c6903d79-d186-5112-ac8f-7a59c33e5807"))
+	(wire
+		(pts
+			(xy 55.88 127)
+			(xy 119.38 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c317ef11-7ad7-5475-b5e6-6f78d60ae8a4"))
+	(wire
+		(pts
+			(xy 66.04 95.25)
+			(xy 66.04 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fc491971-a205-5433-ba54-8472b188bb46"))
+	(wire
+		(pts
+			(xy 66.04 105.41)
+			(xy 66.04 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "774472f0-d240-5079-9a68-286963621999"))
+	(wire
+		(pts
+			(xy 66.04 129.54)
+			(xy 121.92 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4eb3cd59-d70f-5526-8e7b-08549ba3bf19"))
+	(wire
+		(pts
+			(xy 76.2 95.25)
+			(xy 76.2 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "318eedb5-5768-51d6-8bc6-ae35c0261c7b"))
+	(wire
+		(pts
+			(xy 76.2 105.41)
+			(xy 76.2 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "507dc57d-96b7-51fe-9bd1-6455c15f58ee"))
+	(wire
+		(pts
+			(xy 76.2 132.08)
+			(xy 124.46 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "553037f5-be8e-5d74-b21b-a8c4c0ee3faa"))
+	(wire
+		(pts
+			(xy 86.36 95.25)
+			(xy 86.36 97.79))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "17463dc3-d46b-574f-a54c-3a628000d617"))
+	(wire
+		(pts
+			(xy 86.36 105.41)
+			(xy 86.36 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "28afd24b-71e9-5fa2-9e69-4bc4a6c45a77"))
+	(wire
+		(pts
+			(xy 86.36 134.62)
+			(xy 127 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e28ade33-803e-5f73-8dc5-ffad7748957b"))
+	(wire
+		(pts
+			(xy 99.06 66.04)
+			(xy 99.06 68.58))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6541c609-c724-5959-b40d-0efa64ec667d"))
+	(wire
+		(pts
+			(xy 99.06 76.2)
+			(xy 99.06 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b801a900-e97b-57cf-bf37-58ba5c072db1"))
+	(wire
+		(pts
+			(xy 99.06 81.28)
+			(xy 101.6 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5cc9eeea-456d-5a0b-a3d1-b957b7cbedb8"))
+	(wire
+		(pts
+			(xy 109.22 73.66)
+			(xy 109.22 76.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0a438d59-3e26-52c2-bc5c-52c96fc82a7b"))
+	(wire
+		(pts
+			(xy 109.22 86.36)
+			(xy 109.22 93.98))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "00c414f6-7d4d-565d-9cf3-a87c77caa693"))
+	(wire
+		(pts
+			(xy 109.22 109.22)
+			(xy 109.22 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4580e51d-fdb8-5703-a6e0-48f48e2c7a26"))
+	(wire
+		(pts
+			(xy 109.22 116.84)
+			(xy 152.4 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b7739efa-0891-55f9-92ce-fb0483563fe1"))
+	(wire
+		(pts
+			(xy 111.76 109.22)
+			(xy 111.76 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "55bc25d6-609b-51b6-8fa2-94842c3708ad"))
+	(wire
+		(pts
+			(xy 111.76 119.38)
+			(xy 154.94 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "450d7d4e-9ebb-588f-948c-27750299b922"))
+	(wire
+		(pts
+			(xy 114.3 109.22)
+			(xy 114.3 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c94d5bf5-9dbf-5a5a-9699-a560f7d59078"))
+	(wire
+		(pts
+			(xy 114.3 121.92)
+			(xy 157.48 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8265bc0b-5a18-5c9b-9a29-3cf0fd4a7be8"))
+	(wire
+		(pts
+			(xy 116.84 109.22)
+			(xy 116.84 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a9ff27a9-563b-57c7-a40f-b23061aad22a"))
+	(wire
+		(pts
+			(xy 116.84 124.46)
+			(xy 160.02 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6d77b2f1-a0d4-582f-aa51-c1f0db335ef2"))
+	(wire
+		(pts
+			(xy 119.38 109.22)
+			(xy 119.38 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a938f1ea-d8dc-5e5d-99c5-aecbb88680f2"))
+	(wire
+		(pts
+			(xy 119.38 127)
+			(xy 162.56 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5fc93865-0504-56a6-afbe-2b0b7991daf4"))
+	(wire
+		(pts
+			(xy 121.92 109.22)
+			(xy 121.92 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "59980014-f809-530b-b86a-c39d6867c655"))
+	(wire
+		(pts
+			(xy 121.92 129.54)
+			(xy 165.1 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8f96b407-ba29-5acb-992f-c2e95d9fec9f"))
+	(wire
+		(pts
+			(xy 124.46 109.22)
+			(xy 124.46 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "11bcf6c8-5dd0-5853-a923-76bc0ebeb018"))
+	(wire
+		(pts
+			(xy 124.46 132.08)
+			(xy 167.64 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "05872503-7708-5306-ba58-ecd17c565f3e"))
+	(wire
+		(pts
+			(xy 127 109.22)
+			(xy 127 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d831d919-3818-5c73-a47d-31d793fb482b"))
+	(wire
+		(pts
+			(xy 127 134.62)
+			(xy 170.18 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ff934ef0-465e-5843-974c-1b3fd697f50a"))
+	(wire
+		(pts
+			(xy 144.78 66.04)
+			(xy 144.78 68.58))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "70b67a60-1830-5c6b-8dbe-2b9c02c40450"))
+	(wire
+		(pts
+			(xy 144.78 76.2)
+			(xy 144.78 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2a361c08-04f1-52a0-9785-2dee3b0c59df"))
+	(wire
+		(pts
+			(xy 144.78 81.28)
+			(xy 147.32 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "00ff7b00-4fd5-5547-bfc5-6272e8743f8e"))
+	(wire
+		(pts
+			(xy 152.4 109.22)
+			(xy 152.4 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "55bf6915-8c5f-5af7-8ef7-f920f74e09d6"))
+	(wire
+		(pts
+			(xy 152.4 116.84)
+			(xy 195.58 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ddff7528-c9e4-5f8c-98a2-f0fc247bfe2b"))
+	(wire
+		(pts
+			(xy 154.94 73.66)
+			(xy 154.94 76.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2e8dc747-9d5c-5767-a0fb-28923a34368b"))
+	(wire
+		(pts
+			(xy 154.94 86.36)
+			(xy 154.94 93.98))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b2f1a31a-8521-5a45-b0f7-d76324e227b1"))
+	(wire
+		(pts
+			(xy 154.94 109.22)
+			(xy 154.94 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "849903a0-d294-5399-a414-f3d9838fa7c0"))
+	(wire
+		(pts
+			(xy 154.94 119.38)
+			(xy 198.12 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0ab82165-b073-5285-a0b7-6e9a6a7c626e"))
+	(wire
+		(pts
+			(xy 157.48 109.22)
+			(xy 157.48 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4f14d300-88b7-518d-97e3-30b04d8aab4d"))
+	(wire
+		(pts
+			(xy 157.48 121.92)
+			(xy 200.66 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "bc662b09-5eb1-5d6f-9f86-94ce0c6d1176"))
+	(wire
+		(pts
+			(xy 160.02 109.22)
+			(xy 160.02 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "114359fa-c977-531c-9aac-0d721b724e53"))
+	(wire
+		(pts
+			(xy 160.02 124.46)
+			(xy 203.2 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "239240be-bac1-5bd4-8c2b-0c0051d5dd47"))
+	(wire
+		(pts
+			(xy 162.56 109.22)
+			(xy 162.56 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "feb6fbe4-4704-5f4d-9c82-8831a80fc105"))
+	(wire
+		(pts
+			(xy 162.56 127)
+			(xy 205.74 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4a0621db-1e19-5d82-9bf6-0168b0c0e832"))
+	(wire
+		(pts
+			(xy 165.1 109.22)
+			(xy 165.1 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "75de0999-51e1-5499-b667-bf2be28ba776"))
+	(wire
+		(pts
+			(xy 165.1 129.54)
+			(xy 208.28 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f76851f0-798d-5b3c-8775-e5dc7dcb083b"))
+	(wire
+		(pts
+			(xy 167.64 109.22)
+			(xy 167.64 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a5b358e7-80aa-52e5-ab1e-2104b1abf7e0"))
+	(wire
+		(pts
+			(xy 167.64 132.08)
+			(xy 210.82 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fea36f4f-d952-5c2e-aa20-29e723549b6a"))
+	(wire
+		(pts
+			(xy 170.18 109.22)
+			(xy 170.18 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8afae171-587f-5b34-91f2-f645244d6834"))
+	(wire
+		(pts
+			(xy 170.18 134.62)
+			(xy 213.36 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "05fdf5bc-7d8c-5497-bc54-ae76bb9aee54"))
+	(wire
+		(pts
+			(xy 187.96 66.04)
+			(xy 187.96 68.58))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5595ce15-91fc-55fb-840f-a5cc2b8e68b3"))
+	(wire
+		(pts
+			(xy 187.96 76.2)
+			(xy 187.96 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a813c0e1-3e52-5288-b468-757ad8090412"))
+	(wire
+		(pts
+			(xy 187.96 81.28)
+			(xy 190.5 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fbff64c5-2e77-526a-be7f-bb06f66e2718"))
+	(wire
+		(pts
+			(xy 195.58 109.22)
+			(xy 195.58 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7b2d8148-d6f0-5d39-ba8f-3cbca11b2513"))
+	(wire
+		(pts
+			(xy 195.58 116.84)
+			(xy 238.76 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2b654566-debd-536a-8d99-a0d311374406"))
+	(wire
+		(pts
+			(xy 198.12 73.66)
+			(xy 198.12 76.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5f9e8087-b2eb-5930-8918-213de18076a2"))
+	(wire
+		(pts
+			(xy 198.12 86.36)
+			(xy 198.12 93.98))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "328c86bb-bdd9-5a83-9c6c-3fe1dd1cfa59"))
+	(wire
+		(pts
+			(xy 198.12 109.22)
+			(xy 198.12 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6fbd6b6c-3ccf-5ee8-b6c8-ee388a50a2f2"))
+	(wire
+		(pts
+			(xy 198.12 119.38)
+			(xy 241.3 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fa76bab1-6b34-50c2-8cf5-482fcafbf020"))
+	(wire
+		(pts
+			(xy 200.66 109.22)
+			(xy 200.66 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ecf17a80-c32c-5e22-845b-8d19c7f12d12"))
+	(wire
+		(pts
+			(xy 200.66 121.92)
+			(xy 243.84 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1ca3a0c9-c86b-5e39-a27f-6086fb614509"))
+	(wire
+		(pts
+			(xy 203.2 109.22)
+			(xy 203.2 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3bdcfffc-bd68-5aaa-9571-0e138b0fff7f"))
+	(wire
+		(pts
+			(xy 203.2 124.46)
+			(xy 246.38 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4f4c965e-a513-5baa-b0a6-47c6e4edce93"))
+	(wire
+		(pts
+			(xy 205.74 109.22)
+			(xy 205.74 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7fee2e1a-412f-55c3-ae7b-08cf72c1c079"))
+	(wire
+		(pts
+			(xy 205.74 127)
+			(xy 248.92 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "93d050d6-9066-54d3-b0ae-2ab3473e61e0"))
+	(wire
+		(pts
+			(xy 208.28 109.22)
+			(xy 208.28 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d92c00ff-7dba-593c-9275-ee401f9d6419"))
+	(wire
+		(pts
+			(xy 208.28 129.54)
+			(xy 251.46 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "33636c3e-db65-55f7-9ea8-5cab4781ec04"))
+	(wire
+		(pts
+			(xy 210.82 109.22)
+			(xy 210.82 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7ca13e3a-4c6f-56e4-a2d5-d6d756406927"))
+	(wire
+		(pts
+			(xy 210.82 132.08)
+			(xy 254 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "585042c6-2a8f-5f78-8304-ab81cb4e1612"))
+	(wire
+		(pts
+			(xy 213.36 109.22)
+			(xy 213.36 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b364f702-6673-5768-9a8d-28dda566c801"))
+	(wire
+		(pts
+			(xy 213.36 134.62)
+			(xy 256.54 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e0f08329-4ee8-55b4-ab3c-68a263543433"))
+	(wire
+		(pts
+			(xy 231.14 66.04)
+			(xy 231.14 68.58))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "06e86780-bc95-5048-a79f-02f2d8570e0c"))
+	(wire
+		(pts
+			(xy 231.14 76.2)
+			(xy 231.14 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0e80aacc-ad11-5b5f-979d-6342229a563e"))
+	(wire
+		(pts
+			(xy 231.14 81.28)
+			(xy 233.68 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "18231577-bc60-52ee-8f66-4465a668c3a1"))
+	(wire
+		(pts
+			(xy 238.76 109.22)
+			(xy 238.76 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6d7a7c74-6700-5a38-af41-b7b08d1c8463"))
+	(wire
+		(pts
+			(xy 241.3 73.66)
+			(xy 241.3 76.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "adeba3d9-357e-5f97-87a3-9190c7aa460f"))
+	(wire
+		(pts
+			(xy 241.3 86.36)
+			(xy 241.3 93.98))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "58d9168c-de3c-5a54-b921-900e1e33c21f"))
+	(wire
+		(pts
+			(xy 241.3 109.22)
+			(xy 241.3 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "477b5ec9-9ca5-5915-b607-d5cd28481fee"))
+	(wire
+		(pts
+			(xy 243.84 109.22)
+			(xy 243.84 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3d67ffe4-372d-5bb3-9753-762fc1c4e8e4"))
+	(wire
+		(pts
+			(xy 246.38 109.22)
+			(xy 246.38 124.46))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1e3871c3-16ad-557b-bad5-4520d52d4617"))
+	(wire
+		(pts
+			(xy 248.92 109.22)
+			(xy 248.92 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "062fcd76-c4c0-5f52-bb40-8651173702f7"))
+	(wire
+		(pts
+			(xy 251.46 109.22)
+			(xy 251.46 129.54))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1a45d14b-83fb-5b03-865b-004c34acdc94"))
+	(wire
+		(pts
+			(xy 254 109.22)
+			(xy 254 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ec9bc2c2-9bcf-51ec-a53e-2d6555dc0be2"))
+	(wire
+		(pts
+			(xy 256.54 109.22)
+			(xy 256.54 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b26eec9e-fd5b-5d80-9b18-c0f38f9de1a2"))
+	(junction
+		(at 109.22 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "074b454c-9d5b-534a-92c4-1fa1be69fda0"))
+	(junction
+		(at 111.76 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c194d93f-b77e-5fd9-8427-58b416963ff5"))
+	(junction
+		(at 114.3 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e22e65cd-5439-5fc1-a81d-5605c5690287"))
+	(junction
+		(at 116.84 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88e14a80-bc44-5096-aeb7-7242202d91ad"))
+	(junction
+		(at 119.38 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fe88c7e-cd76-580d-acff-0321405a1548"))
+	(junction
+		(at 121.92 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8477c624-649b-55e1-ae15-72ab8719d490"))
+	(junction
+		(at 124.46 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec3c8979-b4d0-5002-8b56-c9e7baab6cc8"))
+	(junction
+		(at 127 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a508310e-665b-5d5a-b916-a2e6b93d3b77"))
+	(junction
+		(at 152.4 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbf70661-cdc8-5cb0-945e-273bdf08274d"))
+	(junction
+		(at 154.94 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "539720d2-16d3-585d-8274-74e277a1ab6f"))
+	(junction
+		(at 157.48 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aae9c465-00ea-5631-9937-d79778fc4754"))
+	(junction
+		(at 160.02 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8ac6293-651f-5a9a-9dd1-71db90703f3e"))
+	(junction
+		(at 162.56 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb0f5c26-1e86-58b0-b6da-d5842a1513a5"))
+	(junction
+		(at 165.1 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c2f7a90-5c03-5494-8c14-d18c769db9ac"))
+	(junction
+		(at 167.64 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b02fe118-292d-527a-8b9d-4db6e0bc100f"))
+	(junction
+		(at 170.18 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7168b29c-4720-5cf2-afe8-306550a9aa31"))
+	(junction
+		(at 195.58 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fae98c13-781b-58fd-b05e-2212b1d7f3b7"))
+	(junction
+		(at 198.12 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1cee2bd-c8ce-5dc0-8756-7b998d134bd2"))
+	(junction
+		(at 200.66 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d41e366-b98b-5857-abbe-3d668eac8dd3"))
+	(junction
+		(at 203.2 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6a7a16e-38fe-5921-ab77-07cd51e8e7db"))
+	(junction
+		(at 205.74 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95c20d52-fd8f-5fc6-8a82-0504b9a5db3d"))
+	(junction
+		(at 208.28 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41d8e842-e397-5a06-9971-809ca264e5c1"))
+	(junction
+		(at 210.82 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56e0d569-96b5-57c0-bfc1-69677b06bea9"))
+	(junction
+		(at 213.36 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9a04ef6-05fc-563f-a6a1-1bb43310ac0e"))
+	(embedded_fonts no))

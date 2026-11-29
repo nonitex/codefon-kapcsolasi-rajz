@@ -1,0 +1,3964 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9f7d09dd-1fe7-5ee9-8b9e-10d8dbbc3aaf")
+	(paper "A4")
+	(title_block
+		(title "Codefon kispaneles főpanel – Hangszóró és billentyűhang")
+		(date "2026-11-29")
+		(rev "1")
+		(company "Codefon visszafejtés")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_11_28-23-52-48.json + Codefon-kispaneles_2026_11_29-01-24-22.json")
+		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
+		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
+	(lib_symbols
+		(symbol "kispaneles:+12VDC"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "+12VDC"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Tápszimbólum: +12VDC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "+12VDC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "+12VDC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "+12VDC"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:C"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0.254))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:C_Polarized"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0.254))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.778 2.286)
+						(xy -0.762 2.286))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -1.27 2.794)
+						(xy -1.27 1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline))))
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:D_21"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "D_21"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "D_21_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "D_21_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:GND"
+			(power)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Tápszimbólum: GND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:Q_NPN_BEC"
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "Q_NPN_BEC"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "NPN transistor, base/emitter/collector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "Q_NPN_BEC_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 0.635 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 1.905)
+						(xy 0.635 -1.905))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "Q_NPN_BEC_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635)
+						(xy 2.54 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 -0.635)
+						(xy 2.54 -2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.27 -1.778)
+						(xy 1.778 -1.27)
+						(xy 2.286 -2.286)
+						(xy 1.27 -1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline)))
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:Q_PNP_BEC"
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "Q_PNP_BEC"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "PNP transistor, base/emitter/collector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Device" "PNP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "Q_PNP_BEC_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 0.635 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 1.905)
+						(xy 0.635 -1.905))
+					(stroke
+						(width 0.508)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 0.635)
+						(xy 2.54 2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.635 -0.635)
+						(xy 2.54 -2.54))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.286 -1.778)
+						(xy 1.778 -2.286)
+						(xy 1.27 -1.27)
+						(xy 2.286 -1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline))))
+			(symbol "Q_PNP_BEC_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:R"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:R_Potentiometer"
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "R_Potentiometer"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Potentiometer"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "resistor variable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "R_Potentiometer_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.143 0)
+						(xy 2.286 0.508)
+						(xy 2.286 -0.508)
+						(xy 1.143 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline)))
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 1.524 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "R_Potentiometer_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:Speaker_21"
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LS"
+				(at 1.27 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify right)))
+			(property "Value" "Speaker_21"
+				(at 1.27 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify right)))
+			(property "Footprint" ""
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at -0.254 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Speaker"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "speaker sound"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "Speaker_21_0_0"
+				(rectangle
+					(start -2.54 1.27)
+					(end 1.016 -3.81)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.016 1.27)
+						(xy 3.556 3.81)
+						(xy 3.556 -6.35)
+						(xy 1.016 -3.81))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "Speaker_21_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "kispaneles:TL074"
+			(pin_names
+				(offset 0.127))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "TL074"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" ""
+				(at -1.27 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+				(at 1.27 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_keywords" "quad opamp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "TL074_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08)
+						(xy 5.08 0)
+						(xy -5.08 -5.08)
+						(xy -5.08 5.08))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(symbol "TL074_2_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08)
+						(xy 5.08 0)
+						(xy -5.08 -5.08)
+						(xy -5.08 5.08))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(symbol "TL074_3_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08)
+						(xy 5.08 0)
+						(xy -5.08 -5.08)
+						(xy -5.08 5.08))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(symbol "TL074_4_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08)
+						(xy 5.08 0)
+						(xy -5.08 -5.08)
+						(xy -5.08 5.08))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(symbol "TL074_5_1"
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no)))
+	(text "Vett hang: R711–R713 → U701/3 → U701/4 → Q721/Q722 komplementer AB végfok (D721 előfeszítés, CE721/CE722), Zobel R724/C723, VR711 hangerő, Hangszóró. Billentyűhang: RB1 → R731/C731. C724/R725 → fémház.\n(Designatorok: 71x–73x. Proxi nélküli kispanelesről visszafejtve; a csak proxison beültetett alkatrészek Beültetés mezője „proxis”.)"
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left top))
+		(uuid "ac33d80b-3620-51be-9853-543416c6c664"))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 30.48 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca91ef7f-5ee2-5421-8bcb-b12d3952de2c")
+		(property "Reference" "R711"
+			(at 30.48 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 30.48 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 30.48 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 30.48 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "Q601 → hangszóró út"
+			(at 30.48 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 30.48 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "e5312b59-0fbb-5d3c-9218-f4bfb3772d29"))
+		(pin "2"
+			(uuid "4d390b66-ae07-5647-a42f-6501fad4f4ed"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R711")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 40.64 110.49 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84c68741-7416-5020-b297-7338defeae7d")
+		(property "Reference" "C711"
+			(at 43.18 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "1000pF"
+			(at 43.18 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "aluláteresztő"
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték mért (kiforrasztva, 2026.11.28.), addig 100nF helykitöltő"
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "2ba14492-35b3-5089-8a20-c7739c7f57b5"))
+		(pin "2"
+			(uuid "fd81f194-48da-508e-9638-dc72aede0996"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C711")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 50.8 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74c647d9-bfe4-5c25-a032-b9f0c752f63a")
+		(property "Reference" "C712"
+			(at 50.8 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "100nF"
+			(at 50.8 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 50.8 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 50.8 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 50.8 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 50.8 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték mért (kiforrasztva, 2026.11.28.), addig 100nF helykitöltő"
+			(at 50.8 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "27a3939a-9bc5-526e-91ec-dc7a53af629a"))
+		(pin "2"
+			(uuid "5306eb06-f6de-59ad-8963-96ed579efa33"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C712")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 63.5 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a598693e-8b52-55c6-b970-e6f8b40dae44")
+		(property "Reference" "R712"
+			(at 63.5 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 63.5 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 63.5 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 63.5 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 63.5 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 63.5 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "02d35265-c9d3-55ba-851f-4e3b031f5c46"))
+		(pin "2"
+			(uuid "9ef7ea9a-1ae2-5b46-8e24-e51e431e895c"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R712")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 73.66 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a58205a6-ee52-5b6d-9d6f-c3b65f5d7cb8")
+		(property "Reference" "R731"
+			(at 76.2 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "470k"
+			(at 76.2 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 73.66 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 73.66 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "billentyűhang"
+			(at 73.66 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 73.66 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "b787ce2e-10a5-52e0-ac99-f4dc31bf6716"))
+		(pin "2"
+			(uuid "a9a86ae2-f539-52dd-9535-cd15fb8d6aed"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R731")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 73.66 77.47 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fc0e4b88-027c-56f2-80b8-9310f462438b")
+		(property "Reference" "C731"
+			(at 76.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "100nF?"
+			(at 76.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 73.66 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 73.66 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "billentyűhang (RB1)"
+			(at 73.66 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 73.66 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték ismeretlen, a rajzon helykitöltő; nem mért"
+			(at 73.66 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "52176ef5-bf4b-5ff6-9333-3a69b5237fa6"))
+		(pin "2"
+			(uuid "c53667c6-1325-514a-821e-424fdcc66349"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C731")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R_Potentiometer")
+		(at 73.66 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "147b974e-4afa-5cfa-8af6-a4dce426c580")
+		(property "Reference" "VR711"
+			(at 71.12 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "10k"
+			(at 71.12 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 73.66 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 73.66 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "hangerő"
+			(at 73.66 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 73.66 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "a0107941-ed53-54ba-a1a7-2247418c9378"))
+		(pin "3"
+			(uuid "5de1f86a-1c57-5917-b89c-1929dbed4c7c"))
+		(pin "2"
+			(uuid "b8c2214a-b3da-55ce-8825-2e0a334cbdba"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "VR711")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 73.66 123.19 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c42b7fbb-74fa-5abe-9356-a330fbdea76e")
+		(property "Reference" "C713"
+			(at 71.12 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "100nF?"
+			(at 71.12 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 73.66 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 73.66 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 73.66 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 73.66 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték ismeretlen, a rajzon helykitöltő; nem mért"
+			(at 73.66 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "97541b82-cae2-59f5-9bbe-4daf4c941b74"))
+		(pin "2"
+			(uuid "cd13dbfa-aaeb-5fa7-9db0-1b579ddb76d6"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C713")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 91.44 132.08 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a0e6105a-e4cd-51eb-8bdb-76d7fc797425")
+		(property "Reference" "R713"
+			(at 91.44 127 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 91.44 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 91.44 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 91.44 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "→ U701/3"
+			(at 91.44 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 91.44 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "52aee345-842d-5b02-afce-7b3cec7a1a0a"))
+		(pin "2"
+			(uuid "1b720e23-fd2f-5d37-b6cd-aa7c6a79c817"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R713")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:TL074")
+		(at 114.3 134.62 0)
+		(mirror x)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4733e036-f18e-5bf7-80a8-ee5cdeee2a99")
+		(property "Reference" "U701"
+			(at 114.3 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "TL074C"
+			(at 114.3 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 114.3 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 114.3 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "TL074: 1 mikrofon, 2 vonali vevő, 3+4 hangszóró"
+			(at 114.3 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "TL074C"
+			(at 114.3 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 114.3 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "10"
+			(uuid "6505cd28-e9c6-5b7f-aa14-2eebbfb93e21"))
+		(pin "9"
+			(uuid "e42e0a27-9ad5-55c2-9ea6-117ce7590fa2"))
+		(pin "8"
+			(uuid "f24824fc-4126-56e3-a468-91886cd06f52"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "U701")
+					(unit 3)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 114.3 121.92 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e584e505-15eb-5e52-9c50-7d66b68a8c19")
+		(property "Reference" "R714"
+			(at 114.3 119.38 270)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "20k"
+			(at 114.3 124.46 270)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 114.3 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 114.3 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U701/3 visszacsatolás"
+			(at 114.3 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 114.3 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "5df4b43b-cebb-51df-9a47-7794acddd4ec"))
+		(pin "2"
+			(uuid "4b8ee6d9-151c-552b-b4e3-1abb1a7dde3c"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R714")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 114.3 111.76 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d21db795-c8ff-5c25-8084-00440ef8689e")
+		(property "Reference" "C714"
+			(at 114.3 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "1nF?"
+			(at 114.3 114.3 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 114.3 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 114.3 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 114.3 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 114.3 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték ismeretlen, a rajzon helykitöltő; nem mért"
+			(at 114.3 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "0f889718-04ca-5198-aa85-e2cce4c1a8da"))
+		(pin "2"
+			(uuid "1a99b7d4-ce7d-545d-bb12-07cd151b68a5"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C714")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 137.16 134.62 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5e047687-10d9-5828-a4f8-99eb0e9677a8")
+		(property "Reference" "R715"
+			(at 137.16 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "10k"
+			(at 137.16 132.08 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 137.16 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 137.16 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U701/3 → U701/4"
+			(at 137.16 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 137.16 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "175bce99-06a8-512e-b5df-51484e16c953"))
+		(pin "2"
+			(uuid "e823573d-f154-5d75-8aac-a844022e8447"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R715")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:TL074")
+		(at 160.02 137.16 0)
+		(mirror x)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f7a6f75-c70a-5e78-a746-16d8fc51749e")
+		(property "Reference" "U701"
+			(at 160.02 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "TL074C"
+			(at 160.02 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 160.02 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 160.02 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "TL074: 1 mikrofon, 2 vonali vevő, 3+4 hangszóró"
+			(at 160.02 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "TL074C"
+			(at 160.02 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 160.02 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "12"
+			(uuid "259ecdb9-8180-58aa-999b-c1121891953b"))
+		(pin "13"
+			(uuid "0f04e03a-d822-523f-853c-e5378071b888"))
+		(pin "14"
+			(uuid "89e7562d-13d4-5bc0-82cf-61d406c464ca"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "U701")
+					(unit 4)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 175.26 104.14 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6a54b46-ccae-5ef0-bd17-0c3dc810403c")
+		(property "Reference" "R716"
+			(at 175.26 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "100k"
+			(at 175.26 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U701/4 visszacsatolás a végfokról"
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 175.26 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "ee642678-f339-5113-a5e3-95620baf0e91"))
+		(pin "2"
+			(uuid "13a03961-7dd7-58f0-945e-eb0f3ce1ccc1"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R716")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Q_NPN_BEC")
+		(at 193.04 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a0220cd1-33c9-52a0-b38a-6ab6dbab557a")
+		(property "Reference" "Q721"
+			(at 198.12 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BC846B"
+			(at 198.12 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 193.04 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 193.04 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "végfok NPN"
+			(at 193.04 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BC846B"
+			(at 193.04 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 193.04 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "a9469acc-5c13-50ab-afee-536a269e8d31"))
+		(pin "3"
+			(uuid "41593009-90fa-5dad-a388-2e65de2f6479"))
+		(pin "2"
+			(uuid "31ff6e43-b400-55b8-bf64-8376ca4e8e98"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "Q721")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 195.58 135.89 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5e492b43-3cdd-50cf-8ad8-ebcd9a986e57")
+		(property "Reference" "R721"
+			(at 198.12 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "3.3"
+			(at 198.12 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 195.58 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 195.58 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 195.58 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 195.58 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "f7c82799-9a37-59aa-af86-0932fa8fa1be"))
+		(pin "2"
+			(uuid "1559a521-d3d8-5525-b496-b137f15d94da"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R721")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:D_21")
+		(at 182.88 146.05 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d211e2c5-7b70-5e82-9772-36a00ac81b95")
+		(property "Reference" "D721A"
+			(at 185.42 144.78 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BAV99"
+			(at 185.42 147.32 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 182.88 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 182.88 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "BAV99 A (1→3); AB előfeszítés / print: JG"
+			(at 182.88 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BAV99"
+			(at 182.88 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 182.88 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "2"
+			(uuid "62bd2fff-928b-5047-a236-f81de806ef2b"))
+		(pin "1"
+			(uuid "41dc086a-4773-5c90-8738-aa41b2bb9874"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "D721A")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:D_21")
+		(at 182.88 156.21 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0d042fc4-146d-5ed4-b27b-a17c934e3a94")
+		(property "Reference" "D721B"
+			(at 185.42 154.94 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BAV99"
+			(at 185.42 157.48 270)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 182.88 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 182.88 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "BAV99 B (3→2); AB előfeszítés / print: JG"
+			(at 182.88 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BAV99"
+			(at 182.88 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 182.88 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "2"
+			(uuid "016973e5-1cc8-55ce-a84c-6fbee399acb8"))
+		(pin "1"
+			(uuid "74ddf32c-5871-5a6e-9ee1-b7e28be7e398"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "D721B")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Q_PNP_BEC")
+		(at 193.04 162.56 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "726959fd-f6c9-536c-85df-aef3039e1743")
+		(property "Reference" "Q722"
+			(at 198.12 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "BC856B"
+			(at 198.12 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 193.04 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 193.04 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "végfok PNP"
+			(at 193.04 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Típus" "BC856B"
+			(at 193.04 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 193.04 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "00aaa116-7fe3-583c-9ea0-e19b0ddd9256"))
+		(pin "3"
+			(uuid "a766d831-89d8-56bf-9300-76c70736778d"))
+		(pin "2"
+			(uuid "571e54ee-08be-5562-9c6a-b074d75d079c"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "Q722")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 195.58 153.67 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "477e06a6-7948-56bf-a89b-59fccd2df73c")
+		(property "Reference" "R722"
+			(at 198.12 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "3.3"
+			(at 198.12 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 195.58 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 195.58 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 195.58 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 195.58 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "a674ff6e-9eed-5119-a153-2e843db3038a"))
+		(pin "2"
+			(uuid "ff806127-e513-5552-9751-08ef010606a8"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R722")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 182.88 171.45 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b34b7c6c-d8ec-56d4-ab75-84ef53dbae54")
+		(property "Reference" "R723"
+			(at 180.34 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "1k"
+			(at 180.34 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 182.88 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 182.88 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "Q722 bázis lehúzás a GND-re"
+			(at 182.88 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 182.88 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "213eb5b1-ca1b-54c2-a507-709265960a7e"))
+		(pin "2"
+			(uuid "bbcdf4f8-b295-5497-a61e-3ba4d319cc48"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R723")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C_Polarized")
+		(at 175.26 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e7e906c1-06d3-529d-a198-4bdf3b955b1e")
+		(property "Reference" "CE722"
+			(at 172.72 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Value" "100uF"
+			(at 172.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(property "Footprint" ""
+			(at 175.26 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 175.26 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "U701/4 → Q722 bázis"
+			(at 175.26 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 175.26 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "2eca7ff2-345e-5fcc-8e06-b0a946c05d0b"))
+		(pin "2"
+			(uuid "fdc7669e-6fe5-5668-ae74-0495ad48e010"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "CE722")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C_Polarized")
+		(at 213.36 144.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "958eaf42-1f30-5be5-bb49-f1528ea45107")
+		(property "Reference" "CE721"
+			(at 213.36 142.24 270)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "470uF"
+			(at 213.36 147.32 270)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 213.36 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 213.36 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 213.36 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 213.36 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "db417c71-f285-5008-ad03-f9dd0f79f629"))
+		(pin "2"
+			(uuid "6cded2b1-71ec-51ab-a34f-19d8ae56baa7"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "CE721")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 223.52 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "43ed00e4-7055-573d-898f-a6fbb60a8e40")
+		(property "Reference" "R724"
+			(at 226.06 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "3.3"
+			(at 226.06 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 223.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 223.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "Zobel"
+			(at 223.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 223.52 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "4bcd75b0-bcec-5d5b-b5b6-d8ccfbbb23d6"))
+		(pin "2"
+			(uuid "dbcd0e8f-153b-5fcf-b024-11254fcce86e"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R724")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 223.52 166.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e2f33374-91c8-539e-9411-1c1cf82cc13a")
+		(property "Reference" "C723"
+			(at 226.06 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "100nF?"
+			(at 226.06 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 223.52 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 223.52 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "Zobel"
+			(at 223.52 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 223.52 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték ismeretlen, a rajzon helykitöltő; nem mért"
+			(at 223.52 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "f48ace04-3ad0-5eed-b082-85cd40efc682"))
+		(pin "2"
+			(uuid "57dcc1ca-a1ce-5f26-8fb6-79a7ab4934fc"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C723")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:Speaker_21")
+		(at 241.3 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "642f7dac-5fb0-5d70-991d-38e321ffc1f9")
+		(property "Reference" "Hangszóró"
+			(at 248.92 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "Hangszóró"
+			(at 248.92 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 241.3 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 241.3 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 241.3 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 241.3 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "2"
+			(uuid "b2feb447-764b-5022-bd68-180ee2fcfa9d"))
+		(pin "1"
+			(uuid "b943aa7c-b8a7-5231-81a7-2aad4b8872e1"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "Hangszóró")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:R")
+		(at 254 76.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1d954beb-9127-5392-be2e-33dfd949047e")
+		(property "Reference" "R725"
+			(at 254 73.66 270)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "100"
+			(at 254 78.74 270)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 254 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 254 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "→ fémház (csavarfurat)"
+			(at 254 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 254 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "bae7fd23-9e65-5a90-9847-4bbd7cc0f4e4"))
+		(pin "2"
+			(uuid "e7836fd3-c09c-5b78-bb69-82328d6bfbcd"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "R725")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:C")
+		(at 261.62 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c47cb00-cfd2-5b5c-b11a-813110552298")
+		(property "Reference" "C724"
+			(at 264.16 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "100nF?"
+			(at 264.16 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Footprint" ""
+			(at 261.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 261.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" "→ fémház (csavarfurat)"
+			(at 261.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Beültetés" "mindkettő"
+			(at 261.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Megjegyzés" "érték ismeretlen, a rajzon helykitöltő; nem mért"
+			(at 261.62 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "b3798f7a-f1d7-5df7-8782-5ed74ae4d433"))
+		(pin "2"
+			(uuid "8cd36d55-11dc-59f7-8488-0e4ab9714f75"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "C724")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 81.28 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0f45670-efca-5dba-a19a-fd810d037a32")
+		(property "Reference" "#PWR0139"
+			(at 81.28 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 81.28 114.3 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 81.28 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 81.28 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "89d9a524-080d-5e11-8cc8-394ba1d0bef6"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0139")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 233.68 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "53854673-feae-57f2-8c53-534a4325aa80")
+		(property "Reference" "#PWR0140"
+			(at 233.68 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 233.68 151.13 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 233.68 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 233.68 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "8c061d2d-9f4c-50d6-bf97-03d7aa4e67b3"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0140")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 40.64 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd4f143b-b391-5d3e-a3e9-fe71a39b458d")
+		(property "Reference" "#PWR0141"
+			(at 40.64 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 40.64 120.65 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 40.64 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 40.64 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "154c9fbd-d5b1-5d4f-b7a0-f61c30a7a0e7"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0141")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:+12VDC")
+		(at 195.58 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5542871-294b-5346-a844-d9fc1a9e0798")
+		(property "Reference" "#PWR0142"
+			(at 195.58 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "+12VDC"
+			(at 195.58 110.744 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 195.58 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 195.58 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "16cf42d0-8224-5c70-a203-71f30b4f2b7a"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0142")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 195.58 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bcd06660-ad86-5ab5-8ec4-da5c59c037e9")
+		(property "Reference" "#PWR0143"
+			(at 195.58 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 195.58 173.99 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 195.58 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 195.58 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "1337d896-5788-52f2-a740-e80398aca223"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0143")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 182.88 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "120c67ef-845c-5038-96e9-83e3626e3f36")
+		(property "Reference" "#PWR0144"
+			(at 182.88 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 182.88 181.61 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 182.88 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 182.88 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "c61798b0-fa65-5972-b1d3-396f6d6e1063"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0144")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 223.52 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e5fa7c9-d554-5837-8cd4-97bd3986b1cd")
+		(property "Reference" "#PWR0145"
+			(at 223.52 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 223.52 176.53 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 223.52 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 223.52 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "666bc9df-c00b-5339-9ce8-8bb7e303bc49"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0145")
+					(unit 1)))))
+	(symbol
+		(lib_id "kispaneles:GND")
+		(at 261.62 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b880e3b5-3ac1-505d-af59-98ee4fd688bd")
+		(property "Reference" "#PWR0146"
+			(at 261.62 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 261.62 95.25 0)
+			(effects
+				(font
+					(size 1 1))))
+		(property "Footprint" ""
+			(at 261.62 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 261.62 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "aed1d18f-9d44-5ad7-87b1-3cd4e95ec594"))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613/bb5919ab-84b5-54ac-87c7-3b4247d022eb"
+					(reference "#PWR0146")
+					(unit 1)))))
+	(global_label "Q601_C"
+		(shape passive)
+		(at 20.32 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right))
+		(uuid "d5cf9670-ff18-5dfb-b8f8-afde438afb02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.32 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)
+				(hide yes))))
+	(global_label "Q741_E"
+		(shape passive)
+		(at 40.64 93.98 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "a7983f76-e503-5987-9bc8-469eb1e74be8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(label "HANG_HSZ"
+		(at 168.91 137.16 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "d17bb635-cd22-546b-9c69-4b7c8fcd3e6b"))
+	(global_label "RB1"
+		(shape passive)
+		(at 73.66 71.12 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "5bbd7b86-60ec-5504-afd3-972811453959")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes))))
+	(global_label "VREF_5V"
+		(shape passive)
+		(at 104.14 137.16 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right))
+		(uuid "17a1723c-6d9d-5482-b011-17b7a4129451")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 104.14 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)
+				(hide yes))))
+	(global_label "VREF_5V"
+		(shape passive)
+		(at 149.86 139.7 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right))
+		(uuid "2cbb23c3-b940-5135-afda-a58f590394f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)
+				(hide yes))))
+	(no_connect
+		(at 250.19 76.2)
+		(uuid "bfb7ea72-fee1-5436-91e2-42886b8d0ca4"))
+	(text "R725 → fémház"
+		(exclude_from_sim no)
+		(at 243.84 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left))
+		(uuid "7aa4ceed-8030-5a39-9e3f-4c8164581246"))
+	(wire
+		(pts
+			(xy 20.32 101.6)
+			(xy 26.67 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "82008bb1-db56-509b-b175-ca60ec92ea46"))
+	(wire
+		(pts
+			(xy 34.29 101.6)
+			(xy 40.64 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9c26880e-f8bb-5dd1-9b10-49c07f881af6"))
+	(wire
+		(pts
+			(xy 40.64 93.98)
+			(xy 40.64 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d9d154dc-530f-5936-81dd-43b14335d0a1"))
+	(wire
+		(pts
+			(xy 40.64 101.6)
+			(xy 40.64 106.68))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c534ff17-3af6-5465-b41a-e9a4a47134b5"))
+	(wire
+		(pts
+			(xy 40.64 101.6)
+			(xy 46.99 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6afed062-71fc-5e19-9288-bb984b7b60b4"))
+	(wire
+		(pts
+			(xy 40.64 114.3)
+			(xy 40.64 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "931a3c56-9e21-5448-a173-28c2d3db5ec4"))
+	(wire
+		(pts
+			(xy 54.61 101.6)
+			(xy 59.69 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "39b0ff29-1f08-5cc6-a40d-5f8307c79e78"))
+	(wire
+		(pts
+			(xy 67.31 101.6)
+			(xy 73.66 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8a04dfce-bc31-5fbd-a0d6-a934a458fff1"))
+	(wire
+		(pts
+			(xy 73.66 71.12)
+			(xy 73.66 73.66))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f8fbcee4-c891-5de5-9aae-e4c15e64a9dd"))
+	(wire
+		(pts
+			(xy 73.66 81.28)
+			(xy 73.66 86.36))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a313d01f-2de2-595f-bd49-8023c23a9e0e"))
+	(wire
+		(pts
+			(xy 73.66 93.98)
+			(xy 73.66 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "dd2f21a3-366c-525f-a063-9708d3c89e88"))
+	(wire
+		(pts
+			(xy 73.66 101.6)
+			(xy 73.66 106.68))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e6105099-07b8-5e98-b003-fc0aae78775c"))
+	(wire
+		(pts
+			(xy 73.66 114.3)
+			(xy 73.66 119.38))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9b9ed432-602e-5cd0-8ae4-c62a91317058"))
+	(wire
+		(pts
+			(xy 73.66 127)
+			(xy 73.66 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4e0ea91d-0309-5341-b47a-330970c1186b"))
+	(wire
+		(pts
+			(xy 73.66 132.08)
+			(xy 87.63 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ef86c368-8471-565b-81f6-3fbcfbe5fa65"))
+	(wire
+		(pts
+			(xy 77.47 110.49)
+			(xy 81.28 110.49))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f8d6e1aa-1894-53c1-b77f-483671b35ffb"))
+	(wire
+		(pts
+			(xy 95.25 132.08)
+			(xy 101.6 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5ca1f2b5-5ecd-57f4-ade0-f6aa7f8002a7"))
+	(wire
+		(pts
+			(xy 101.6 111.76)
+			(xy 101.6 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7561e43e-12c3-596e-8865-62fe44cd8f76"))
+	(wire
+		(pts
+			(xy 101.6 111.76)
+			(xy 110.49 111.76))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c4f77d4b-ed32-5116-9253-5dce77978460"))
+	(wire
+		(pts
+			(xy 101.6 121.92)
+			(xy 101.6 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0e3f6cc3-6c8a-579c-9f0a-eb52d7b4f2df"))
+	(wire
+		(pts
+			(xy 101.6 121.92)
+			(xy 110.49 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8f3c6e80-cfe1-50be-a286-08a5480fa851"))
+	(wire
+		(pts
+			(xy 101.6 132.08)
+			(xy 106.68 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2f6d9df5-faba-50a8-8805-3b217117062a"))
+	(wire
+		(pts
+			(xy 104.14 137.16)
+			(xy 106.68 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a1e719be-3a2b-5db7-9bf6-f9448a464caf"))
+	(wire
+		(pts
+			(xy 118.11 111.76)
+			(xy 127 111.76))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6cdf3805-d460-5cbd-a9c3-de2a67d33229"))
+	(wire
+		(pts
+			(xy 118.11 121.92)
+			(xy 127 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f0a76e45-ce9b-54e1-b607-7995d4c78eb1"))
+	(wire
+		(pts
+			(xy 121.92 134.62)
+			(xy 127 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6fbbbc7b-e114-5613-b5d6-45be5713eef6"))
+	(wire
+		(pts
+			(xy 127 111.76)
+			(xy 127 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1980cb0a-f64b-55a6-b3d9-ca9e2a00cff6"))
+	(wire
+		(pts
+			(xy 127 121.92)
+			(xy 127 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5e23231a-1b6f-5496-a99d-9f0a55fac7e2"))
+	(wire
+		(pts
+			(xy 127 134.62)
+			(xy 133.35 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "15797a44-06a5-5146-8548-8052478549a9"))
+	(wire
+		(pts
+			(xy 140.97 134.62)
+			(xy 147.32 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "815f5e40-1b7b-5188-811a-d95584855c24"))
+	(wire
+		(pts
+			(xy 147.32 104.14)
+			(xy 147.32 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "32fe3005-baa4-5b36-b05b-66c97d788872"))
+	(wire
+		(pts
+			(xy 147.32 104.14)
+			(xy 171.45 104.14))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3ef611e3-3474-59b8-bca1-bb29d8cd167c"))
+	(wire
+		(pts
+			(xy 147.32 134.62)
+			(xy 152.4 134.62))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "aef74f79-e8d0-5ebf-bad1-c84ad4fce2f9"))
+	(wire
+		(pts
+			(xy 149.86 139.7)
+			(xy 152.4 139.7))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a2b3b749-610d-51bf-8d54-d9c72ef1d34d"))
+	(wire
+		(pts
+			(xy 167.64 137.16)
+			(xy 168.91 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8be33a48-d4d4-5cf3-8c04-9b3252ccc4e6"))
+	(wire
+		(pts
+			(xy 168.91 137.16)
+			(xy 175.26 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "570ddd1b-b698-5849-aee4-d7d28faabf19"))
+	(wire
+		(pts
+			(xy 175.26 137.16)
+			(xy 175.26 146.05))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9c44f553-32e9-54cc-aff4-dbc8be2d2857"))
+	(wire
+		(pts
+			(xy 175.26 137.16)
+			(xy 182.88 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f5900d79-cc69-55be-9d38-a7aa74de3559"))
+	(wire
+		(pts
+			(xy 175.26 153.67)
+			(xy 175.26 162.56))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e6ac6f5b-3d1f-5ebc-8b01-3dc0664d2b49"))
+	(wire
+		(pts
+			(xy 175.26 162.56)
+			(xy 182.88 162.56))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ff040f16-a79e-5e73-a1dc-d918e926aae0"))
+	(wire
+		(pts
+			(xy 179.07 104.14)
+			(xy 203.2 104.14))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4f0f2f05-fa9a-5c7d-ae7c-05d1ab041a3c"))
+	(wire
+		(pts
+			(xy 182.88 121.92)
+			(xy 182.88 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fa791b94-1dea-5f1e-910f-dd7afd1ddd8a"))
+	(wire
+		(pts
+			(xy 182.88 121.92)
+			(xy 187.96 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "145d9733-aaef-543e-b333-e27cbc5f7d10"))
+	(wire
+		(pts
+			(xy 182.88 137.16)
+			(xy 182.88 142.24))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fcc47865-6ee0-537a-ac13-60da0ba53316"))
+	(wire
+		(pts
+			(xy 182.88 149.86)
+			(xy 182.88 152.4))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "260e30c9-dfd5-5091-b54a-e620b1f6318f"))
+	(wire
+		(pts
+			(xy 182.88 160.02)
+			(xy 182.88 162.56))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c2beba00-9a55-5581-8895-a103e04d3e24"))
+	(wire
+		(pts
+			(xy 182.88 162.56)
+			(xy 182.88 167.64))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9717ee36-40d2-5ed3-b3c0-55310321ab0a"))
+	(wire
+		(pts
+			(xy 182.88 162.56)
+			(xy 187.96 162.56))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "53e0528a-7a0f-5070-8603-2ffa312b93e5"))
+	(wire
+		(pts
+			(xy 182.88 175.26)
+			(xy 182.88 177.8))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "88bf88b1-ead6-5199-b9a4-91b3a902ea18"))
+	(wire
+		(pts
+			(xy 195.58 114.3)
+			(xy 195.58 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "10810d90-c098-56d8-8938-bd8e6c918d48"))
+	(wire
+		(pts
+			(xy 195.58 127)
+			(xy 195.58 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3f76e7d9-d3d0-5283-b9fd-126aeb3c929a"))
+	(wire
+		(pts
+			(xy 195.58 139.7)
+			(xy 195.58 144.78))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "822e0f46-6158-5f26-8d18-ed83f0e2aadf"))
+	(wire
+		(pts
+			(xy 195.58 144.78)
+			(xy 195.58 149.86))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5d187ebe-4ab7-5b0c-8ceb-4d0f3f938c36"))
+	(wire
+		(pts
+			(xy 195.58 144.78)
+			(xy 203.2 144.78))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5a256272-721b-5e1b-8f28-05c997aac8d7"))
+	(wire
+		(pts
+			(xy 195.58 167.64)
+			(xy 195.58 170.18))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8d9e07ad-f8f7-522b-a4b0-deb83b73904e"))
+	(wire
+		(pts
+			(xy 203.2 104.14)
+			(xy 203.2 144.78))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ecbcc621-2126-556f-b030-4248056c11f6"))
+	(wire
+		(pts
+			(xy 203.2 144.78)
+			(xy 209.55 144.78))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "41e78c1b-367a-55c6-95e9-206fac9e70fc"))
+	(wire
+		(pts
+			(xy 217.17 144.78)
+			(xy 223.52 144.78))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "319f2ce4-1ba2-5a3c-87c5-581b3e576583"))
+	(wire
+		(pts
+			(xy 223.52 144.78)
+			(xy 223.52 149.86))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a9cd7eea-5ea1-5356-97bb-64a57113b9f8"))
+	(wire
+		(pts
+			(xy 223.52 144.78)
+			(xy 236.22 144.78))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3e4090b8-2982-59db-a663-8b346c6b9ccd"))
+	(wire
+		(pts
+			(xy 223.52 157.48)
+			(xy 223.52 162.56))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3312baed-10d0-52c6-8b9e-26dc09153cb1"))
+	(wire
+		(pts
+			(xy 223.52 170.18)
+			(xy 223.52 172.72))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "cd6f6418-4f0d-5211-b078-dfb2d92c84ad"))
+	(wire
+		(pts
+			(xy 233.68 147.32)
+			(xy 236.22 147.32))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6e1bd6b0-e36b-51a4-a461-9f7cdccb7c48"))
+	(wire
+		(pts
+			(xy 257.81 76.2)
+			(xy 261.62 76.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2367ee14-9127-5e15-9135-c9a08003c12e"))
+	(wire
+		(pts
+			(xy 261.62 76.2)
+			(xy 261.62 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1124deb0-988d-5eb0-a848-c4573ee96bc1"))
+	(wire
+		(pts
+			(xy 261.62 88.9)
+			(xy 261.62 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9a61217c-876c-5301-80d7-036c340783c5"))
+	(junction
+		(at 40.64 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5188537-f3f6-5b8b-82da-67638fe364d4"))
+	(junction
+		(at 73.66 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6e10070-4080-59ee-8cff-2ef7ae14ceeb"))
+	(junction
+		(at 101.6 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64607217-e4a2-59eb-800c-f58d29d7e165"))
+	(junction
+		(at 101.6 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cf02fdf-281e-5fba-91c5-7da9851dcf3d"))
+	(junction
+		(at 127 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93310046-a4f4-5e70-80e2-ca30c67f4d9a"))
+	(junction
+		(at 127 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d7efe59-9265-58c5-a094-28aa1cee8bd4"))
+	(junction
+		(at 147.32 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7ad2e01-6a26-5d19-8964-ed38904d75a4"))
+	(junction
+		(at 175.26 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04181aa8-4892-5716-99cd-f8e73307edcc"))
+	(junction
+		(at 182.88 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8213941-23de-56c3-8362-e291df13c583"))
+	(junction
+		(at 182.88 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "37f74dd8-3b81-5e66-9786-d71de07b9aec"))
+	(junction
+		(at 195.58 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3357a4b0-9d71-5708-bee3-296b791ff9d1"))
+	(junction
+		(at 203.2 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3ca95b6-ca88-52c2-a178-c199647f6537"))
+	(junction
+		(at 223.52 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7667488d-b1fb-5031-b810-3d1e66032631"))
+	(embedded_fonts no))

@@ -1,0 +1,483 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b62210f2-b419-587c-a476-23089b943613")
+	(paper "A3")
+	(title_block
+		(title "Codefon kispaneles főpanel – blokkvázlat")
+		(date "2026-11-29")
+		(rev "1")
+		(company "Codefon visszafejtés")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_11_28-23-52-48.json + Codefon-kispaneles_2026_11_29-01-24-22.json")
+		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
+		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
+	(lib_symbols)
+	(text "Codefon kispaneles központ főpanelje (PIC16F648A), a PCB Tracerben visszafejtett nyákrajz alapján (rajzolt panel: proxi nélküli kispaneles, a proxis változat alkatrészei is berajzolva). A lapok a designatorok százasai szerint, kisebb egységekre bontva. A lapok közötti kapcsolat globális címkékkel (a mellettük lévő [lap]\nhivatkozás mutatja, hol van még), a tápok tápszimbólumokkal. Mező: Beültetés = proxis / proxi nélküli / egyik sem (az utóbbi DNP); Típus = tokjelölés; Leírás és Megjegyzés a PCB Tracerből. Az értékek végén a ? = nem mért, a rajzon helykitöltő. A fájlokat a gen/gen.py írja."
+		(exclude_from_sim no)
+		(at 12.7 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left top))
+		(uuid "22adce3a-9c21-55b3-b32b-74c5b997f46e"))
+	(sheet
+		(at 15.24 50.8)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "d17d9fac-e57c-54ac-a028-ec16d7df838e")
+		(property "Sheetname" "01 Táp"
+			(at 15.24 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "01_tap.kicad_sch"
+			(at 15.24 74.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "2")))))
+	(text "12 V AC a trafóról (J101) → F101 biztosíték, RV101 varisztor → D101–D104 híd → +15V_RAW\n(CE101 puffer). R101-en át: U101 78M12 → +12VDC, U102 78M05 → +5VDC."
+		(exclude_from_sim no)
+		(at 15.24 78.74 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "9f118c78-1ca8-5c6f-8c88-02f5394f55c4"))
+	(sheet
+		(at 114.3 50.8)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "17aa240b-4ca2-5b30-97b5-f7faaa21ee14")
+		(property "Sheetname" "02 PIC, 4051, EEPROM"
+			(at 114.3 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "02_pic.kicad_sch"
+			(at 114.3 74.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "3")))))
+	(text "U201 PIC16F648A, X201 20 MHz (proxi nélküli: ZTT kerámia rezonátor; proxis: kristály +\nC1001/C1002). U202 HEF4051 bemeneti multiplexer, U203 24LC64 EEPROM (I2C), J201 2×5\ntüskesor (ICSP + busz). U1001 = üres SSOP-20 tartalék tokhely az U201 netjein. R1000/R1001\nsaját beépítés, gyárilag nincs."
+		(exclude_from_sim no)
+		(at 114.3 78.74 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "88cdcaa4-b267-571f-8608-d3909fba55d8"))
+	(sheet
+		(at 213.36 50.8)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "98a31549-f468-5967-87b3-6c44b9b4d844")
+		(property "Sheetname" "03 Léptetőlánc (4094)"
+			(at 213.36 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "03_lanc.kicad_sch"
+			(at 213.36 74.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "4")))))
+	(text "U301–U304 HEF4094 léptetőlánc az RB7 felől. 1. bájt U304: IR-vevő választás; 2. bájt U303:\nIR-adók + zár (OE = RA3); 3. bájt U302: Q1–Q4 DAC, Q5–Q8 számjegyek; 4. bájt U301:\nszegmensek."
+		(exclude_from_sim no)
+		(at 213.36 78.74 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "746b79a8-3acf-50dc-a65f-9cebb07ac908"))
+	(sheet
+		(at 312.42 50.8)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "ac8bc40a-9d15-5829-a528-7d0b32ca4bbe")
+		(property "Sheetname" "04 Kijelző"
+			(at 312.42 50.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "04_kijelzo.kicad_sch"
+			(at 312.42 74.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "5")))))
+	(text "DS301–DS304 közös anódos 7 szegmenses kijelző (egyesek … ezresek). Q301–Q304\nszámjegy-meghajtók (U302 Q5–Q8), R311–R318 szegmens-ellenállások (U301 Q1–Q8)."
+		(exclude_from_sim no)
+		(at 312.42 78.74 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "1545f079-f49d-5e5f-94c1-22e4a8cdf123"))
+	(sheet
+		(at 15.24 129.54)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "55de116a-769e-5cd7-b271-5b1404abbbce")
+		(property "Sheetname" "05 IR-adók és számlapvilágítás"
+			(at 15.24 128.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "05_ir_adok.kicad_sch"
+			(at 15.24 153 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "6")))))
+	(text "Hét IR-sugár adója: LED401–LED407, meghajtó Q401–Q407 (U303 Q1–Q7). R411: 4 sor, R412: 3\noszlop áramkorlátja, R413 + CE411 az adók tápja. Számlapvilágítás: LK0–LK9, LKDEL,\nLKKULCS, előtét R441–R443."
+		(exclude_from_sim no)
+		(at 15.24 157.48 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "909f42d9-d229-5f75-b2e2-8bd8405f006e"))
+	(sheet
+		(at 114.3 129.54)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "dbf8e611-1110-5621-9133-8e84e8d95417")
+		(property "Sheetname" "06 IR-vevők és billentyűzet-erősítő"
+			(at 114.3 128.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "06_ir_vevok.kicad_sch"
+			(at 114.3 153 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "7")))))
+	(text "PD401–PD407 fotodiódák (közös katód, Q411 előfeszítés); a D401–D407 BAV99 párok az U304\nQ1–Q7 szerint választják ki a sugarat. U401/3 és U401/1 (LM324) erősítő, D408 Schottky\nbemenetvédelem (proxi nélkülin kézi javítás). U401/4 nincs használva."
+		(exclude_from_sim no)
+		(at 114.3 157.48 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "38a12a78-0129-5793-8865-7a7a294b1986"))
+	(sheet
+		(at 213.36 129.54)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "f2e34a78-8876-5fc2-bb38-c1a458d96b04")
+		(property "Sheetname" "07 Vonalmeghajtó és DAC"
+			(at 213.36 128.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "07_vonalmeghajto.kicad_sch"
+			(at 213.36 153 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "8")))))
+	(text "Q501 (J31C) áteresztő tranzisztor, Q502 meghajtó, Q503/Q504 differenciálpár: alapjel = DAC\n(U302 Q1–Q4, R521–R526, CE521), visszacsatolás R511/R512. Q505 áramkorlát (R501–R506\nsönt). RA1 → D511A: keretek. D501 → J501 Vonal +; R531/R532 vonalmérés → 4051 Y3;\nR541–R543 terhelés; C501 Miller-kompenzáció."
+		(exclude_from_sim no)
+		(at 213.36 157.48 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "f41a4cad-a375-5c03-a27c-d46084525989"))
+	(sheet
+		(at 312.42 129.54)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "b90c9b38-6208-5a32-a8c3-1649b58df4a4")
+		(property "Sheetname" "08 Vonali vevő"
+			(at 312.42 128.84 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "08_vonali_vevo.kicad_sch"
+			(at 312.42 153 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "9")))))
+	(text "Q601 földelt bázisú vevő a söntön (CE601 AC csatolás), U701/2 (TL074) erősítő, D601\nprecíziós egyenirányító, C603 burkológörbe, Q602 → 4051 Y4."
+		(exclude_from_sim no)
+		(at 312.42 157.48 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "096f3bd4-59da-537a-aa2b-e699f1b9ca22"))
+	(sheet
+		(at 15.24 208.28)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "8295213e-4fa9-5d37-8a44-fb46bc7bef3e")
+		(property "Sheetname" "09 Mikrofon és némítás"
+			(at 15.24 207.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "09_mikrofon.kicad_sch"
+			(at 15.24 231.74 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "10")))))
+	(text "MIC (táp: R702, CE702), U701/1 mikrofonerősítő, VR701 trimmer, VR702 a vett hang keverése\n→ C704/R706 → Q503 bázis. Q741 / Q742: RB0 magas (nyugalom) → vett hang ill. mikrofon\nnémítás."
+		(exclude_from_sim no)
+		(at 15.24 236.22 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "2788bc01-d290-5927-8eda-98a647149435"))
+	(sheet
+		(at 114.3 208.28)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "bb5919ab-84b5-54ac-87c7-3b4247d022eb")
+		(property "Sheetname" "10 Hangszóró és billentyűhang"
+			(at 114.3 207.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "10_hangszoro.kicad_sch"
+			(at 114.3 231.74 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "11")))))
+	(text "Vett hang: R711–R713 → U701/3 → U701/4 → Q721/Q722 komplementer AB végfok (D721\nelőfeszítés, CE721/CE722), Zobel R724/C723, VR711 hangerő, Hangszóró. Billentyűhang: RB1 →\nR731/C731. C724/R725 → fémház."
+		(exclude_from_sim no)
+		(at 114.3 236.22 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "04bab451-b00f-53d6-9abf-19833a53d207"))
+	(sheet
+		(at 213.36 208.28)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "f5c7f454-3608-5801-9913-6b63e524bcda")
+		(property "Sheetname" "11 Proxi (125 kHz)"
+			(at 213.36 207.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "11_proxi.kicad_sch"
+			(at 213.36 231.74 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "12")))))
+	(text "Csak a proxis kispanelesen (Beültetés mező). 125 kHz vivő: RB3 → Q801 → Q802 (BCP53) →\nL801 antenna, C801–C804 rezgőkör. Demodulátor: D802, D803, U802 LMV321 invertáló fokozat\n(Vref = R811/R812) → U801 ATtiny44A PA0, PB2 → 4051 Y7. U401/2 (LM324) +\nR809/R810/C810/D804: második proxi-vevőfokozatnak látszik (talán egy korábbi,\nATtiny-kispanel nélküli kivitelé); a kispanelesen nincs bekötve (mért). C1000: üres hely."
+		(exclude_from_sim no)
+		(at 213.36 236.22 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "e986bca5-4caf-5ad6-b253-c8a9b275a15f"))
+	(sheet
+		(at 312.42 208.28)
+		(size 86.36 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid))
+		(fill
+			(color 0 0 0 0))
+		(uuid "c3b879f7-4c24-5228-9031-cf68036c2163")
+		(property "Sheetname" "12 Relék és kapcsok"
+			(at 312.42 207.58 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left bottom)))
+		(property "Sheetfile" "12_relek.kicad_sch"
+			(at 312.42 231.74 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left top)))
+		(instances
+			(project "kispaneles"
+				(path "/b62210f2-b419-587c-a476-23089b943613"
+					(page "13")))))
+	(text "K901 alkonykapcsoló relé: Q904 fototranzisztor, Q901 Schmitt, Q902 meghajtó → J901\nnévtábla LED. K902 zár relé: U303 Q8 → R904 → Q903 → J902 (RV901). J903 nyitógomb + S1\n(R911 felhúzás) → 4051 Y1; J904 SZINKRON: RA4 → Q921, visszaolvasás → 4051 Y2."
+		(exclude_from_sim no)
+		(at 312.42 236.22 0)
+		(effects
+			(font
+				(size 1 1))
+			(justify left top))
+		(uuid "591ded3e-180a-59a8-a919-64975fcd2220"))
+	(sheet_instances
+		(path "/"
+			(page "1")))
+	(embedded_fonts no))

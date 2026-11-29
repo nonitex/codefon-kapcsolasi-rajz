@@ -11,6 +11,8 @@ fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
 |---|---|
 | `pcbtracer/Codefon-kispaneles/` | a [PCB Tracer](https://pcbtracer.com) projekt: a rajz (JSON), a két oldal igazított fotója (`images/`), netlista (`netlists/`), alkatrészlista (`BOM/`) |
 | `leiras/kozpont_kispaneles.md` | a működés blokkonként (táp, PIC, kijelzőlánc, billentyűzet, vonalmeghajtó, vonali vevő, hangutak, proxi, relék), mérési táblázatokkal |
+| [`kicad/kispaneles.pdf`](kicad/kispaneles.pdf) | **kapcsolási rajz** PDF-ben: blokkvázlat + 12 lap (lásd lent) |
+| `kicad/` | ugyanez KiCad 9 projektként (`kispaneles.kicad_pro`, a lapok `.kicad_sch`, a szimbólumok `kispaneles.kicad_sym`) |
 | [`kepek/proxis_kispaneles_elolap.jpg`](kepek/proxis_kispaneles_elolap.jpg) | a **proxis** panel előlapja, pixelre ugyanabban a helyzetben, mint a rajz előlapi fotója: rajta a kispanel és a gyárilag beültetett proxi-alkatrészek |
 
 ## Megnyitás
@@ -19,6 +21,23 @@ A <https://pcbtracer.com> oldalon nyisd meg projektként a `pcbtracer/Codefon-ki
 (a böngésző engedélyt kér a mappához; a program percenként ment bele, a régi mentéseket a
 `history/` mappába teszi). Az alkatrészre kattintva látszik az értéke, a funkciója és a
 megjegyzése, a sárga Test Pointokon a mért értékek.
+
+## Kapcsolási rajz
+
+**[A kapcsolási rajz PDF-ben (kicad/kispaneles.pdf)](kicad/kispaneles.pdf)**, és KiCad 9 projektként a
+`kicad/` mappában (`kispaneles.kicad_pro`).
+
+> **A kapcsolási rajz AI-val készült** (Claude), a kézzel visszafejtett nyákrajz (a PCB Tracer
+> projekt netlistája) alapján: a program generálta a lapokat és a vezetékezést, majd a rajz
+> netlistáját visszaellenőrizte a nyákrajzéval (minden alkatrész, láb és net egyezik, a KiCad ERC
+> hiba nélkül fut). A hiteles forrás a nyákrajz; ha a kettő eltér, az a rajz hibája.
+
+Az első lap a blokkvázlat, alatta 12 lap az alkatrészjelek százasai szerint: táp, PIC/4051/EEPROM,
+léptetőlánc, kijelző, IR-adók, IR-vevők, vonalmeghajtó, vonali vevő, mikrofon, hangszóró, proxi,
+relék. A lapon belül vezeték köt, a lapok között globális címke (mellette a `[lap]` hivatkozás). A
+kijelző lapon a szegmenssínek keresztezésében a pont jelent kötést. A BAV99-ek két külön diódaként
+szerepelnek (`D401A`, `D401B`), és megmaradtak a betűs nevek (LKDEL, MIC stb.), ezért KiCadben
+**ne futtasd az Annotate-et**, mert átnevezné őket.
 
 ## Fontos tudnivalók
 

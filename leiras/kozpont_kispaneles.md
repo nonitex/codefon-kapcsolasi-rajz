@@ -218,7 +218,8 @@ csak pad (a rajz a sávokat követi). A proxis kispaneles előlapi fotója
   logikai bekötéssel mutatja, nem a főpanel padjeit (azok egy LM324-kiosztású SOIC-14 helyé, pl.
   az 1-es pad az Y7). Az ATtiny RESET-je csak a belső felhúzáson van (a gyári panelen is), a PB0
   (a firmware szerint állandóan alacsony kimenet) sehová nem kötött.
-- **Az R809/R810/C810/D804** (az LM324-es változat 2. fokozata) a kispanelesen bekötetlen (mért),
+- **Az R809/R810/C810/D804** (az U401/2-vel együtt második proxi-vevőfokozatnak látszik, talán egy korábbi, ATtiny-kispanel
+  nélküli kivitelé) a kispanelesen bekötetlen (mért),
   a D802B katódja lóg (a pozitív csúcsegyenirányító fele, nem kell).
 - **A Vref-nek nincs szűrőkondija:** a helye megvan (a 309-es via a Vref-en, a 310-es a GND-n),
   de egyik panelen sincs beültetve (a rajzon **C1000**, érték nélkül). A zaj a 300 Hz–3 kHz-es sávban ≈ 100× erősítéssel jutna a
@@ -578,7 +579,7 @@ vezettem le (rajz, nem mérve): 1 = „kulcs 0 DEL” sor, 2 = „7 8 9”, 3 = 
 nem. → C433 → R435 10k → **LM324 1-es**, komparátorként (R436 100k a kimenetről a − bemenetre, a D408 a − bemenet és a GND
 között, a + bemenet ≈ 0,18 V az R437/R438 osztóról, lásd lent) → **4051 Y5**. Ez egyezik a PIC felől mért jellel
 (Y5: szabad sugár magas, takart alacsony, 42 µs-os ablak). Az LM324 2-es erősítője
-a proxié (ATtiny-rész), a 4-es nem használt (+ a GND-n, − a kimeneten).
+bekötetlen (lásd a proxinál), a 4-es nem használt (+ a GND-n, − a kimeneten).
 
 **A D408 és az U401/1 (mért a proxison, 2026.11.19.; a régi, 5 V-os munkaponttal számoló
 értelmezés téves volt).** A rajz stimmel: az U401 3-as lába (+) az R437 2,7k-n át az RC-szűrt

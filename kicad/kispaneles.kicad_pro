@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "filename": "kispaneles.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "b62210f2-b419-587c-a476-23089b943613",
+      "Root"
+    ],
+    [
+      "d17d9fac-e57c-54ac-a028-ec16d7df838e",
+      "T\u00e1p"
+    ],
+    [
+      "17aa240b-4ca2-5b30-97b5-f7faaa21ee14",
+      "PIC, 4051, EEPROM"
+    ],
+    [
+      "98a31549-f468-5967-87b3-6c44b9b4d844",
+      "L\u00e9ptet\u0151l\u00e1nc (4094)"
+    ],
+    [
+      "ac8bc40a-9d15-5829-a528-7d0b32ca4bbe",
+      "Kijelz\u0151"
+    ],
+    [
+      "55de116a-769e-5cd7-b271-5b1404abbbce",
+      "IR-ad\u00f3k \u00e9s sz\u00e1mlapvil\u00e1g\u00edt\u00e1s"
+    ],
+    [
+      "dbf8e611-1110-5621-9133-8e84e8d95417",
+      "IR-vev\u0151k \u00e9s billenty\u0171zet-er\u0151s\u00edt\u0151"
+    ],
+    [
+      "f2e34a78-8876-5fc2-bb38-c1a458d96b04",
+      "Vonalmeghajt\u00f3 \u00e9s DAC"
+    ],
+    [
+      "b90c9b38-6208-5a32-a8c3-1649b58df4a4",
+      "Vonali vev\u0151"
+    ],
+    [
+      "8295213e-4fa9-5d37-8a44-fb46bc7bef3e",
+      "Mikrofon \u00e9s n\u00e9m\u00edt\u00e1s"
+    ],
+    [
+      "bb5919ab-84b5-54ac-87c7-3b4247d022eb",
+      "Hangsz\u00f3r\u00f3 \u00e9s billenty\u0171hang"
+    ],
+    [
+      "f5c7f454-3608-5801-9913-6b63e524bcda",
+      "Proxi (125 kHz)"
+    ],
+    [
+      "c3b879f7-4c24-5228-9031-cf68036c2163",
+      "Rel\u00e9k \u00e9s kapcsok"
+    ]
+  ]
+}
