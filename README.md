@@ -9,16 +9,16 @@ fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
 
 | Hely | Tartalom |
 |---|---|
-| `pcbtracer/Codefon-kispaneles/` | a [PCB Tracer](https://pcbtracer.com) projekt: a rajz (JSON), a két oldal igazított fotója (`images/`), netlista (`netlists/`), alkatrészlista (`BOM/`) |
-| `leiras/kozpont_kispaneles.md` | a működés blokkonként (táp, PIC, kijelzőlánc, billentyűzet, vonalmeghajtó, vonali vevő, hangutak, proxi, relék), mérési táblázatokkal |
+| [`pcbtracer/Codefon-kispaneles/`](pcbtracer/Codefon-kispaneles/) | a [PCB Tracer](https://pcbtracer.com) projekt: a rajz (JSON), a két oldal igazított fotója ([`images/`](pcbtracer/Codefon-kispaneles/images/): [előlap](pcbtracer/Codefon-kispaneles/images/front_DSCN0440_aligned.jpg), [hátlap, tükrözve](pcbtracer/Codefon-kispaneles/images/back_DSCN0429_mirrored_aligned.jpg)), netlista ([`netlists/`](pcbtracer/Codefon-kispaneles/netlists/)), alkatrészlista ([`BOM/`](pcbtracer/Codefon-kispaneles/BOM/)) |
+| [`leiras/kozpont_kispaneles.md`](leiras/kozpont_kispaneles.md) | a működés blokkonként (táp, PIC, kijelzőlánc, billentyűzet, vonalmeghajtó, vonali vevő, hangutak, proxi, relék), mérési táblázatokkal |
 | [`kicad/kispaneles.pdf`](kicad/kispaneles.pdf) | **kapcsolási rajz** PDF-ben: blokkvázlat + 12 lap (lásd lent) |
-| `kicad/` | ugyanez KiCad 9 projektként (`kispaneles.kicad_pro`, a lapok `.kicad_sch`, a szimbólumok `kispaneles.kicad_sym`) |
+| [`kicad/`](kicad/) | ugyanez KiCad 9 projektként (`kispaneles.kicad_pro`, a lapok `.kicad_sch`, a szimbólumok `kispaneles.kicad_sym`) |
 | [`kepek/proxis_kispaneles_elolap.jpg`](kepek/proxis_kispaneles_elolap.jpg) | a **proxis** panel előlapja, pixelre ugyanabban a helyzetben, mint a rajz előlapi fotója: rajta a kispanel és a gyárilag beültetett proxi-alkatrészek |
-| [`lakastelefon/`](lakastelefon/) | a **lakástelefon** (digitális lakáskészülék) kapcsolási rajza két változatban, PDF-ben és KiCadben, plusz két átalakítás (128-as lakás, csengőhang halkítása) |
+| [`lakastelefon/`](lakastelefon/) | a **lakástelefon** (digitális lakáskészülék) kapcsolási rajza két változatban, PDF-ben ([fotó alapján](lakastelefon/lakastelefon_foto_alapjan.pdf), [gyári rajz alapján](lakastelefon/lakastelefon_rajz_alapjan.pdf)) és [KiCadben](lakastelefon/kicad/), plusz két átalakítás ([128-as lakás](lakastelefon/README.md#128-as-lakás), [csengőhang halkítása](lakastelefon/README.md#a-csengőhang-halkítása)) |
 
 ## Megnyitás
 
-A <https://pcbtracer.com> oldalon nyisd meg projektként a `pcbtracer/Codefon-kispaneles/` mappát
+A <https://pcbtracer.com> oldalon nyisd meg projektként a [`pcbtracer/Codefon-kispaneles/`](pcbtracer/Codefon-kispaneles/) mappát
 (a böngésző engedélyt kér a mappához; a program percenként ment bele, a régi mentéseket a
 `history/` mappába teszi). Az alkatrészre kattintva látszik az értéke, a funkciója és a
 megjegyzése, a sárga Test Pointokon a mért értékek.
@@ -26,7 +26,7 @@ megjegyzése, a sárga Test Pointokon a mért értékek.
 ## Kapcsolási rajz
 
 **[A kapcsolási rajz PDF-ben (kicad/kispaneles.pdf)](kicad/kispaneles.pdf)**, és KiCad 9 projektként a
-`kicad/` mappában (`kispaneles.kicad_pro`).
+[`kicad/`](kicad/) mappában (`kispaneles.kicad_pro`).
 
 > **A kapcsolási rajz AI-val készült** (Claude), a kézzel visszafejtett nyákrajz (a PCB Tracer
 > projekt netlistája) alapján: a program generálta a lapokat és a vezetékezést, majd a rajz
