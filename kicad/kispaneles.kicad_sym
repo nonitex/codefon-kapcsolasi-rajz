@@ -5280,7 +5280,7 @@
 						(font
 							(size 1.27 1.27))))))
 		(embedded_fonts no))
-	(symbol "R_Potentiometer"
+	(symbol "R_Potentiometer_132"
 		(pin_names
 			(offset 1.016)
 			(hide yes))
@@ -5292,7 +5292,7 @@
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "R_Potentiometer"
+		(property "Value" "R_Potentiometer_132"
 			(at -2.54 0 90)
 			(effects
 				(font
@@ -5327,7 +5327,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(symbol "R_Potentiometer_0_1"
+		(symbol "R_Potentiometer_132_0_1"
 			(rectangle
 				(start 1.016 2.54)
 				(end -1.016 -2.54)
@@ -5356,7 +5356,7 @@
 					(type default))
 				(fill
 					(type none))))
-		(symbol "R_Potentiometer_1_1"
+		(symbol "R_Potentiometer_132_1_1"
 			(pin passive line
 				(at 0 3.81 270)
 				(length 1.27)
@@ -5375,7 +5375,7 @@
 					(effects
 						(font
 							(size 1.27 1.27))))
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)))))
@@ -5386,7 +5386,7 @@
 					(effects
 						(font
 							(size 1.27 1.27))))
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27))))))

@@ -9,7 +9,7 @@
 		(date "2026-11-29")
 		(rev "1")
 		(company "Codefon visszafejtés")
-		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_11_28-23-52-48.json + Codefon-kispaneles_2026_11_29-01-24-22.json")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_02-20-13-34.json + Codefon-kispaneles_2026_12_08-00-05-36.json")
 		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
 		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
 	(lib_symbols)
@@ -89,7 +89,7 @@
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613"
 					(page "3")))))
-	(text "U201 PIC16F648A, X201 20 MHz (proxi nélküli: ZTT kerámia rezonátor; proxis: kristály +\nC1001/C1002). U202 HEF4051 bemeneti multiplexer, U203 24LC64 EEPROM (I2C), J201 2×5\ntüskesor (ICSP + busz). U1001 = üres SSOP-20 tartalék tokhely az U201 netjein. R1000/R1001\nsaját beépítés, gyárilag nincs."
+	(text "U201 PIC16F648A, X201 20 MHz (proxi nélküli: ZTT kerámia rezonátor; proxis: kristály +\nC1001/C1002). U202 HEF4051 bemeneti multiplexer, U203 24LC64 EEPROM (I2C), J201 2×5\ntüskesor (ICSP + busz). U1001 = üres SSOP-20 tartalék tokhely az U201 netjein."
 		(exclude_from_sim no)
 		(at 114.3 78.74 0)
 		(effects

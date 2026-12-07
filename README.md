@@ -14,6 +14,7 @@ fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
 | [`kicad/kispaneles.pdf`](kicad/kispaneles.pdf) | **kapcsolási rajz** PDF-ben: blokkvázlat + 12 lap (lásd lent) |
 | [`kicad/`](kicad/) | ugyanez KiCad 9 projektként (`kispaneles.kicad_pro`, a lapok `.kicad_sch`, a szimbólumok `kispaneles.kicad_sym`) |
 | [`kepek/proxis_kispaneles_elolap.jpg`](kepek/proxis_kispaneles_elolap.jpg) | a **proxis** panel előlapja, pixelre ugyanabban a helyzetben, mint a rajz előlapi fotója: rajta a kispanel és a gyárilag beültetett proxi-alkatrészek |
+| [`kepek/kapuegyseg_atalakitas.jpg`](kepek/kapuegyseg_atalakitas.jpg) | **saját átalakítás**, gyárilag nincs a panelen, ezért a rajzon sem: hová kell forrasztani az R1000-et (2,2 kΩ, átvágott sáv fölött) és az R1001-et (100 kΩ), hogy a tüskesorra kötött kapuegység gépelni tudjon a billentyűzeten és lássa a HEF4051 kimenetét |
 | [`lakastelefon/`](lakastelefon/) | a **lakástelefon** (digitális lakáskészülék) kapcsolási rajza két változatban, PDF-ben ([fotó alapján](lakastelefon/lakastelefon_foto_alapjan.pdf), [gyári rajz alapján](lakastelefon/lakastelefon_rajz_alapjan.pdf)) és [KiCadben](lakastelefon/kicad/), plusz két átalakítás ([128-as lakás](lakastelefon/README.md#128-as-lakás), [csengőhang halkítása](lakastelefon/README.md#a-csengőhang-halkítása)) |
 
 ## Megnyitás

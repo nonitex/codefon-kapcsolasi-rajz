@@ -9,7 +9,7 @@
 		(date "2026-11-29")
 		(rev "1")
 		(company "Codefon visszafejtés")
-		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_11_28-23-52-48.json + Codefon-kispaneles_2026_11_29-01-24-22.json")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_02-20-13-34.json + Codefon-kispaneles_2026_12_08-00-05-36.json")
 		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
 		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
 	(lib_symbols
@@ -1632,7 +1632,7 @@
 							(font
 								(size 1.27 1.27))))))
 			(embedded_fonts no)))
-	(text "U201 PIC16F648A, X201 20 MHz (proxi nélküli: ZTT kerámia rezonátor; proxis: kristály + C1001/C1002). U202 HEF4051 bemeneti multiplexer, U203 24LC64 EEPROM (I2C), J201 2×5 tüskesor (ICSP + busz). U1001 = üres SSOP-20 tartalék tokhely az U201 netjein. R1000/R1001 saját beépítés, gyárilag nincs.\n(Designatorok: 2xx. Proxi nélküli kispanelesről visszafejtve; a csak proxison beültetett alkatrészek Beültetés mezője „proxis”.)"
+	(text "U201 PIC16F648A, X201 20 MHz (proxi nélküli: ZTT kerámia rezonátor; proxis: kristály + C1001/C1002). U202 HEF4051 bemeneti multiplexer, U203 24LC64 EEPROM (I2C), J201 2×5 tüskesor (ICSP + busz). U1001 = üres SSOP-20 tartalék tokhely az U201 netjein.\n(Designatorok: 2xx. Proxi nélküli kispanelesről visszafejtve; a csak proxison beültetett alkatrészek Beültetés mezője „proxis”.)"
 		(exclude_from_sim no)
 		(at 12.7 12.7 0)
 		(effects
@@ -2100,58 +2100,6 @@
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:R")
-		(at 30.48 157.48 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "03576050-ab82-5c8f-9d85-5cdff5b165c9")
-		(property "Reference" "R1000"
-			(at 30.48 154.94 270)
-			(effects
-				(font
-					(size 1.27 1.27))))
-		(property "Value" "2.2k"
-			(at 30.48 160.02 270)
-			(effects
-				(font
-					(size 1.27 1.27))))
-		(property "Footprint" ""
-			(at 30.48 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(property "Datasheet" ""
-			(at 30.48 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(property "Description" "Saját beépítés, gyárilag nincs a panelen. A tüskesoron gyárilag nincs bekötve ez a tüske, de egy ide forrasztott ellenálláson keresztül a tüskéhez csatlakoztatott ESP: gépelni tud a számlapon. (HEF4051 leg 5 (Y5) (= LM324 leg 1))"
-			(at 30.48 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(property "Beültetés" "mindkettő"
-			(at 30.48 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(pin "1"
-			(uuid "85d5e558-1249-50c1-938f-0d1e1dca4c76"))
-		(pin "2"
-			(uuid "d0f972e5-5bc0-53db-959f-dbdf2b2b61a3"))
-		(instances
-			(project "kispaneles"
-				(path "/b62210f2-b419-587c-a476-23089b943613/17aa240b-4ca2-5b30-97b5-f7faaa21ee14"
-					(reference "R1000")
-					(unit 1)))))
-	(symbol
-		(lib_id "kispaneles:R")
 		(at 96.52 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2473,60 +2421,6 @@
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/17aa240b-4ca2-5b30-97b5-f7faaa21ee14"
 					(reference "U202")
-					(unit 1)))))
-	(symbol
-		(lib_id "kispaneles:R")
-		(at 203.2 97.79 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8e5c5c01-1ba1-5166-82f7-622f524cb81e")
-		(property "Reference" "R1001"
-			(at 200.66 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(justify right)))
-		(property "Value" "100k"
-			(at 200.66 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(justify right)))
-		(property "Footprint" ""
-			(at 203.2 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(property "Datasheet" ""
-			(at 203.2 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(property "Description" "Saját beépítés, gyárilag nincs a panelen. A tüskesoron gyárilag nincs bekötve ez a tüske, de egy ide forrasztott ellenálláson keresztül a tüskéhez csatlakoztatott ESP látja: HEF4051 leg 3 (= PIC pin 17 (RA0)): proxi olvasás,  billentyűzet olvasás, nyitógomb (Y1), szinkron (Y2) és a vonal (Y4) forgalmát"
-			(at 203.2 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(property "Beültetés" "mindkettő"
-			(at 203.2 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(hide yes)))
-		(pin "1"
-			(uuid "f0839f5e-0e72-5556-a6de-1de0301ee44f"))
-		(pin "2"
-			(uuid "147e5b23-aba0-5089-bd62-f4a113588070"))
-		(instances
-			(project "kispaneles"
-				(path "/b62210f2-b419-587c-a476-23089b943613/17aa240b-4ca2-5b30-97b5-f7faaa21ee14"
-					(reference "R1001")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:R")
@@ -3902,22 +3796,6 @@
 					(size 1.27 1.27))
 				(justify right)
 				(hide yes))))
-	(global_label "U202_Y5"
-		(shape passive)
-		(at 24.13 157.48 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27))
-			(justify right))
-		(uuid "eb9df322-34e1-5194-bf5e-ba797dd7d55a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.13 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27))
-				(justify right)
-				(hide yes))))
 	(global_label "RB7"
 		(shape passive)
 		(at 48.26 154.94 180)
@@ -3958,14 +3836,6 @@
 				(size 1.27 1.27))
 			(justify left bottom))
 		(uuid "652a593f-0b30-529f-8377-b7b4fe628af8"))
-	(label "J201_NC_2"
-		(at 203.2 92.71 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27))
-			(justify left bottom))
-		(uuid "a37c0097-63d0-5af3-b8d5-9be9068825af"))
 	(global_label "RA1_KERET"
 		(shape passive)
 		(at 182.88 106.68 0)
@@ -4030,14 +3900,6 @@
 				(size 1.27 1.27))
 			(justify right bottom))
 		(uuid "fc472284-02ee-545f-b4d3-b056f446ae10"))
-	(label "J201_NC_2"
-		(at 53.34 162.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27))
-			(justify right bottom))
-		(uuid "c9d2faa3-ec28-55f8-a90d-b056484fa7c5"))
 	(label "SCL"
 		(at 78.74 162.56 0)
 		(fields_autoplaced yes)
@@ -4383,19 +4245,17 @@
 			(justify left bottom))
 		(uuid "372726f0-03e2-5785-8426-a24e2c8984ef"))
 	(no_connect
+		(at 55.88 157.48)
+		(uuid "edd7e67e-95e6-5d36-bf25-e97a84f6f6df"))
+	(no_connect
+		(at 55.88 162.56)
+		(uuid "dc9ec452-e41d-5330-8d07-14d5884baf5c"))
+	(no_connect
 		(at 76.2 160.02)
 		(uuid "2a62158c-5742-581d-9ab0-81845ebc87d8"))
 	(no_connect
 		(at 266.7 119.38)
 		(uuid "61017ae3-7418-583a-a955-a14b05a63326"))
-	(wire
-		(pts
-			(xy 24.13 157.48)
-			(xy 26.67 157.48))
-		(stroke
-			(width 0)
-			(type default))
-		(uuid "2d4c6dd9-3eea-5293-b53e-239e3caae38c"))
 	(wire
 		(pts
 			(xy 30.48 101.6)
@@ -4412,14 +4272,6 @@
 			(width 0)
 			(type default))
 		(uuid "02c0d72e-d039-5b29-9efa-99b3c371378f"))
-	(wire
-		(pts
-			(xy 34.29 157.48)
-			(xy 55.88 157.48))
-		(stroke
-			(width 0)
-			(type default))
-		(uuid "061fb827-55ea-5586-81f1-37c9caa41d54"))
 	(wire
 		(pts
 			(xy 40.64 114.3)
@@ -4492,14 +4344,6 @@
 			(width 0)
 			(type default))
 		(uuid "37f7025e-8e7b-5276-add1-d8aa61ddc54e"))
-	(wire
-		(pts
-			(xy 53.34 162.56)
-			(xy 55.88 162.56))
-		(stroke
-			(width 0)
-			(type default))
-		(uuid "b4c3f696-1210-53a3-a456-bb572e7fde49"))
 	(wire
 		(pts
 			(xy 55.88 106.68)
@@ -4863,11 +4707,11 @@
 	(wire
 		(pts
 			(xy 180.34 104.14)
-			(xy 203.2 104.14))
+			(xy 218.44 104.14))
 		(stroke
 			(width 0)
 			(type default))
-		(uuid "1be8ee47-3272-5ca0-9957-17dea0521f7c"))
+		(uuid "688ffdeb-0fd5-530b-869a-fc69a381ad4f"))
 	(wire
 		(pts
 			(xy 180.34 106.68)
@@ -5036,30 +4880,6 @@
 			(width 0)
 			(type default))
 		(uuid "264aad6c-fae2-56b2-af3b-bc4901a6d8c5"))
-	(wire
-		(pts
-			(xy 203.2 92.71)
-			(xy 203.2 93.98))
-		(stroke
-			(width 0)
-			(type default))
-		(uuid "0578a476-4c7e-53b7-9931-be3888bac2e0"))
-	(wire
-		(pts
-			(xy 203.2 101.6)
-			(xy 203.2 104.14))
-		(stroke
-			(width 0)
-			(type default))
-		(uuid "a4445344-ea03-58df-ba44-f31bdfb0c18f"))
-	(wire
-		(pts
-			(xy 203.2 104.14)
-			(xy 218.44 104.14))
-		(stroke
-			(width 0)
-			(type default))
-		(uuid "4493eff8-7c8f-5425-8fe5-c95058011ae2"))
 	(wire
 		(pts
 			(xy 203.2 139.7)
@@ -5300,11 +5120,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b17ad7f-e3c3-5514-a1a5-b056d624fcd9"))
-	(junction
-		(at 203.2 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5342d3fc-8194-5ac3-90f9-f5b323eefe93"))
 	(junction
 		(at 213.36 134.62)
 		(diameter 0)

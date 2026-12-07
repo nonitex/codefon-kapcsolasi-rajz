@@ -447,9 +447,12 @@ négyszög, 35 ms, a frekvencia és a kitöltés állítható. A CE601 felirata
   munkapont körül ±0,6 V-os határoló (szándékosnak tűnik). → C704 → R706 → a Q503 bázisa
   (a vonalfeszültséget modulálja). A **C704 1 µF** (mért, lent): az R706 1,5k + R510 1k-val
   ≈ 65 Hz-es felüláteresztő, a beszédsávot nem vágja; a hangjel kb. 0,4-szerese jut a bázisra
-  (R510 / (R706 + R510), ha a DAC kimenete merev). Erre a pontra a **C705** a **VR702** (10k trimmer)
-  csúszkájáról is jelet visz: a VR702 a vett hang (R711/C711 pont, R707 100k-n át) egy részét keveri
-  a mikrofonjelhez. Valószínűleg visszhang- vagy hibridkiegyenlítés.
+  (R510 / (R706 + R510), ha a DAC kimenete merev). Erre a pontra a **C705** a **VR702**-ről (10k trimmer)
+  is jelet visz: a vett hang (R711/C711 pont, R707 100k-n át) a VR702 **csúszkájára** jut, a pálya egyik vége a GND-n,
+  a másik a C705-ön van; a VR702 így állítható osztóként adagolja a vett hang egy részét a
+  mikrofonjelhez. (A trimmerek talpán a magányos pad a csúszka: a VR711-en mérve, 2026.12.07.;
+  a KiCad-rajz addig mindhárom trimmernél a 2-es padot rajzolta csúszkának. A VR711 ezen a panelen
+  maximumra volt tekerve, a csúszka az R712 felőli végen.) Valószínűleg visszhang- vagy hibridkiegyenlítés.
 - **Vonal → hangszóró:** Q601 kollektora → R711 10k → (C711 a GND-re, aluláteresztő) →
   C712 → R712 10k → (R731, **VR711** hangerő-trimmer) → C713 → R713 10k → **TL074 3-as**
   (invertáló, R714 20k ∥ C714) → R715 10k → **TL074 4-es** (R716 100k visszacsatolás a
@@ -477,7 +480,7 @@ négyszög, 35 ms, a frekvencia és a kitöltés állítható. A CE601 felirata
     lemérni. Ugyanígy a C705 és a C713.
   - **Kétséges a VR702-es keverés értelmezése:** a D701 pontja (a C705 ide köt) az U701/1 visszacsatolási
     pontja (az R704 innen megy vissza), ezért a hurok kis impedanciásan tartja (≈ R705 / hurokerősítés,
-    néhányszor 10 Ω beszédfrekvencián). A VR702 csúszkájáról a C705-ön át érkező jel így erősen
+    néhányszor 10 Ω beszédfrekvencián). A VR702-ről a C705-ön át érkező jel így erősen
     (beszédfrekvencián ≈ 30–40 dB-lel) csillapodik, amíg a D701 nem korlátoz. Szkóppal ezen a ponton, a VR702
     állításával lehetne eldönteni, hat-e egyáltalán.
 - **Billentyűhang:** RB1 → C731 → R731 → a VR711 felső vége (a hangszóró útja).
