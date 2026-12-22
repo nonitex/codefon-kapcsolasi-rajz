@@ -1,0 +1,1109 @@
+{
+  "design_info": {
+    "name": "MKT-lakaskeszulek",
+    "version": "1.0",
+    "date": "2026-12-21"
+  },
+  "components": [
+    {
+      "designator": "BR1",
+      "package": "",
+      "part_number": "MB6F",
+      "description": "Graetz-híd",
+      "pins": [
+        {
+          "number": "1",
+          "name": "+",
+          "type": "passive",
+          "node_id": "node_n_9_25"
+        },
+        {
+          "number": "2",
+          "name": "-",
+          "type": "passive",
+          "node_id": "node_n_8_24"
+        },
+        {
+          "number": "3",
+          "name": "~",
+          "type": "passive",
+          "node_id": "node_n_2_18"
+        },
+        {
+          "number": "4",
+          "name": "~",
+          "type": "passive",
+          "node_id": "node_n_6_12"
+        }
+      ]
+    },
+    {
+      "designator": "C1",
+      "package": "",
+      "part_number": "47uF 25V",
+      "value": "47uF",
+      "tolerance": "+/-20%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "-",
+          "type": "passive",
+          "node_id": "node_n_8_24"
+        },
+        {
+          "number": "2",
+          "name": "+",
+          "type": "passive",
+          "node_id": "node_n_13_28"
+        }
+      ]
+    },
+    {
+      "designator": "C2",
+      "package": "",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_14_33"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_12_41"
+        }
+      ]
+    },
+    {
+      "designator": "C4",
+      "package": "",
+      "value": "4.7uF",
+      "tolerance": "+/-20%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "-",
+          "type": "passive",
+          "node_id": "node_n_5_11"
+        },
+        {
+          "number": "2",
+          "name": "+",
+          "type": "passive",
+          "node_id": "node_n_4_5"
+        }
+      ]
+    },
+    {
+      "designator": "C5",
+      "package": "",
+      "value": "1uF",
+      "tolerance": "+/-20%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "-",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        },
+        {
+          "number": "2",
+          "name": "+",
+          "type": "passive",
+          "node_id": "node_n_3_2"
+        }
+      ]
+    },
+    {
+      "designator": "CN1",
+      "package": "",
+      "description": "4 pólusú csavaros sorkapocs",
+      "pins": [
+        {
+          "number": "1",
+          "name": "Z",
+          "type": "passive",
+          "node_id": "node_n_7_13"
+        },
+        {
+          "number": "2",
+          "name": "A",
+          "type": "passive",
+          "node_id": "node_n_5_11"
+        },
+        {
+          "number": "3",
+          "name": "K-",
+          "type": "passive",
+          "node_id": "node_n_6_12"
+        },
+        {
+          "number": "4",
+          "name": "L+",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        }
+      ]
+    },
+    {
+      "designator": "CN2",
+      "package": "",
+      "description": "4 pólusú fehér csatlakozó a kagylóhoz",
+      "pins": [
+        {
+          "number": "1",
+          "name": "sp",
+          "type": "passive",
+          "node_id": "node_n_6_12"
+        },
+        {
+          "number": "2",
+          "name": "sp",
+          "type": "passive",
+          "node_id": "node_n_5_11"
+        },
+        {
+          "number": "3",
+          "name": "m-",
+          "type": "passive",
+          "node_id": "node_n_8_24"
+        },
+        {
+          "number": "4",
+          "name": "m+",
+          "type": "passive",
+          "node_id": "node_n_14_33"
+        }
+      ]
+    },
+    {
+      "designator": "J1",
+      "package": "",
+      "description": "2 pólusú tüskesor jumperrel, felirat 2H",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_6_12"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_7_13"
+        }
+      ]
+    },
+    {
+      "designator": "R1",
+      "package": "",
+      "part_number": "512",
+      "value": "5.1kOhm",
+      "tolerance": "+/-5%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_13_28"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_14_33"
+        }
+      ]
+    },
+    {
+      "designator": "R2",
+      "package": "",
+      "part_number": "101",
+      "value": "100Ohm",
+      "tolerance": "+/-5%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_13_28"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_9_25"
+        }
+      ]
+    },
+    {
+      "designator": "R3",
+      "package": "",
+      "part_number": "623",
+      "value": "62kOhm",
+      "tolerance": "+/-5%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_12_41"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_8_24"
+        }
+      ]
+    },
+    {
+      "designator": "R4",
+      "package": "",
+      "part_number": "220",
+      "value": "22Ohm",
+      "tolerance": "+/-5%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_11_38"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_8_24"
+        }
+      ]
+    },
+    {
+      "designator": "R5",
+      "package": "",
+      "part_number": "224",
+      "value": "220kOhm",
+      "tolerance": "+/-5%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_13_28"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_12_41"
+        }
+      ]
+    },
+    {
+      "designator": "R6",
+      "package": "",
+      "part_number": "152",
+      "value": "1.5kOhm",
+      "tolerance": "+/-5%",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_3_2"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_4_5"
+        }
+      ]
+    },
+    {
+      "designator": "SW1",
+      "package": "",
+      "description": "nagy kék nyomógomb, 4 láb",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_2_18"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_2_18"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        }
+      ]
+    },
+    {
+      "designator": "SW2",
+      "package": "",
+      "description": "rugós fémlemezes érintkezo",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "type": "passive",
+          "node_id": "node_n_1_1"
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "type": "passive",
+          "node_id": "node_n_7_13"
+        }
+      ]
+    },
+    {
+      "designator": "SW3",
+      "package": "",
+      "description": "tolókapcsoló a panel szélén",
+      "pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "type": "passive",
+          "node_id": "node_n_3_2"
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "type": "passive",
+          "node_id": "node_n_4_5"
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "type": "passive",
+          "node_id": "node_n_15_6"
+        }
+      ]
+    },
+    {
+      "designator": "T1",
+      "package": "",
+      "part_number": "BC807-25",
+      "pins": [
+        {
+          "number": "1",
+          "name": "Base",
+          "type": "passive",
+          "node_id": "node_n_10_36"
+        },
+        {
+          "number": "2",
+          "name": "Emitter",
+          "type": "passive",
+          "node_id": "node_n_9_25"
+        },
+        {
+          "number": "3",
+          "name": "Collector",
+          "type": "passive",
+          "node_id": "node_n_11_38"
+        }
+      ]
+    },
+    {
+      "designator": "T2",
+      "package": "",
+      "part_number": "BC847B",
+      "pins": [
+        {
+          "number": "1",
+          "name": "Base",
+          "type": "passive",
+          "node_id": "node_n_12_41"
+        },
+        {
+          "number": "2",
+          "name": "Emitter",
+          "type": "passive",
+          "node_id": "node_n_11_38"
+        },
+        {
+          "number": "3",
+          "name": "Collector",
+          "type": "passive",
+          "node_id": "node_n_10_36"
+        }
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "name": "N$1",
+      "numeric_name": "N$1",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_1_1",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "C5",
+              "pin": "1",
+              "pin_name": "-",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW2",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW1",
+              "pin": "3",
+              "pin_name": "3",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW1",
+              "pin": "4",
+              "pin_name": "4",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN1",
+              "pin": "4",
+              "pin_name": "L+",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW2",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW2",
+              "pin": "3",
+              "pin_name": "3",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$10",
+      "numeric_name": "N$10",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_10_36",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "T1",
+              "pin": "1",
+              "pin_name": "Base",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "T2",
+              "pin": "3",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$11",
+      "numeric_name": "N$11",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_11_38",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "T1",
+              "pin": "3",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "T2",
+              "pin": "2",
+              "pin_name": "Emitter",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R4",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$12",
+      "numeric_name": "N$12",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_12_41",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "T2",
+              "pin": "1",
+              "pin_name": "Base",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R3",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R5",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C2",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$13",
+      "numeric_name": "N$13",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_13_28",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R2",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C1",
+              "pin": "2",
+              "pin_name": "+",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R5",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R1",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$14",
+      "numeric_name": "N$14",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_14_33",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R1",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C2",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN2",
+              "pin": "4",
+              "pin_name": "m+",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$15",
+      "numeric_name": "N$15",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_15_6",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "SW3",
+              "pin": "3",
+              "pin_name": "3",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$2",
+      "numeric_name": "N$2",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_2_18",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "SW1",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW1",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "BR1",
+              "pin": "3",
+              "pin_name": "~",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$3",
+      "numeric_name": "N$3",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_3_2",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "C5",
+              "pin": "2",
+              "pin_name": "+",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW3",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R6",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$4",
+      "numeric_name": "N$4",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_4_5",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "SW3",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R6",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C4",
+              "pin": "2",
+              "pin_name": "+",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$5",
+      "numeric_name": "N$5",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_5_11",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "C4",
+              "pin": "1",
+              "pin_name": "-",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN1",
+              "pin": "2",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN2",
+              "pin": "2",
+              "pin_name": "sp",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$6",
+      "numeric_name": "N$6",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_6_12",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "J1",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN1",
+              "pin": "3",
+              "pin_name": "K-",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN2",
+              "pin": "1",
+              "pin_name": "sp",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "BR1",
+              "pin": "4",
+              "pin_name": "~",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$7",
+      "numeric_name": "N$7",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_7_13",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "J1",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN1",
+              "pin": "1",
+              "pin_name": "Z",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "SW2",
+              "pin": "4",
+              "pin_name": "4",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$8",
+      "numeric_name": "N$8",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_8_24",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "BR1",
+              "pin": "2",
+              "pin_name": "-",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R4",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CN2",
+              "pin": "3",
+              "pin_name": "m-",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R3",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C1",
+              "pin": "1",
+              "pin_name": "-",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$9",
+      "numeric_name": "N$9",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_9_25",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "BR1",
+              "pin": "1",
+              "pin_name": "+",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "T1",
+              "pin": "2",
+              "pin_name": "Emitter",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R2",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    }
+  ],
+  "test_points": []
+}
