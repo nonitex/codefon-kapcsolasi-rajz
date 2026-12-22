@@ -1,16 +1,16 @@
 {
   "version": 1,
   "fileType": "PCB_REVERSE_ENGINEERING_AUTOSAVE",
-  "savedAt": "2026-12-22T01:45:46.000Z",
+  "savedAt": "2026-12-22T02:28:08.926Z",
   "view": {
     "currentView": "overlay",
-    "viewScale": 0.7464959999999999,
+    "viewScale": 0.48710958904109586,
     "cameraWorldCenter": {
-      "x": -211.4636587095972,
-      "y": -238.40843649510825
+      "x": 136.38272542347445,
+      "y": -165.94486159153325
     },
     "showBothLayers": true,
-    "selectedDrawingLayer": "bottom"
+    "selectedDrawingLayer": "top"
   },
   "images": {
     "top": {
@@ -4139,7 +4139,7 @@
     "pinNumberPosition": "upper-right",
     "pinNumberFontSize": 12,
     "transparency": 100,
-    "isBottomView": true
+    "isBottomView": false
   },
   "autoSave": {
     "enabled": true,
@@ -4276,10 +4276,10 @@
     }
   },
   "projectStats": {
-    "sessionCount": 4,
+    "sessionCount": 7,
     "lastPromptDate": null,
     "lastPromptSession": 0,
-    "totalWorkTimeMs": 4320000,
+    "totalWorkTimeMs": 5010000,
     "donatedDate": null,
     "declinedDate": null,
     "bomsGenerated": 0,

@@ -1,6 +1,6 @@
 # Codefon kispaneles központ: visszafejtett nyákrajz
 
-[![A főpanel a PCB Tracerben](kepek/pcbtracer_kepernyo.png)](kepek/pcbtracer_kepernyo.png)
+[![A főpanel a PCB Tracerben, rétegenként](kepek/pcbtracer_retegek.webp)](kepek/pcbtracer_retegek.webp)
 
 A **Codefon** kaputelefon-rendszer központjának "kispaneles" néven ismert verziója (PIC16F648A, fényhidas billentyűzet, 125 kHz-es proxi olvasó)
 fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
@@ -15,9 +15,9 @@ fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
 | [`kicad/`](kicad/) | ugyanez KiCad 9 projektként (`kispaneles.kicad_pro`, a lapok `.kicad_sch`, a szimbólumok `kispaneles.kicad_sym`) |
 | [`kepek/proxis_kispaneles_elolap.jpg`](kepek/proxis_kispaneles_elolap.jpg) | a **proxis** panel előlapja, pixelre ugyanabban a helyzetben, mint a rajz előlapi fotója: rajta a kispanel és a gyárilag beültetett proxi-alkatrészek |
 | [`kepek/kapuegyseg_atalakitas.jpg`](kepek/kapuegyseg_atalakitas.jpg) | **saját átalakítás**, gyárilag nincs a panelen, ezért a rajzon sem: hová kell forrasztani az R1000-et (2,2 kΩ, átvágott sáv fölött) és az R1001-et (100 kΩ), hogy a tüskesorra kötött kapuegység gépelni tudjon a billentyűzeten és lássa a HEF4051 kimenetét |
-| [`lakastelefon-digitalis/`](lakastelefon-digitalis/) | a **lakástelefon** (digitális lakáskészülék) kapcsolási rajza két változatban, PDF-ben ([fotó alapján](lakastelefon-digitalis/lakastelefon_foto_alapjan.pdf), [gyári rajz alapján](lakastelefon-digitalis/lakastelefon_rajz_alapjan.pdf)) és [KiCadben](lakastelefon-digitalis/kicad/), plusz két átalakítás ([128-as lakás](lakastelefon-digitalis/README.md#128-as-lakás), [csengőhang halkítása](lakastelefon-digitalis/README.md#a-csengőhang-halkítása)) |
-| [`lakastelefon-MKT/`](lakastelefon-MKT/) | egy **MKT lakástelefon** (analóg, 1+n rendszerű, Andalúzia) visszafejtett nyákrajza PCB Tracer projektként, [bekötéssel és a kapcsolók leírásával](lakastelefon-MKT/README.md) |
-| [`mkt-modul/`](mkt-modul/) | az **MKT modul** visszafejtett nyákrajza PCB Tracer projektként és [leírása](mkt-modul/README.md): ezzel működnek a régi MKT lakástelefonok a Codefon központon |
+| [`lakastelefon-digitalis/`](lakastelefon-digitalis/)<br><a href="lakastelefon-digitalis/"><img src="kepek/lakastelefon-digitalis_belyeg.webp" width="240" alt="A digitális lakástelefon kapcsolási rajza"></a> | a **lakástelefon** (digitális lakáskészülék) kapcsolási rajza két változatban, PDF-ben ([fotó alapján](lakastelefon-digitalis/lakastelefon_foto_alapjan.pdf), [gyári rajz alapján](lakastelefon-digitalis/lakastelefon_rajz_alapjan.pdf)) és [KiCadben](lakastelefon-digitalis/kicad/), plusz két átalakítás ([128-as lakás](lakastelefon-digitalis/README.md#128-as-lakás), [csengőhang halkítása](lakastelefon-digitalis/README.md#a-csengőhang-halkítása)) |
+| [`lakastelefon-MKT/`](lakastelefon-MKT/)<br><a href="lakastelefon-MKT/"><img src="kepek/lakastelefon-MKT_belyeg.webp" width="240" alt="Az MKT lakástelefon nyákrajza"></a> | egy **MKT lakástelefon** (analóg, 1+n rendszerű, Andalúzia) visszafejtett nyákrajza PCB Tracer projektként, [bekötéssel és a kapcsolók leírásával](lakastelefon-MKT/README.md) |
+| [`mkt-modul/`](mkt-modul/)<br><a href="mkt-modul/"><img src="kepek/mkt-modul_belyeg.webp" width="240" alt="Az MKT modul nyákrajza"></a> | az **MKT modul** visszafejtett nyákrajza PCB Tracer projektként és [leírása](mkt-modul/README.md): ezzel működnek a régi MKT lakástelefonok a Codefon központon |
 
 ## Megnyitás
 
