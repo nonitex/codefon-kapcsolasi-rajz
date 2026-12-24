@@ -2,7 +2,7 @@
   "design_info": {
     "name": "Codefon-kispaneles",
     "version": "1.0",
-    "date": "2026-12-02"
+    "date": "2026-12-24"
   },
   "components": [
     {
@@ -3976,9 +3976,9 @@
     {
       "designator": "R101",
       "package": "",
-      "value": "68Ohm",
+      "value": "1.3Ohm",
       "tolerance": "+/-5%",
-      "description": "+15V_RAW → stabilizátorok (mérve 1,3 Ω) / Blue-Grey-Black-Silver. Áramkörben mérve 1.3 Ohm",
+      "description": "+15V_RAW → stabilizátorok. 1,3 Ω, üzem közben mérve (2026.12.24.): 99,6 Ω terhelés a tüskesor 5 V és GND tüskéje között (5,066 V, 50,9 mA), az R101-en 281,8 mV terhelve és 214,3 mV a terhelés leforrasztása után: 67,5 mV / 50,9 mA = 1,33 Ω. Nyugalomban ~214 mV, ~160 mA (78M12 + 78M05). A korábban leolvasott színkód (kék-szürke-fekete-ezüst, 68 Ω) téves.",
       "pins": [
         {
           "number": "1",
@@ -8056,8 +8056,8 @@
             {
               "type": "via",
               "ref": "via_391",
-              "x": -2560.7665,
-              "y": -219.3518
+              "x": -3123.2665,
+              "y": -26.2962
             },
             {
               "type": "component_pin",
@@ -8083,8 +8083,8 @@
             {
               "type": "via",
               "ref": "via_402",
-              "x": -2921.4918,
-              "y": -176.9136
+              "x": -3483.9918,
+              "y": 16.142
             },
             {
               "type": "component_pin",
@@ -8117,8 +8117,8 @@
             {
               "type": "via",
               "ref": "via_375",
-              "x": -1210.4579,
-              "y": 139.4445
+              "x": -1772.9579,
+              "y": 332.5001
             },
             {
               "type": "component_pin",
@@ -8179,8 +8179,8 @@
             {
               "type": "via",
               "ref": "via_347",
-              "x": -1525.1305,
-              "y": 1173.2299
+              "x": -2087.6305,
+              "y": 1366.2855
             },
             {
               "type": "component_pin",
@@ -8199,8 +8199,8 @@
             {
               "type": "via",
               "ref": "via_349",
-              "x": -1129.683,
-              "y": 1182.875
+              "x": -1692.183,
+              "y": 1375.9306
             },
             {
               "type": "component_pin",
@@ -8247,8 +8247,8 @@
             {
               "type": "via",
               "ref": "via_302",
-              "x": -1542.8131,
-              "y": 1706.9233
+              "x": -2105.3131,
+              "y": 1899.9789
             },
             {
               "type": "component_pin",
@@ -8260,14 +8260,14 @@
             {
               "type": "via",
               "ref": "via_301",
-              "x": -1337.0518,
-              "y": 1801.7664
+              "x": -1899.5518,
+              "y": 1994.822
             },
             {
               "type": "via",
               "ref": "via_304",
-              "x": -1925.4006,
-              "y": 1825.8791
+              "x": -2486.9006,
+              "y": 2016.9347
             },
             {
               "type": "component_pin",
@@ -8293,8 +8293,8 @@
             {
               "type": "via",
               "ref": "via_299",
-              "x": -924.5292,
-              "y": 1867.2818
+              "x": -1487.0292,
+              "y": 2060.3374
             },
             {
               "type": "component_pin",
@@ -8313,8 +8313,8 @@
             {
               "type": "via",
               "ref": "via_352",
-              "x": -765.3856,
-              "y": 1242.5679
+              "x": -1327.8856,
+              "y": 1435.6235
             },
             {
               "type": "component_pin",
@@ -8375,8 +8375,8 @@
             {
               "type": "via",
               "ref": "via_313",
-              "x": -2455.879,
-              "y": 1795.3364
+              "x": -3018.379,
+              "y": 1988.392
             },
             {
               "type": "component_pin",
@@ -8409,8 +8409,8 @@
             {
               "type": "via",
               "ref": "via_316",
-              "x": -2795.0636,
-              "y": 1645.8379
+              "x": -3357.5636,
+              "y": 1838.8935
             },
             {
               "type": "component_pin",
@@ -8429,8 +8429,8 @@
             {
               "type": "via",
               "ref": "via_315",
-              "x": -2973.7123,
-              "y": 1789.1214
+              "x": -3536.2123,
+              "y": 1982.177
             },
             {
               "type": "component_pin",
@@ -8456,8 +8456,8 @@
             {
               "type": "via",
               "ref": "via_463",
-              "x": -3226.3653,
-              "y": 1731.0135
+              "x": -3788.8653,
+              "y": 1924.0691
             },
             {
               "type": "component_pin",
@@ -8483,8 +8483,8 @@
             {
               "type": "via",
               "ref": "via_320",
-              "x": -2926.8795,
-              "y": 1438.4691
+              "x": -3489.3795,
+              "y": 1631.5247
             },
             {
               "type": "component_pin",
@@ -8503,8 +8503,8 @@
             {
               "type": "via",
               "ref": "via_384",
-              "x": -2092.9455,
-              "y": -364.0987
+              "x": -2655.4455,
+              "y": -171.0431
             },
             {
               "type": "component_pin",
@@ -8544,8 +8544,8 @@
             {
               "type": "via",
               "ref": "via_434",
-              "x": -3980.5196,
-              "y": 1082.7315
+              "x": -4543.0196,
+              "y": 1275.7871
             },
             {
               "type": "component_pin",
@@ -8578,8 +8578,8 @@
             {
               "type": "via",
               "ref": "via_412",
-              "x": -3664.1616,
-              "y": -708.6049
+              "x": -4226.6616,
+              "y": -515.5493
             },
             {
               "type": "component_pin",
@@ -8654,8 +8654,8 @@
             {
               "type": "via",
               "ref": "via_444",
-              "x": -3833.9147,
-              "y": -232.8549
+              "x": -4396.4147,
+              "y": -39.7993
             },
             {
               "type": "component_pin",
@@ -8702,14 +8702,14 @@
             {
               "type": "pad",
               "ref": "pad_764",
-              "x": -1719.1666,
-              "y": 318.2477
+              "x": -2281.6666,
+              "y": 511.3033
             },
             {
               "type": "pad",
               "ref": "pad_1138",
-              "x": -1664.9543,
-              "y": 318.2477
+              "x": -2227.4543,
+              "y": 511.3033
             },
             {
               "type": "component_pin",
@@ -8721,8 +8721,8 @@
             {
               "type": "pad",
               "ref": "pad_1139",
-              "x": -1664.9543,
-              "y": 289.7477
+              "x": -2227.4543,
+              "y": 482.8033
             },
             {
               "type": "component_pin",
@@ -8734,14 +8734,14 @@
             {
               "type": "pad",
               "ref": "pad_1141",
-              "x": -1719.1666,
-              "y": 245.7477
+              "x": -2281.6666,
+              "y": 438.8033
             },
             {
               "type": "pad",
               "ref": "pad_1142",
-              "x": -1719.1666,
-              "y": 289.7477
+              "x": -2281.6666,
+              "y": 482.8033
             },
             {
               "type": "component_pin",
@@ -8767,20 +8767,20 @@
             {
               "type": "via",
               "ref": "via_297",
-              "x": -4458.3463,
-              "y": 1090.7982
+              "x": -5020.8463,
+              "y": 1283.8538
             },
             {
               "type": "via",
               "ref": "via_295",
-              "x": -4191.3582,
-              "y": 1149.4053
+              "x": -4753.8582,
+              "y": 1342.4609
             },
             {
               "type": "via",
               "ref": "via_296",
-              "x": -4192.2884,
-              "y": 1090.7982
+              "x": -4754.7884,
+              "y": 1283.8538
             },
             {
               "type": "component_pin",
@@ -8806,26 +8806,26 @@
             {
               "type": "via",
               "ref": "via_1099",
-              "x": -2832.0793,
-              "y": 534.9317
+              "x": -3394.5793,
+              "y": 727.9873
             },
             {
               "type": "via",
               "ref": "via_1102",
-              "x": -2361.129,
-              "y": 526.5334
+              "x": -2923.629,
+              "y": 719.589
             },
             {
               "type": "via",
               "ref": "via_413",
-              "x": -3342.0164,
-              "y": -565.5282
+              "x": -3904.5164,
+              "y": -372.4726
             },
             {
               "type": "via",
               "ref": "via_445",
-              "x": -3877.2819,
-              "y": -454.9043
+              "x": -4439.7819,
+              "y": -261.8487
             },
             {
               "type": "component_pin",
@@ -8879,8 +8879,8 @@
             {
               "type": "via",
               "ref": "via_405",
-              "x": -2345.7171,
-              "y": 30.4198
+              "x": -2908.2171,
+              "y": 223.4754
             },
             {
               "type": "component_pin",
@@ -8927,8 +8927,8 @@
             {
               "type": "via",
               "ref": "via_102",
-              "x": -2005.4407,
-              "y": -500.9947
+              "x": -2567.9407,
+              "y": -307.9391
             },
             {
               "type": "component_pin",
@@ -8982,32 +8982,32 @@
             {
               "type": "via",
               "ref": "via_344",
-              "x": -1583.0009,
-              "y": 695.7993
+              "x": -2145.5009,
+              "y": 888.8549
             },
             {
               "type": "via",
               "ref": "via_383",
-              "x": -2087.1585,
-              "y": -236.7839
+              "x": -2649.6585,
+              "y": -43.7283
             },
             {
               "type": "via",
               "ref": "via_385",
-              "x": -2128.6678,
-              "y": -428.7562
+              "x": -2691.1678,
+              "y": -235.7006
             },
             {
               "type": "via",
               "ref": "via_404",
-              "x": -2036.8622,
-              "y": -179.9136
+              "x": -2599.3622,
+              "y": 13.142
             },
             {
               "type": "via",
               "ref": "via_460",
-              "x": -3218.5597,
-              "y": 1526.4044
+              "x": -3781.0597,
+              "y": 1719.46
             },
             {
               "type": "component_pin",
@@ -9123,8 +9123,8 @@
             {
               "type": "via",
               "ref": "via_348",
-              "x": -1312.1166,
-              "y": 1223.8852
+              "x": -1874.6166,
+              "y": 1416.9408
             },
             {
               "type": "component_pin",
@@ -9157,8 +9157,8 @@
             {
               "type": "via",
               "ref": "via_366",
-              "x": -3102.0981,
-              "y": 1531.7047
+              "x": -3664.5981,
+              "y": 1724.7603
             },
             {
               "type": "component_pin",
@@ -9177,38 +9177,38 @@
             {
               "type": "via",
               "ref": "via_322",
-              "x": -3024.9376,
-              "y": 1271.288
+              "x": -3587.4376,
+              "y": 1464.3436
             },
             {
               "type": "via",
               "ref": "via_411",
-              "x": -2938.711,
-              "y": 29.3488
+              "x": -3501.211,
+              "y": 222.4044
             },
             {
               "type": "via",
               "ref": "via_330",
-              "x": -2996.0024,
-              "y": 377.5123
+              "x": -3558.5024,
+              "y": 570.5679
             },
             {
               "type": "via",
               "ref": "via_439",
-              "x": -3282.2171,
-              "y": 911.0494
+              "x": -3842.7171,
+              "y": 1103.105
             },
             {
               "type": "via",
               "ref": "via_319",
-              "x": -2753.2684,
-              "y": 1477.0493
+              "x": -3315.7684,
+              "y": 1670.1049
             },
             {
               "type": "via",
               "ref": "via_323",
-              "x": -2880.2617,
-              "y": 1071.9567
+              "x": -3442.7617,
+              "y": 1265.0123
             },
             {
               "type": "component_pin",
@@ -9234,8 +9234,8 @@
             {
               "type": "via",
               "ref": "via_443",
-              "x": -3669.9486,
-              "y": 100.8642
+              "x": -4232.4486,
+              "y": 293.9198
             },
             {
               "type": "component_pin",
@@ -9247,14 +9247,14 @@
             {
               "type": "via",
               "ref": "via_340",
-              "x": -1775.9021,
-              "y": 321.2494
+              "x": -2338.4021,
+              "y": 514.305
             },
             {
               "type": "via",
               "ref": "via_341",
-              "x": -1775.9021,
-              "y": 525.2258
+              "x": -2338.4021,
+              "y": 718.2814
             },
             {
               "type": "component_pin",
@@ -9273,8 +9273,8 @@
             {
               "type": "via",
               "ref": "via_438",
-              "x": -3662.2326,
-              "y": 770.2315
+              "x": -4224.7326,
+              "y": 963.2871
             },
             {
               "type": "component_pin",
@@ -9377,8 +9377,8 @@
             {
               "type": "via",
               "ref": "via_303",
-              "x": -1909.3255,
-              "y": 1769.6162
+              "x": -2471.8255,
+              "y": 1962.6718
             },
             {
               "type": "component_pin",
@@ -9397,8 +9397,8 @@
             {
               "type": "via",
               "ref": "via_307",
-              "x": -1987.0935,
-              "y": 1450.9367
+              "x": -2549.5935,
+              "y": 1643.9923
             },
             {
               "type": "component_pin",
@@ -9445,14 +9445,14 @@
             {
               "type": "via",
               "ref": "via_317",
-              "x": -2682.5379,
-              "y": 1575.715
+              "x": -3245.0379,
+              "y": 1768.7706
             },
             {
               "type": "via",
               "ref": "via_461",
-              "x": -3156.6893,
-              "y": 1568.7717
+              "x": -3719.1893,
+              "y": 1761.8273
             },
             {
               "type": "component_pin",
@@ -9527,8 +9527,8 @@
             {
               "type": "via",
               "ref": "via_387",
-              "x": -2377.5813,
-              "y": -412.3241
+              "x": -2940.0813,
+              "y": -219.2685
             },
             {
               "type": "component_pin",
@@ -9547,20 +9547,20 @@
             {
               "type": "via",
               "ref": "via_1033",
-              "x": -2189.9918,
-              "y": -272.8796
+              "x": -2752.4918,
+              "y": -79.824
             },
             {
               "type": "via",
               "ref": "via_1072",
-              "x": -2347.0536,
-              "y": -256.8796
+              "x": -2909.5536,
+              "y": -63.824
             },
             {
               "type": "via",
               "ref": "via_382",
-              "x": -1901.0443,
-              "y": -230.1389
+              "x": -2463.5443,
+              "y": -37.0833
             },
             {
               "type": "component_pin",
@@ -9593,20 +9593,20 @@
             {
               "type": "via",
               "ref": "via_403",
-              "x": -2860.5505,
-              "y": -170.4105
+              "x": -3423.0505,
+              "y": 22.6451
             },
             {
               "type": "via",
               "ref": "via_400",
-              "x": -2963.1431,
-              "y": -65.1728
+              "x": -3525.6431,
+              "y": 127.8828
             },
             {
               "type": "via",
               "ref": "via_399",
-              "x": -3023.7295,
-              "y": -84.321
+              "x": -3586.2295,
+              "y": 108.7346
             },
             {
               "type": "component_pin",
@@ -9632,44 +9632,44 @@
             {
               "type": "via",
               "ref": "via_415",
-              "x": -3669.9486,
-              "y": -119.0432
+              "x": -4232.4486,
+              "y": 74.0124
             },
             {
               "type": "via",
               "ref": "via_442",
-              "x": -3660.3036,
-              "y": 60.355
+              "x": -4222.8036,
+              "y": 253.4106
             },
             {
               "type": "via",
               "ref": "via_437",
-              "x": -3676.6647,
-              "y": 815.3148
+              "x": -4239.1647,
+              "y": 1008.3704
             },
             {
               "type": "via",
               "ref": "via_355",
-              "x": -1102.6591,
-              "y": 476.3742
+              "x": -1667.1591,
+              "y": 668.4298
             },
             {
               "type": "via",
               "ref": "via_354",
-              "x": -1102.6591,
-              "y": 552.9459
+              "x": -1665.1591,
+              "y": 746.0015
             },
             {
               "type": "via",
               "ref": "via_373",
-              "x": -992.5505,
-              "y": 58.4259
+              "x": -1555.0505,
+              "y": 251.4815
             },
             {
               "type": "via",
               "ref": "via_367",
-              "x": -1007.5122,
-              "y": 245.6965
+              "x": -1570.0122,
+              "y": 438.7521
             },
             {
               "type": "component_pin",
@@ -9702,8 +9702,8 @@
             {
               "type": "via",
               "ref": "via_308",
-              "x": -1526.953,
-              "y": 1318.3359
+              "x": -2089.453,
+              "y": 1511.3915
             },
             {
               "type": "component_pin",
@@ -9722,8 +9722,8 @@
             {
               "type": "via",
               "ref": "via_346",
-              "x": -1597.076,
-              "y": 1175.6599
+              "x": -2159.576,
+              "y": 1368.7155
             },
             {
               "type": "component_pin",
@@ -9735,14 +9735,14 @@
             {
               "type": "via",
               "ref": "via_321",
-              "x": -3065.1254,
-              "y": 1292.1857
+              "x": -3627.6254,
+              "y": 1485.2413
             },
             {
               "type": "via",
               "ref": "via_440",
-              "x": -3282.2171,
-              "y": 957.3457
+              "x": -3842.7171,
+              "y": 1149.4013
             },
             {
               "type": "component_pin",
@@ -9761,20 +9761,20 @@
             {
               "type": "via",
               "ref": "via_339",
-              "x": -1954.9433,
-              "y": 306.9969
+              "x": -2517.4433,
+              "y": 500.0525
             },
             {
               "type": "via",
               "ref": "via_328",
-              "x": -2476.9916,
-              "y": 288.7067
+              "x": -3039.4916,
+              "y": 481.7623
             },
             {
               "type": "pad",
               "ref": "pad_1090",
-              "x": -2551.6744,
-              "y": 514.083
+              "x": -3114.1744,
+              "y": 707.1386
             },
             {
               "type": "component_pin",
@@ -9793,8 +9793,8 @@
             {
               "type": "via",
               "ref": "via_418",
-              "x": -3970.8745,
-              "y": -27.5926
+              "x": -4533.3745,
+              "y": 165.463
             },
             {
               "type": "component_pin",
@@ -9806,14 +9806,14 @@
             {
               "type": "via",
               "ref": "via_417",
-              "x": -3793.4054,
-              "y": -119.0432
+              "x": -4355.9054,
+              "y": 74.0124
             },
             {
               "type": "via",
               "ref": "via_427",
-              "x": -4006.5258,
-              "y": 662.2778
+              "x": -4569.0258,
+              "y": 855.3334
             },
             {
               "type": "component_pin",
@@ -9825,14 +9825,14 @@
             {
               "type": "via",
               "ref": "via_429",
-              "x": -4019.0998,
-              "y": 843.534
+              "x": -4581.5998,
+              "y": 1036.5896
             },
             {
               "type": "via",
               "ref": "via_431",
-              "x": -4018.2418,
-              "y": 1033.3642
+              "x": -4580.7418,
+              "y": 1226.4198
             },
             {
               "type": "component_pin",
@@ -9851,8 +9851,8 @@
             {
               "type": "via",
               "ref": "via_291",
-              "x": -4195.6234,
-              "y": 671.0487
+              "x": -4758.1234,
+              "y": 864.1043
             },
             {
               "type": "component_pin",
@@ -9871,8 +9871,8 @@
             {
               "type": "via",
               "ref": "via_285",
-              "x": -4192.5638,
-              "y": -26.3116
+              "x": -4755.0638,
+              "y": 166.744
             },
             {
               "type": "component_pin",
@@ -9905,14 +9905,14 @@
             {
               "type": "via",
               "ref": "via_292",
-              "x": -4328.5826,
-              "y": 655.7691
+              "x": -4891.0826,
+              "y": 848.8247
             },
             {
               "type": "via",
               "ref": "via_345",
-              "x": -1572.5708,
-              "y": 963.2536
+              "x": -2135.0708,
+              "y": 1156.3092
             },
             {
               "type": "component_pin",
@@ -10091,8 +10091,8 @@
             {
               "type": "pad",
               "ref": "pad_1140",
-              "x": -1719.1666,
-              "y": 184.3481
+              "x": -2281.6666,
+              "y": 377.4037
             },
             {
               "type": "component_pin",
@@ -10172,14 +10172,14 @@
             {
               "type": "via",
               "ref": "via_459",
-              "x": -3336.3004,
-              "y": 1584.9908
+              "x": -3898.8004,
+              "y": 1778.0464
             },
             {
               "type": "via",
               "ref": "via_441",
-              "x": -3505.9826,
-              "y": 1075.0155
+              "x": -4068.4826,
+              "y": 1268.0711
             },
             {
               "type": "component_pin",
@@ -10212,8 +10212,8 @@
             {
               "type": "via",
               "ref": "via_289",
-              "x": -4318.4193,
-              "y": 604.1855
+              "x": -4880.9193,
+              "y": 797.2411
             }
           ],
           "expected_voltage": {
@@ -10309,478 +10309,9 @@
       ]
     },
     {
-      "name": "N$1",
-      "numeric_name": "N$1",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_1_137",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "DS301",
-              "pin": "6",
-              "pin_name": "b",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "DS302",
-              "pin": "6",
-              "pin_name": "b",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "DS303",
-              "pin": "6",
-              "pin_name": "b",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "DS304",
-              "pin": "6",
-              "pin_name": "b",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R313",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$10",
-      "numeric_name": "N$10",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_10_1015",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_336",
-              "x": -2286.2679,
-              "y": 210.1538
-            },
-            {
-              "type": "via",
-              "ref": "via_331",
-              "x": -2997.6099,
-              "y": 201.5087
-            },
-            {
-              "type": "via",
-              "ref": "via_414",
-              "x": -2998.6523,
-              "y": -238.642
-            },
-            {
-              "type": "via",
-              "ref": "via_428",
-              "x": -3996.8097,
-              "y": 771.9476
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "15",
-              "pin_name": "Output Enable",
-              "pin_type": "output"
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "2",
-              "pin_name": "RA3",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "2",
-              "pin_name": "RA3",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$100",
-      "numeric_name": "N$100",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_100_828",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "Q901",
-              "pin": "1",
-              "pin_name": "Base",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R901",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_447",
-              "x": -3225.2048,
-              "y": 1374.7994
-            },
-            {
-              "type": "component_pin",
-              "component": "Q904",
-              "pin": "1",
-              "pin_name": "Collector",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R902",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$101",
-      "numeric_name": "N$101",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_101_830",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "Q901",
-              "pin": "3",
-              "pin_name": "Collector",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R903",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$102",
-      "numeric_name": "N$102",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_102_1029",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "16",
-              "pin_name": "OSC1",
-              "pin_type": "input"
-            },
-            {
-              "type": "component_pin",
-              "component": "X201",
-              "pin": "3",
-              "pin_name": "3",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "C1001",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "18",
-              "pin_name": "OSC1",
-              "pin_type": "input"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$103",
-      "numeric_name": "N$103",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_103_1028",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "15",
-              "pin_name": "OSC2",
-              "pin_type": "input"
-            },
-            {
-              "type": "component_pin",
-              "component": "X201",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "C1002",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "17",
-              "pin_name": "OSC2",
-              "pin_type": "input"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$104",
-      "numeric_name": "N$104",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_104_1032",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_1032",
-              "x": -2243.5108,
-              "y": -272.8796
-            },
-            {
-              "type": "via",
-              "ref": "via_393",
-              "x": -2920.3498,
-              "y": -305.2284
-            },
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "3",
-              "pin_name": "Z",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "17",
-              "pin_name": "RA0",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "19",
-              "pin_name": "RA0",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$105",
-      "numeric_name": "N$105",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_105_920",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_390",
-              "x": -2606.3569,
-              "y": -342.8796
-            },
-            {
-              "type": "component_pin",
-              "component": "R321",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "8",
-              "pin_name": "RB2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "1",
-              "pin_name": "Strobe",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "1",
-              "pin_name": "Strobe",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_421",
-              "x": -4030.6029,
-              "y": 317.8426
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "1",
-              "pin_name": "Strobe",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "1",
-              "pin_name": "Strobe",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_1207",
-              "x": -4226.9744,
-              "y": 313.8304
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "9",
-              "pin_name": "RB2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$106",
-      "numeric_name": "N$106",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_106_111",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "J101",
-              "pin": "1",
-              "pin_name": "12VAC",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "F101",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$107",
+      "name": "J101_12VAC_2",
       "numeric_name": "N$107",
-      "logical_name": null,
+      "logical_name": "J101_12VAC_2",
       "type": "signal",
       "nodes": [
         {
@@ -10839,9 +10370,9 @@
       ]
     },
     {
-      "name": "N$108",
+      "name": "J901_LED",
       "numeric_name": "N$108",
-      "logical_name": null,
+      "logical_name": "J901_LED",
       "type": "signal",
       "nodes": [
         {
@@ -10907,97 +10438,52 @@
       ]
     },
     {
-      "name": "N$109",
-      "numeric_name": "N$109",
-      "logical_name": null,
+      "name": "MCLR",
+      "numeric_name": "N$5",
+      "logical_name": "MCLR",
       "type": "signal",
       "nodes": [
         {
-          "id": "node_n_109_455",
+          "id": "node_n_5_1017",
           "connections": [
             {
-              "type": "via",
-              "ref": "via_455",
-              "x": -3402.8869,
-              "y": 1762.6019
-            },
-            {
               "type": "component_pin",
-              "component": "U303",
-              "pin": "4",
-              "pin_name": "Q1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_300",
-              "x": -1327.4067,
-              "y": 1898.217
-            },
-            {
-              "type": "component_pin",
-              "component": "R401",
+              "component": "R201",
               "pin": "2",
               "pin_name": "2",
               "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$11",
-      "numeric_name": "N$11",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_11_721",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_335",
-              "x": -2343.5683,
-              "y": 225.4063
-            },
-            {
-              "type": "via",
-              "ref": "via_329",
-              "x": -2791.8486,
-              "y": 252.734
             },
             {
               "type": "component_pin",
-              "component": "R923",
-              "pin": "1",
-              "pin_name": "1",
+              "component": "J201",
+              "pin": "6",
+              "pin_name": "MCLR",
               "pin_type": "passive"
             },
             {
-              "type": "component_pin",
-              "component": "R924",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
+              "type": "via",
+              "ref": "via_410",
+              "x": -3040.319,
+              "y": 303.5649
+            },
+            {
+              "type": "via",
+              "ref": "via_406",
+              "x": -2903.3591,
+              "y": 303.5649
             },
             {
               "type": "component_pin",
               "component": "U201",
-              "pin": "3",
-              "pin_name": "RA4",
+              "pin": "4",
+              "pin_name": "MCLR",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
               "component": "U1001",
-              "pin": "3",
-              "pin_name": "RA4",
+              "pin": "4",
+              "pin_name": "MCLR",
               "pin_type": "passive"
             }
           ],
@@ -11011,46 +10497,167 @@
       ]
     },
     {
-      "name": "N$110",
-      "numeric_name": "N$110",
+      "name": "N$1",
+      "numeric_name": "N$1",
       "logical_name": null,
       "type": "signal",
       "nodes": [
         {
-          "id": "node_n_110_892",
+          "id": "node_n_1_137",
           "connections": [
             {
-              "type": "via",
-              "ref": "via_436",
-              "x": -3619.7233,
-              "y": 1018.7901
-            },
-            {
               "type": "component_pin",
-              "component": "U304",
-              "pin": "14",
-              "pin_name": "Q5",
+              "component": "DS301",
+              "pin": "6",
+              "pin_name": "b",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "D405B",
-              "pin": "1",
-              "pin_name": "A",
+              "component": "DS302",
+              "pin": "6",
+              "pin_name": "b",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "D405A",
+              "component": "DS303",
+              "pin": "6",
+              "pin_name": "b",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "DS304",
+              "pin": "6",
+              "pin_name": "b",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R313",
               "pin": "2",
-              "pin_name": "K",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$100",
+      "numeric_name": "N$100",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_100_828",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "Q901",
+              "pin": "1",
+              "pin_name": "Base",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R901",
+              "pin": "2",
+              "pin_name": "2",
               "pin_type": "passive"
             },
             {
               "type": "via",
-              "ref": "via_435",
-              "x": -3791.4764,
-              "y": 1030.6482
+              "ref": "via_447",
+              "x": -3787.7048,
+              "y": 1567.855
+            },
+            {
+              "type": "component_pin",
+              "component": "Q904",
+              "pin": "1",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R902",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$101",
+      "numeric_name": "N$101",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_101_830",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "Q901",
+              "pin": "3",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R903",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "N$106",
+      "numeric_name": "N$106",
+      "logical_name": null,
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_106_111",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "J101",
+              "pin": "1",
+              "pin_name": "12VAC",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "F101",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
             }
           ],
           "expected_voltage": {
@@ -11135,8 +10742,8 @@
             {
               "type": "via",
               "ref": "via_1103",
-              "x": -2292.3586,
-              "y": 524.1794
+              "x": -2854.8586,
+              "y": 717.235
             },
             {
               "type": "component_pin",
@@ -11240,14 +10847,14 @@
             {
               "type": "pad",
               "ref": "pad_1092",
-              "x": -2575.0009,
-              "y": 568.8993
+              "x": -3137.5009,
+              "y": 761.9549
             },
             {
               "type": "pad",
               "ref": "pad_1093",
-              "x": -2630.8172,
-              "y": 647.0422
+              "x": -3193.3172,
+              "y": 840.0978
             }
           ],
           "expected_voltage": {
@@ -11271,14 +10878,14 @@
             {
               "type": "via",
               "ref": "via_342",
-              "x": -2129.5544,
-              "y": 669.4717
+              "x": -2692.0544,
+              "y": 862.5273
             },
             {
               "type": "via",
               "ref": "via_343",
-              "x": -2346.7833,
-              "y": 670.9017
+              "x": -2909.2833,
+              "y": 863.9573
             },
             {
               "type": "component_pin",
@@ -11316,78 +10923,14 @@
             {
               "type": "pad",
               "ref": "pad_1096",
-              "x": -2299.2682,
-              "y": 640.3442
+              "x": -2861.7682,
+              "y": 833.3998
             },
             {
               "type": "pad",
               "ref": "pad_1095",
-              "x": -2234.5213,
-              "y": 639.2279
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$118",
-      "numeric_name": "N$118",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_118_1002",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "5",
-              "pin_name": "Y5",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_392",
-              "x": -2785.461,
-              "y": -320.8024
-            },
-            {
-              "type": "component_pin",
-              "component": "U401",
-              "pin": "1",
-              "pin_name": "1OUT",
-              "pin_type": "output"
-            },
-            {
-              "type": "component_pin",
-              "component": "R436",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_416",
-              "x": -3733.606,
-              "y": -308.0864
-            },
-            {
-              "type": "via",
-              "ref": "via_395",
-              "x": -2984.0782,
-              "y": -328.4475
-            },
-            {
-              "type": "via",
-              "ref": "via_396",
-              "x": -2988.0782,
-              "y": -430.5432
+              "x": -2797.0213,
+              "y": 832.2835
             }
           ],
           "expected_voltage": {
@@ -11433,78 +10976,6 @@
       ]
     },
     {
-      "name": "N$12",
-      "numeric_name": "N$12",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_12_407",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_407",
-              "x": -2313.8529,
-              "y": 131.5864
-            },
-            {
-              "type": "via",
-              "ref": "via_379",
-              "x": -1463.1585,
-              "y": -215.4938
-            },
-            {
-              "type": "component_pin",
-              "component": "R742",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_372",
-              "x": -1017.5566,
-              "y": 104.7222
-            },
-            {
-              "type": "via",
-              "ref": "via_371",
-              "x": -1015.6276,
-              "y": 168.3797
-            },
-            {
-              "type": "component_pin",
-              "component": "R741",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "6",
-              "pin_name": "RB0",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "7",
-              "pin_name": "RB0",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium",
-          "test_point_id": "1795902165070-testPoint"
-        }
-      ]
-    },
-    {
       "name": "N$120",
       "numeric_name": "N$120",
       "logical_name": null,
@@ -11516,8 +10987,8 @@
             {
               "type": "via",
               "ref": "via_452",
-              "x": -3187.6955,
-              "y": -749.9722
+              "x": -3750.1955,
+              "y": -556.9166
             },
             {
               "type": "component_pin",
@@ -11557,14 +11028,14 @@
             {
               "type": "via",
               "ref": "via_426",
-              "x": -4049.964,
-              "y": 582.8334
+              "x": -4612.464,
+              "y": 775.889
             },
             {
               "type": "via",
               "ref": "via_432",
-              "x": -4044.177,
-              "y": 1117.4537
+              "x": -4606.677,
+              "y": 1310.5093
             },
             {
               "type": "component_pin",
@@ -11688,82 +11159,6 @@
           },
           "signal_type": "analog",
           "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$123",
-      "numeric_name": "N$123",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_123_497",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "C422",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R422",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "Q411",
-              "pin": "3",
-              "pin_name": "Collector",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R437",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "CE421",
-              "pin": "2",
-              "pin_name": "+",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R424",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "15",
-              "pin_name": "Output Enable",
-              "pin_type": "output"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "16",
-              "pin_name": "VDD",
-              "pin_type": "power"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium",
-          "test_point_id": "1795902165066-testPoint"
         }
       ]
     },
@@ -12409,46 +11804,6 @@
       ]
     },
     {
-      "name": "N$140",
-      "numeric_name": "N$140",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_140_910",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "D401B",
-              "pin": "1",
-              "pin_name": "A",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D401A",
-              "pin": "2",
-              "pin_name": "K",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "4",
-              "pin_name": "Q1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$141",
       "numeric_name": "N$141",
       "logical_name": null,
@@ -12469,86 +11824,6 @@
               "component": "D402A",
               "pin": "1",
               "pin_name": "A",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$142",
-      "numeric_name": "N$142",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_142_913",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "D402B",
-              "pin": "1",
-              "pin_name": "A",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D402A",
-              "pin": "2",
-              "pin_name": "K",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "5",
-              "pin_name": "Q2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$143",
-      "numeric_name": "N$143",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_143_925",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "6",
-              "pin_name": "Q3",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D403B",
-              "pin": "1",
-              "pin_name": "A",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D403A",
-              "pin": "2",
-              "pin_name": "K",
               "pin_type": "passive"
             }
           ],
@@ -12628,126 +11903,6 @@
       ]
     },
     {
-      "name": "N$146",
-      "numeric_name": "N$146",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_146_919",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "D404B",
-              "pin": "1",
-              "pin_name": "A",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D404A",
-              "pin": "2",
-              "pin_name": "K",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "7",
-              "pin_name": "Q4",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$147",
-      "numeric_name": "N$147",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_147_886",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "D406B",
-              "pin": "1",
-              "pin_name": "A",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D406A",
-              "pin": "2",
-              "pin_name": "K",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "13",
-              "pin_name": "Q6",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$148",
-      "numeric_name": "N$148",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_148_883",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "D407B",
-              "pin": "1",
-              "pin_name": "A",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "D407A",
-              "pin": "2",
-              "pin_name": "K",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "12",
-              "pin_name": "Q7",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$149",
       "numeric_name": "N$149",
       "logical_name": null,
@@ -12759,8 +11914,8 @@
             {
               "type": "via",
               "ref": "via_423",
-              "x": -4003.6678,
-              "y": 424.9383
+              "x": -4566.1678,
+              "y": 617.9939
             },
             {
               "type": "component_pin",
@@ -12772,8 +11927,8 @@
             {
               "type": "via",
               "ref": "via_425",
-              "x": -4005.5968,
-              "y": 542.608
+              "x": -4568.0968,
+              "y": 735.6636
             },
             {
               "type": "component_pin",
@@ -12877,8 +12032,8 @@
             {
               "type": "via",
               "ref": "via_420",
-              "x": -4048.035,
-              "y": 282.1914
+              "x": -4610.535,
+              "y": 475.247
             },
             {
               "type": "component_pin",
@@ -12916,14 +12071,14 @@
             {
               "type": "via",
               "ref": "via_419",
-              "x": -4061.5381,
-              "y": 214.6759
+              "x": -4624.0381,
+              "y": 407.7315
             },
             {
               "type": "via",
               "ref": "via_424",
-              "x": -4075.1832,
-              "y": 551.3241
+              "x": -4637.6832,
+              "y": 744.3797
             },
             {
               "type": "component_pin",
@@ -12935,14 +12090,14 @@
             {
               "type": "via",
               "ref": "via_430",
-              "x": -4077.8282,
-              "y": 903.3334
+              "x": -4640.3282,
+              "y": 1096.389
             },
             {
               "type": "via",
               "ref": "via_293",
-              "x": -4374.4214,
-              "y": 711.5855
+              "x": -4936.9214,
+              "y": 904.6411
             },
             {
               "type": "component_pin",
@@ -13100,8 +12255,8 @@
             {
               "type": "via",
               "ref": "via_298",
-              "x": -4466.7187,
-              "y": 1133.5907
+              "x": -5029.2187,
+              "y": 1326.6463
             },
             {
               "type": "component_pin",
@@ -13175,72 +12330,6 @@
       ]
     },
     {
-      "name": "N$158",
-      "numeric_name": "N$158",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_158_234",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R314",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "7",
-              "pin_name": "Q4",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$159",
-      "numeric_name": "N$159",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_159_232",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R313",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "6",
-              "pin_name": "Q3",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$16",
       "numeric_name": "N$16",
       "logical_name": null,
@@ -13252,26 +12341,26 @@
             {
               "type": "via",
               "ref": "via_356",
-              "x": -1148.9919,
-              "y": 476.3742
+              "x": -1711.4919,
+              "y": 669.4298
             },
             {
               "type": "via",
               "ref": "via_357",
-              "x": -1148.9919,
-              "y": 552.9459
+              "x": -1711.4919,
+              "y": 746.0015
             },
             {
               "type": "via",
               "ref": "via_374",
-              "x": -1038.7758,
-              "y": 58.4259
+              "x": -1601.2758,
+              "y": 251.4815
             },
             {
               "type": "via",
               "ref": "via_368",
-              "x": -1039.6624,
-              "y": 216.7613
+              "x": -1602.1624,
+              "y": 409.8169
             },
             {
               "type": "component_pin",
@@ -13285,72 +12374,6 @@
               "component": "VR701",
               "pin": "3",
               "pin_name": "3",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$160",
-      "numeric_name": "N$160",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_160_230",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R312",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "5",
-              "pin_name": "Q2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$161",
-      "numeric_name": "N$161",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_161_971",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "4",
-              "pin_name": "Q1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R311",
-              "pin": "1",
-              "pin_name": "1",
               "pin_type": "passive"
             }
           ],
@@ -13382,8 +12405,8 @@
             {
               "type": "via",
               "ref": "via_286",
-              "x": -4317.1842,
-              "y": -77.3474
+              "x": -4879.6842,
+              "y": 115.7082
             },
             {
               "type": "component_pin",
@@ -13487,8 +12510,8 @@
             {
               "type": "via",
               "ref": "via_288",
-              "x": -4403.2602,
-              "y": 423.3406
+              "x": -4965.7602,
+              "y": 616.3962
             },
             {
               "type": "component_pin",
@@ -13554,8 +12577,8 @@
             {
               "type": "via",
               "ref": "via_290",
-              "x": -4263.7193,
-              "y": 638.7916
+              "x": -4826.2193,
+              "y": 831.8472
             }
           ],
           "expected_voltage": {
@@ -13607,8 +12630,8 @@
             {
               "type": "via",
               "ref": "via_294",
-              "x": -4424.4704,
-              "y": 690.2589
+              "x": -4986.9704,
+              "y": 883.3145
             },
             {
               "type": "component_pin",
@@ -13682,39 +12705,6 @@
       ]
     },
     {
-      "name": "N$169",
-      "numeric_name": "N$169",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_169_979",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "12",
-              "pin_name": "Q7",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R317",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$17",
       "numeric_name": "N$17",
       "logical_name": null,
@@ -13733,8 +12723,8 @@
             {
               "type": "via",
               "ref": "via_370",
-              "x": -861.3066,
-              "y": 141.3735
+              "x": -1423.8066,
+              "y": 334.4291
             },
             {
               "type": "component_pin",
@@ -13746,107 +12736,8 @@
             {
               "type": "via",
               "ref": "via_351",
-              "x": -824.6485,
-              "y": 1305.0457
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$170",
-      "numeric_name": "N$170",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_170_978",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "11",
-              "pin_name": "Q8",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R318",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$171",
-      "numeric_name": "N$171",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_171_225",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R316",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "13",
-              "pin_name": "Q6",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$172",
-      "numeric_name": "N$172",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_172_981",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "14",
-              "pin_name": "Q5",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R315",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
+              "x": -1387.1485,
+              "y": 1498.1013
             }
           ],
           "expected_voltage": {
@@ -13946,171 +12837,6 @@
       ]
     },
     {
-      "name": "N$175",
-      "numeric_name": "N$175",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_175_255",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "4",
-              "pin_name": "Q1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R521",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$176",
-      "numeric_name": "N$176",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_176_212",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R522",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "5",
-              "pin_name": "Q2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$177",
-      "numeric_name": "N$177",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_177_214",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R523",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "6",
-              "pin_name": "Q3",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$178",
-      "numeric_name": "N$178",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_178_258",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "7",
-              "pin_name": "Q4",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R524",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$179",
-      "numeric_name": "N$179",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_179_265",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "14",
-              "pin_name": "Q5",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R301",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$18",
       "numeric_name": "N$18",
       "logical_name": null,
@@ -14131,105 +12857,6 @@
               "component": "VR702",
               "pin": "3",
               "pin_name": "3",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$180",
-      "numeric_name": "N$180",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_180_205",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R302",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "13",
-              "pin_name": "Q6",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$181",
-      "numeric_name": "N$181",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_181_207",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R303",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "12",
-              "pin_name": "Q7",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$182",
-      "numeric_name": "N$182",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_182_209",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R304",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "11",
-              "pin_name": "Q8",
               "pin_type": "passive"
             }
           ],
@@ -14426,111 +13053,6 @@
             {
               "type": "component_pin",
               "component": "R442",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$19",
-      "numeric_name": "N$19",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_19_691",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R707",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R711",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "C711",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "Q741",
-              "pin": "2",
-              "pin_name": "Emitter",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "C712",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$190",
-      "numeric_name": "N$190",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_190_433",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_433",
-              "x": -3874.4239,
-              "y": 930.3395
-            },
-            {
-              "type": "via",
-              "ref": "via_327",
-              "x": -2481.8141,
-              "y": 674.1167
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "11",
-              "pin_name": "Q8",
-              "pin_type": "passive"
-            },
-            {
-              "type": "pad",
-              "ref": "pad_1206",
-              "x": -2525.0009,
-              "y": 567.8993
-            },
-            {
-              "type": "component_pin",
-              "component": "R904",
               "pin": "2",
               "pin_name": "2",
               "pin_type": "passive"
@@ -14743,8 +13265,8 @@
             {
               "type": "pad",
               "ref": "pad_1128",
-              "x": -1395.1887,
-              "y": 729.4669
+              "x": -1957.6887,
+              "y": 922.5225
             },
             {
               "type": "component_pin",
@@ -14909,72 +13431,6 @@
           },
           "signal_type": "analog",
           "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$20",
-      "numeric_name": "N$20",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_20_693",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R711",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_369",
-              "x": -861.2288,
-              "y": 186.2186
-            },
-            {
-              "type": "component_pin",
-              "component": "C601",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_350",
-              "x": -874.0888,
-              "y": 1242.5679
-            },
-            {
-              "type": "via",
-              "ref": "via_311",
-              "x": -1041.2699,
-              "y": 1679.5956
-            },
-            {
-              "type": "component_pin",
-              "component": "R604",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "Q601",
-              "pin": "3",
-              "pin_name": "Collector",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium",
-          "test_point_id": "1795902165055-testPoint"
         }
       ]
     },
@@ -16109,8 +14565,8 @@
             {
               "type": "pad",
               "ref": "pad_1094",
-              "x": -2685.5172,
-              "y": 643.6932
+              "x": -3248.0172,
+              "y": 836.7488
             }
           ],
           "expected_voltage": {
@@ -16134,8 +14590,8 @@
             {
               "type": "via",
               "ref": "via_1101",
-              "x": -2692.5385,
-              "y": 535.5777
+              "x": -3255.0385,
+              "y": 728.6333
             }
           ],
           "expected_voltage": {
@@ -16192,8 +14648,8 @@
             {
               "type": "via",
               "ref": "via_1104",
-              "x": -2219.0041,
-              "y": 527.1794
+              "x": -2781.5041,
+              "y": 720.235
             }
           ],
           "expected_voltage": {
@@ -16440,58 +14896,6 @@
       ]
     },
     {
-      "name": "N$25",
-      "numeric_name": "N$25",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_25_1020",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "C731",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_376",
-              "x": -1411.0752,
-              "y": -168.6965
-            },
-            {
-              "type": "via",
-              "ref": "via_408",
-              "x": -2396.8005,
-              "y": 114.3673
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "7",
-              "pin_name": "RB1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "8",
-              "pin_name": "RB1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$250",
       "numeric_name": "N$250",
       "logical_name": null,
@@ -16637,8 +15041,8 @@
             {
               "type": "pad",
               "ref": "pad_1237",
-              "x": -1157.4513,
-              "y": 842.8158
+              "x": -1719.9513,
+              "y": 1035.8714
             }
           ],
           "expected_voltage": {
@@ -16695,8 +15099,8 @@
             {
               "type": "via",
               "ref": "via_101",
-              "x": -2005.4407,
-              "y": -432.7747
+              "x": -2567.9407,
+              "y": -239.7191
             },
             {
               "type": "component_pin",
@@ -16708,14 +15112,14 @@
             {
               "type": "via",
               "ref": "via_338",
-              "x": -2151.667,
-              "y": 229.6214
+              "x": -2714.167,
+              "y": 422.677
             },
             {
               "type": "via",
               "ref": "via_333",
-              "x": -2747.4458,
-              "y": 246.9115
+              "x": -3309.9458,
+              "y": 439.9671
             },
             {
               "type": "component_pin",
@@ -16760,8 +15164,8 @@
             {
               "type": "pad",
               "ref": "pad_1238",
-              "x": -1224.8278,
-              "y": 842.8158
+              "x": -1787.3278,
+              "y": 1035.8714
             },
             {
               "type": "component_pin",
@@ -17063,58 +15467,6 @@
       ]
     },
     {
-      "name": "N$4",
-      "numeric_name": "N$4",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_4_1014",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_337",
-              "x": -2248.5101,
-              "y": 265.9866
-            },
-            {
-              "type": "via",
-              "ref": "via_334",
-              "x": -2654.2102,
-              "y": 251.3415
-            },
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "9",
-              "pin_name": "S3",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "1",
-              "pin_name": "RA2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "1",
-              "pin_name": "RA2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$41",
       "numeric_name": "N$41",
       "logical_name": null,
@@ -17187,8 +15539,8 @@
             {
               "type": "pad",
               "ref": "pad_1077",
-              "x": -1268.231,
-              "y": 1320.6978
+              "x": -1830.731,
+              "y": 1513.7534
             }
           ],
           "expected_voltage": {
@@ -17349,51 +15701,6 @@
       ]
     },
     {
-      "name": "N$47",
-      "numeric_name": "N$47",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_47_305",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_305",
-              "x": -2087.7591,
-              "y": 1898.217
-            },
-            {
-              "type": "component_pin",
-              "component": "R402",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_458",
-              "x": -3390.3838,
-              "y": 1665.1513
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "5",
-              "pin_name": "Q2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$48",
       "numeric_name": "N$48",
       "logical_name": null,
@@ -17454,65 +15761,6 @@
               "component": "R402",
               "pin": "1",
               "pin_name": "1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$5",
-      "numeric_name": "N$5",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_5_1017",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R201",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "J201",
-              "pin": "6",
-              "pin_name": "MCLR",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_410",
-              "x": -2477.819,
-              "y": 110.5093
-            },
-            {
-              "type": "via",
-              "ref": "via_406",
-              "x": -2340.8591,
-              "y": 110.5093
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "4",
-              "pin_name": "MCLR",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "4",
-              "pin_name": "MCLR",
               "pin_type": "passive"
             }
           ],
@@ -17650,8 +15898,8 @@
             {
               "type": "via",
               "ref": "via_1075",
-              "x": -897.3775,
-              "y": 1690.5913
+              "x": -1459.8775,
+              "y": 1883.6469
             }
           ],
           "expected_voltage": {
@@ -17675,8 +15923,8 @@
             {
               "type": "via",
               "ref": "via_312",
-              "x": -710.5528,
-              "y": 1633.4079
+              "x": -1273.0528,
+              "y": 1826.4635
             },
             {
               "type": "component_pin",
@@ -17884,132 +16132,6 @@
       ]
     },
     {
-      "name": "N$59",
-      "numeric_name": "N$59",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_59_674",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R407",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "12",
-              "pin_name": "Q7",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$6",
-      "numeric_name": "N$6",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_6_1025",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_394",
-              "x": -3006.3684,
-              "y": -292.6543
-            },
-            {
-              "type": "via",
-              "ref": "via_422",
-              "x": -4007.5258,
-              "y": 372.855
-            },
-            {
-              "type": "via",
-              "ref": "via_287",
-              "x": -4246.9744,
-              "y": 453.8304
-            },
-            {
-              "type": "component_pin",
-              "component": "U302",
-              "pin": "3",
-              "pin_name": "Clock",
-              "pin_type": "input"
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "3",
-              "pin_name": "Clock",
-              "pin_type": "input"
-            },
-            {
-              "type": "component_pin",
-              "component": "U304",
-              "pin": "3",
-              "pin_name": "Clock",
-              "pin_type": "input"
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "3",
-              "pin_name": "Clock",
-              "pin_type": "input"
-            },
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "12",
-              "pin_name": "RB6",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "J201",
-              "pin": "4",
-              "pin_name": "RB6",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "11",
-              "pin_name": "S1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "13",
-              "pin_name": "RB6",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$60",
       "numeric_name": "N$60",
       "logical_name": null,
@@ -18109,39 +16231,6 @@
       ]
     },
     {
-      "name": "N$63",
-      "numeric_name": "N$63",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_63_673",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R406",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "13",
-              "pin_name": "Q6",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$64",
       "numeric_name": "N$64",
       "logical_name": null,
@@ -18162,39 +16251,6 @@
               "component": "LED405",
               "pin": "1",
               "pin_name": "K",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$65",
-      "numeric_name": "N$65",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_65_643",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R405",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "14",
-              "pin_name": "Q5",
               "pin_type": "passive"
             }
           ],
@@ -18287,8 +16343,8 @@
             {
               "type": "pad",
               "ref": "pad_1076",
-              "x": -1204.7582,
-              "y": 1320.6978
+              "x": -1767.2582,
+              "y": 1513.7534
             }
           ],
           "expected_voltage": {
@@ -18335,84 +16391,6 @@
               "component": "R714",
               "pin": "1",
               "pin_name": "1",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$7",
-      "numeric_name": "N$7",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_7_1026",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "U201",
-              "pin": "13",
-              "pin_name": "RB7",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_386",
-              "x": -2423.8066,
-              "y": -501.9876
-            },
-            {
-              "type": "component_pin",
-              "component": "J201",
-              "pin": "3",
-              "pin_name": "RB7",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_397",
-              "x": -3035.3036,
-              "y": -381.3889
-            },
-            {
-              "type": "via",
-              "ref": "via_398",
-              "x": -3035.2326,
-              "y": -216.5648
-            },
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "10",
-              "pin_name": "S2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U301",
-              "pin": "2",
-              "pin_name": "Data",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_1208",
-              "x": -4249.8282,
-              "y": 933.3334
-            },
-            {
-              "type": "component_pin",
-              "component": "U1001",
-              "pin": "14",
-              "pin_name": "RB7",
               "pin_type": "passive"
             }
           ],
@@ -18682,51 +16660,6 @@
       ]
     },
     {
-      "name": "N$79",
-      "numeric_name": "N$79",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_79_457",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_314",
-              "x": -2635.9201,
-              "y": 1901.4321
-            },
-            {
-              "type": "component_pin",
-              "component": "R403",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_457",
-              "x": -3441.3251,
-              "y": 1659.5062
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "6",
-              "pin_name": "Q3",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$80",
       "numeric_name": "N$80",
       "logical_name": null,
@@ -18780,79 +16713,6 @@
               "component": "LED403",
               "pin": "1",
               "pin_name": "K",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$83",
-      "numeric_name": "N$83",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_83_318",
-          "connections": [
-            {
-              "type": "via",
-              "ref": "via_318",
-              "x": -2475.1691,
-              "y": 1526.8822
-            },
-            {
-              "type": "component_pin",
-              "component": "R506",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R505",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "R504",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_1157",
-              "x": -2056.8207,
-              "y": 1454.2548
-            },
-            {
-              "type": "component_pin",
-              "component": "CE601",
-              "pin": "1",
-              "pin_name": "+",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "Q501",
-              "pin": "2",
-              "pin_name": "Collector",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "Q501",
-              "pin": "4",
-              "pin_name": "4",
               "pin_type": "passive"
             }
           ],
@@ -19186,51 +17046,6 @@
       ]
     },
     {
-      "name": "N$92",
-      "numeric_name": "N$92",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_92_456",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R404",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "via",
-              "ref": "via_464",
-              "x": -3239.8684,
-              "y": 1785.0259
-            },
-            {
-              "type": "via",
-              "ref": "via_456",
-              "x": -3466.4733,
-              "y": 1630.3581
-            },
-            {
-              "type": "component_pin",
-              "component": "U303",
-              "pin": "7",
-              "pin_name": "Q4",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
       "name": "N$93",
       "numeric_name": "N$93",
       "logical_name": null,
@@ -19336,14 +17151,14 @@
             {
               "type": "via",
               "ref": "via_446",
-              "x": -3141.3992,
-              "y": 1264.0587
+              "x": -3703.8992,
+              "y": 1457.1143
             },
             {
               "type": "via",
               "ref": "via_448",
-              "x": -3259.211,
-              "y": 1339.0772
+              "x": -3821.711,
+              "y": 1532.1328
             },
             {
               "type": "component_pin",
@@ -19369,80 +17184,14 @@
             {
               "type": "via",
               "ref": "via_1100",
-              "x": -2764.3089,
-              "y": 533.6397
+              "x": -3326.8089,
+              "y": 726.6953
             },
             {
               "type": "via",
               "ref": "via_325",
-              "x": -2758.0909,
-              "y": 895.1306
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$96",
-      "numeric_name": "N$96",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_96_582",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R927",
-              "pin": "1",
-              "pin_name": "1",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "15",
-              "pin_name": "Y2",
-              "pin_type": "passive"
-            }
-          ],
-          "expected_voltage": {
-            "min": 0,
-            "max": 5
-          },
-          "signal_type": "analog",
-          "criticality": "medium"
-        }
-      ]
-    },
-    {
-      "name": "N$97",
-      "numeric_name": "N$97",
-      "logical_name": null,
-      "type": "signal",
-      "nodes": [
-        {
-          "id": "node_n_97_533",
-          "connections": [
-            {
-              "type": "component_pin",
-              "component": "R914",
-              "pin": "2",
-              "pin_name": "2",
-              "pin_type": "passive"
-            },
-            {
-              "type": "component_pin",
-              "component": "U202",
-              "pin": "14",
-              "pin_name": "Y1",
-              "pin_type": "passive"
+              "x": -3320.5909,
+              "y": 1088.1862
             }
           ],
           "expected_voltage": {
@@ -19494,26 +17243,26 @@
             {
               "type": "via",
               "ref": "via_324",
-              "x": -2990.3949,
-              "y": 957.646
+              "x": -3552.8949,
+              "y": 1150.7016
             },
             {
               "type": "via",
               "ref": "via_326",
-              "x": -2296.7354,
-              "y": 895.1306
+              "x": -2859.2354,
+              "y": 1088.1862
             },
             {
               "type": "pad",
               "ref": "pad_1097",
-              "x": -2297.0356,
-              "y": 702.8585
+              "x": -2859.5356,
+              "y": 895.9141
             },
             {
               "type": "pad",
               "ref": "pad_1098",
-              "x": -2235.6376,
-              "y": 700.6259
+              "x": -2798.1376,
+              "y": 893.6815
             },
             {
               "type": "component_pin",
@@ -19521,6 +17270,100 @@
               "pin": "5",
               "pin_name": "CoilB",
               "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "OSC1",
+      "numeric_name": "N$102",
+      "logical_name": "OSC1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_102_1029",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "16",
+              "pin_name": "OSC1",
+              "pin_type": "input"
+            },
+            {
+              "type": "component_pin",
+              "component": "X201",
+              "pin": "3",
+              "pin_name": "3",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C1001",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "18",
+              "pin_name": "OSC1",
+              "pin_type": "input"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "OSC2",
+      "numeric_name": "N$103",
+      "logical_name": "OSC2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_103_1028",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "15",
+              "pin_name": "OSC2",
+              "pin_type": "input"
+            },
+            {
+              "type": "component_pin",
+              "component": "X201",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C1002",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "17",
+              "pin_name": "OSC2",
+              "pin_type": "input"
             }
           ],
           "expected_voltage": {
@@ -19602,6 +17445,79 @@
       ]
     },
     {
+      "name": "Q501_C",
+      "numeric_name": "N$83",
+      "logical_name": "Q501_C",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_83_318",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_318",
+              "x": -3037.6691,
+              "y": 1719.9378
+            },
+            {
+              "type": "component_pin",
+              "component": "R506",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R505",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R504",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_1157",
+              "x": -2619.3207,
+              "y": 1647.3104
+            },
+            {
+              "type": "component_pin",
+              "component": "CE601",
+              "pin": "1",
+              "pin_name": "+",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "Q501",
+              "pin": "2",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "Q501",
+              "pin": "4",
+              "pin_name": "4",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
       "name": "Q501_E",
       "numeric_name": "N$75",
       "logical_name": "Q501_E",
@@ -19639,6 +17555,178 @@
           "signal_type": "analog",
           "criticality": "medium",
           "test_point_id": "1795902165050-testPoint"
+        }
+      ]
+    },
+    {
+      "name": "Q601_C",
+      "numeric_name": "N$20",
+      "logical_name": "Q601_C",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_20_693",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R711",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_369",
+              "x": -1423.7288,
+              "y": 380.2742
+            },
+            {
+              "type": "component_pin",
+              "component": "C601",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_350",
+              "x": -1436.5888,
+              "y": 1435.6235
+            },
+            {
+              "type": "via",
+              "ref": "via_311",
+              "x": -1603.7699,
+              "y": 1872.6512
+            },
+            {
+              "type": "component_pin",
+              "component": "R604",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "Q601",
+              "pin": "3",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium",
+          "test_point_id": "1795902165055-testPoint"
+        }
+      ]
+    },
+    {
+      "name": "Q741_E",
+      "numeric_name": "N$19",
+      "logical_name": "Q741_E",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_19_691",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R707",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R711",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C711",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "Q741",
+              "pin": "2",
+              "pin_name": "Emitter",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "C712",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RA0",
+      "numeric_name": "N$104",
+      "logical_name": "RA0",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_104_1032",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_1032",
+              "x": -2806.0108,
+              "y": -79.824
+            },
+            {
+              "type": "via",
+              "ref": "via_393",
+              "x": -3482.8498,
+              "y": -112.1728
+            },
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "3",
+              "pin_name": "Z",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "17",
+              "pin_name": "RA0",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "19",
+              "pin_name": "RA0",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
         }
       ]
     },
@@ -19690,6 +17778,562 @@
       ]
     },
     {
+      "name": "RA2",
+      "numeric_name": "N$4",
+      "logical_name": "RA2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_4_1014",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_337",
+              "x": -2811.0101,
+              "y": 459.0422
+            },
+            {
+              "type": "via",
+              "ref": "via_334",
+              "x": -3216.7102,
+              "y": 444.3971
+            },
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "9",
+              "pin_name": "S3",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "1",
+              "pin_name": "RA2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "1",
+              "pin_name": "RA2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RA3",
+      "numeric_name": "N$10",
+      "logical_name": "RA3",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_10_1015",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_336",
+              "x": -2848.7679,
+              "y": 403.2094
+            },
+            {
+              "type": "via",
+              "ref": "via_331",
+              "x": -3560.1099,
+              "y": 394.5643
+            },
+            {
+              "type": "via",
+              "ref": "via_414",
+              "x": -3561.1523,
+              "y": -45.5864
+            },
+            {
+              "type": "via",
+              "ref": "via_428",
+              "x": -4559.3097,
+              "y": 965.0032
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "15",
+              "pin_name": "Output Enable",
+              "pin_type": "output"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "2",
+              "pin_name": "RA3",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "2",
+              "pin_name": "RA3",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RA4",
+      "numeric_name": "N$11",
+      "logical_name": "RA4",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_11_721",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_335",
+              "x": -2906.0683,
+              "y": 418.4619
+            },
+            {
+              "type": "via",
+              "ref": "via_329",
+              "x": -3354.3486,
+              "y": 445.7896
+            },
+            {
+              "type": "component_pin",
+              "component": "R923",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R924",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "3",
+              "pin_name": "RA4",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "3",
+              "pin_name": "RA4",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RB0",
+      "numeric_name": "N$12",
+      "logical_name": "RB0",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_12_407",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_407",
+              "x": -2876.3529,
+              "y": 324.642
+            },
+            {
+              "type": "via",
+              "ref": "via_379",
+              "x": -2025.6585,
+              "y": -22.4382
+            },
+            {
+              "type": "component_pin",
+              "component": "R742",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_372",
+              "x": -1580.0566,
+              "y": 297.7778
+            },
+            {
+              "type": "via",
+              "ref": "via_371",
+              "x": -1578.1276,
+              "y": 361.4353
+            },
+            {
+              "type": "component_pin",
+              "component": "R741",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "6",
+              "pin_name": "RB0",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "7",
+              "pin_name": "RB0",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium",
+          "test_point_id": "1795902165070-testPoint"
+        }
+      ]
+    },
+    {
+      "name": "RB1",
+      "numeric_name": "N$25",
+      "logical_name": "RB1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_25_1020",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "C731",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_376",
+              "x": -1973.5752,
+              "y": 24.3591
+            },
+            {
+              "type": "via",
+              "ref": "via_408",
+              "x": -2959.3005,
+              "y": 307.4229
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "7",
+              "pin_name": "RB1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "8",
+              "pin_name": "RB1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RB2",
+      "numeric_name": "N$105",
+      "logical_name": "RB2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_105_920",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_390",
+              "x": -3168.8569,
+              "y": -149.824
+            },
+            {
+              "type": "component_pin",
+              "component": "R321",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "8",
+              "pin_name": "RB2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "1",
+              "pin_name": "Strobe",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "1",
+              "pin_name": "Strobe",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_421",
+              "x": -4593.1029,
+              "y": 510.8982
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "1",
+              "pin_name": "Strobe",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "1",
+              "pin_name": "Strobe",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_1207",
+              "x": -4789.4744,
+              "y": 506.886
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "9",
+              "pin_name": "RB2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RB6",
+      "numeric_name": "N$6",
+      "logical_name": "RB6",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_6_1025",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_394",
+              "x": -3568.8684,
+              "y": -99.5987
+            },
+            {
+              "type": "via",
+              "ref": "via_422",
+              "x": -4570.0258,
+              "y": 565.9106
+            },
+            {
+              "type": "via",
+              "ref": "via_287",
+              "x": -4809.4744,
+              "y": 646.886
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "3",
+              "pin_name": "Clock",
+              "pin_type": "input"
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "3",
+              "pin_name": "Clock",
+              "pin_type": "input"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "3",
+              "pin_name": "Clock",
+              "pin_type": "input"
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "3",
+              "pin_name": "Clock",
+              "pin_type": "input"
+            },
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "12",
+              "pin_name": "RB6",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "J201",
+              "pin": "4",
+              "pin_name": "RB6",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "11",
+              "pin_name": "S1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "13",
+              "pin_name": "RB6",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "RB7",
+      "numeric_name": "N$7",
+      "logical_name": "RB7",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_7_1026",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U201",
+              "pin": "13",
+              "pin_name": "RB7",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_386",
+              "x": -2986.3066,
+              "y": -308.932
+            },
+            {
+              "type": "component_pin",
+              "component": "J201",
+              "pin": "3",
+              "pin_name": "RB7",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_397",
+              "x": -3597.8036,
+              "y": -188.3333
+            },
+            {
+              "type": "via",
+              "ref": "via_398",
+              "x": -3597.7326,
+              "y": -23.5092
+            },
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "10",
+              "pin_name": "S2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "2",
+              "pin_name": "Data",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_1208",
+              "x": -4812.3282,
+              "y": 1126.389
+            },
+            {
+              "type": "component_pin",
+              "component": "U1001",
+              "pin": "14",
+              "pin_name": "RB7",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
       "name": "SCL",
       "numeric_name": "N$9",
       "logical_name": "SCL",
@@ -19708,8 +18352,8 @@
             {
               "type": "via",
               "ref": "via_388",
-              "x": -2449.9548,
-              "y": -419.0401
+              "x": -3012.4548,
+              "y": -225.9845
             },
             {
               "type": "component_pin",
@@ -19721,8 +18365,8 @@
             {
               "type": "via",
               "ref": "via_381",
-              "x": -1810.3807,
-              "y": -371.7438
+              "x": -2372.8807,
+              "y": -178.6882
             },
             {
               "type": "component_pin",
@@ -19774,8 +18418,8 @@
             {
               "type": "via",
               "ref": "via_389",
-              "x": -2488.464,
-              "y": -408.395
+              "x": -3050.964,
+              "y": -215.3394
             },
             {
               "type": "component_pin",
@@ -19787,8 +18431,8 @@
             {
               "type": "via",
               "ref": "via_380",
-              "x": -1807.5227,
-              "y": -502.9166
+              "x": -2370.0227,
+              "y": -309.861
             },
             {
               "type": "component_pin",
@@ -19822,6 +18466,1362 @@
       ]
     },
     {
+      "name": "U202_Y1",
+      "numeric_name": "N$97",
+      "logical_name": "U202_Y1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_97_533",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R914",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "14",
+              "pin_name": "Y1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U202_Y2",
+      "numeric_name": "N$96",
+      "logical_name": "U202_Y2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_96_582",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R927",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "15",
+              "pin_name": "Y2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U202_Y5",
+      "numeric_name": "N$118",
+      "logical_name": "U202_Y5",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_118_1002",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U202",
+              "pin": "5",
+              "pin_name": "Y5",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_392",
+              "x": -3347.961,
+              "y": -127.7468
+            },
+            {
+              "type": "component_pin",
+              "component": "U401",
+              "pin": "1",
+              "pin_name": "1OUT",
+              "pin_type": "output"
+            },
+            {
+              "type": "component_pin",
+              "component": "R436",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_416",
+              "x": -4296.106,
+              "y": -115.0308
+            },
+            {
+              "type": "via",
+              "ref": "via_395",
+              "x": -3546.5782,
+              "y": -135.3919
+            },
+            {
+              "type": "via",
+              "ref": "via_396",
+              "x": -3550.5782,
+              "y": -237.4876
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q1",
+      "numeric_name": "N$161",
+      "logical_name": "U301_Q1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_161_971",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "4",
+              "pin_name": "Q1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R311",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q2",
+      "numeric_name": "N$160",
+      "logical_name": "U301_Q2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_160_230",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R312",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "5",
+              "pin_name": "Q2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q3",
+      "numeric_name": "N$159",
+      "logical_name": "U301_Q3",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_159_232",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R313",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "6",
+              "pin_name": "Q3",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q4",
+      "numeric_name": "N$158",
+      "logical_name": "U301_Q4",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_158_234",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R314",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "7",
+              "pin_name": "Q4",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q5",
+      "numeric_name": "N$172",
+      "logical_name": "U301_Q5",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_172_981",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "14",
+              "pin_name": "Q5",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R315",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q6",
+      "numeric_name": "N$171",
+      "logical_name": "U301_Q6",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_171_225",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R316",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "13",
+              "pin_name": "Q6",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q7",
+      "numeric_name": "N$169",
+      "logical_name": "U301_Q7",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_169_979",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "12",
+              "pin_name": "Q7",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R317",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U301_Q8",
+      "numeric_name": "N$170",
+      "logical_name": "U301_Q8",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_170_978",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U301",
+              "pin": "11",
+              "pin_name": "Q8",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R318",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q1",
+      "numeric_name": "N$175",
+      "logical_name": "U302_Q1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_175_255",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "4",
+              "pin_name": "Q1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R521",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q2",
+      "numeric_name": "N$176",
+      "logical_name": "U302_Q2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_176_212",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R522",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "5",
+              "pin_name": "Q2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q3",
+      "numeric_name": "N$177",
+      "logical_name": "U302_Q3",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_177_214",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R523",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "6",
+              "pin_name": "Q3",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q4",
+      "numeric_name": "N$178",
+      "logical_name": "U302_Q4",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_178_258",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "7",
+              "pin_name": "Q4",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R524",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q5",
+      "numeric_name": "N$179",
+      "logical_name": "U302_Q5",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_179_265",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "14",
+              "pin_name": "Q5",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R301",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q6",
+      "numeric_name": "N$180",
+      "logical_name": "U302_Q6",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_180_205",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R302",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "13",
+              "pin_name": "Q6",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q7",
+      "numeric_name": "N$181",
+      "logical_name": "U302_Q7",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_181_207",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R303",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "12",
+              "pin_name": "Q7",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U302_Q8",
+      "numeric_name": "N$182",
+      "logical_name": "U302_Q8",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_182_209",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R304",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U302",
+              "pin": "11",
+              "pin_name": "Q8",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q1",
+      "numeric_name": "N$109",
+      "logical_name": "U303_Q1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_109_455",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_455",
+              "x": -3965.3869,
+              "y": 1955.6575
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "4",
+              "pin_name": "Q1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_300",
+              "x": -1889.9067,
+              "y": 2091.2726
+            },
+            {
+              "type": "component_pin",
+              "component": "R401",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q2",
+      "numeric_name": "N$47",
+      "logical_name": "U303_Q2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_47_305",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_305",
+              "x": -2649.2591,
+              "y": 2089.2726
+            },
+            {
+              "type": "component_pin",
+              "component": "R402",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_458",
+              "x": -3952.8838,
+              "y": 1858.2069
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "5",
+              "pin_name": "Q2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q3",
+      "numeric_name": "N$79",
+      "logical_name": "U303_Q3",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_79_457",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_314",
+              "x": -3198.4201,
+              "y": 2094.4877
+            },
+            {
+              "type": "component_pin",
+              "component": "R403",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_457",
+              "x": -4003.8251,
+              "y": 1852.5618
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "6",
+              "pin_name": "Q3",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q4",
+      "numeric_name": "N$92",
+      "logical_name": "U303_Q4",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_92_456",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R404",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_464",
+              "x": -3802.3684,
+              "y": 1978.0815
+            },
+            {
+              "type": "via",
+              "ref": "via_456",
+              "x": -4028.9733,
+              "y": 1823.4137
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "7",
+              "pin_name": "Q4",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q5",
+      "numeric_name": "N$65",
+      "logical_name": "U303_Q5",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_65_643",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R405",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "14",
+              "pin_name": "Q5",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q6",
+      "numeric_name": "N$63",
+      "logical_name": "U303_Q6",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_63_673",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R406",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "13",
+              "pin_name": "Q6",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q7",
+      "numeric_name": "N$59",
+      "logical_name": "U303_Q7",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_59_674",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "R407",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "12",
+              "pin_name": "Q7",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U303_Q8",
+      "numeric_name": "N$190",
+      "logical_name": "U303_Q8",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_190_433",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_433",
+              "x": -4436.9239,
+              "y": 1123.3951
+            },
+            {
+              "type": "via",
+              "ref": "via_327",
+              "x": -3044.3141,
+              "y": 867.1723
+            },
+            {
+              "type": "component_pin",
+              "component": "U303",
+              "pin": "11",
+              "pin_name": "Q8",
+              "pin_type": "passive"
+            },
+            {
+              "type": "pad",
+              "ref": "pad_1206",
+              "x": -3087.5009,
+              "y": 760.9549
+            },
+            {
+              "type": "component_pin",
+              "component": "R904",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Output_Enable",
+      "numeric_name": "N$123",
+      "logical_name": "U304_Output_Enable",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_123_497",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "C422",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R422",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "Q411",
+              "pin": "3",
+              "pin_name": "Collector",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R437",
+              "pin": "2",
+              "pin_name": "2",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "CE421",
+              "pin": "2",
+              "pin_name": "+",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "R424",
+              "pin": "1",
+              "pin_name": "1",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "15",
+              "pin_name": "Output Enable",
+              "pin_type": "output"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "16",
+              "pin_name": "VDD",
+              "pin_type": "power"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium",
+          "test_point_id": "1795902165066-testPoint"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q1",
+      "numeric_name": "N$140",
+      "logical_name": "U304_Q1",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_140_910",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "D401B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D401A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "4",
+              "pin_name": "Q1",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q2",
+      "numeric_name": "N$142",
+      "logical_name": "U304_Q2",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_142_913",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "D402B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D402A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "5",
+              "pin_name": "Q2",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q3",
+      "numeric_name": "N$143",
+      "logical_name": "U304_Q3",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_143_925",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "6",
+              "pin_name": "Q3",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D403B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D403A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q4",
+      "numeric_name": "N$146",
+      "logical_name": "U304_Q4",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_146_919",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "D404B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D404A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "7",
+              "pin_name": "Q4",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q5",
+      "numeric_name": "N$110",
+      "logical_name": "U304_Q5",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_110_892",
+          "connections": [
+            {
+              "type": "via",
+              "ref": "via_436",
+              "x": -4182.2233,
+              "y": 1211.8457
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "14",
+              "pin_name": "Q5",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D405B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D405A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            },
+            {
+              "type": "via",
+              "ref": "via_435",
+              "x": -4353.9764,
+              "y": 1223.7038
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q6",
+      "numeric_name": "N$147",
+      "logical_name": "U304_Q6",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_147_886",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "D406B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D406A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "13",
+              "pin_name": "Q6",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
+      "name": "U304_Q7",
+      "numeric_name": "N$148",
+      "logical_name": "U304_Q7",
+      "type": "signal",
+      "nodes": [
+        {
+          "id": "node_n_148_883",
+          "connections": [
+            {
+              "type": "component_pin",
+              "component": "D407B",
+              "pin": "1",
+              "pin_name": "A",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "D407A",
+              "pin": "2",
+              "pin_name": "K",
+              "pin_type": "passive"
+            },
+            {
+              "type": "component_pin",
+              "component": "U304",
+              "pin": "12",
+              "pin_name": "Q7",
+              "pin_type": "passive"
+            }
+          ],
+          "expected_voltage": {
+            "min": 0,
+            "max": 5
+          },
+          "signal_type": "analog",
+          "criticality": "medium"
+        }
+      ]
+    },
+    {
       "name": "VEVO_Y4",
       "numeric_name": "N$187",
       "logical_name": "VEVO_Y4",
@@ -19833,14 +19833,14 @@
             {
               "type": "via",
               "ref": "via_401",
-              "x": -2947.498,
-              "y": -237.5
+              "x": -3509.998,
+              "y": -44.4444
             },
             {
               "type": "via",
               "ref": "via_353",
-              "x": -799.1434,
-              "y": 1062.5267
+              "x": -1361.6434,
+              "y": 1255.5823
             },
             {
               "type": "component_pin",
@@ -19934,8 +19934,8 @@
             {
               "type": "via",
               "ref": "via_378",
-              "x": -1492.0937,
-              "y": -170.6965
+              "x": -2054.5937,
+              "y": 22.3591
             },
             {
               "type": "component_pin",
@@ -19947,8 +19947,8 @@
             {
               "type": "pad",
               "ref": "pad_1125",
-              "x": -1385.9143,
-              "y": 843.9805
+              "x": -1948.4143,
+              "y": 1037.0361
             },
             {
               "type": "component_pin",
@@ -19960,8 +19960,8 @@
             {
               "type": "via",
               "ref": "via_409",
-              "x": -2437.3097,
-              "y": 122.9414
+              "x": -2999.8097,
+              "y": 315.997
             },
             {
               "type": "component_pin",
@@ -20178,8 +20178,8 @@
             {
               "type": "pad",
               "ref": "pad_1129",
-              "x": -1409.1535,
-              "y": 718.4846
+              "x": -1971.6535,
+              "y": 911.5402
             },
             {
               "type": "component_pin",
@@ -20225,8 +20225,8 @@
             {
               "type": "via",
               "ref": "via_332",
-              "x": -2681.5379,
-              "y": 178.396
+              "x": -3244.0379,
+              "y": 371.4516
             },
             {
               "type": "component_pin",
@@ -20238,14 +20238,14 @@
             {
               "type": "via",
               "ref": "via_377",
-              "x": -1451.5844,
-              "y": -167.6965
+              "x": -2014.0844,
+              "y": 25.3591
             },
             {
               "type": "pad",
               "ref": "pad_1209",
-              "x": -1475.3064,
-              "y": 683.3877
+              "x": -2037.8064,
+              "y": 876.4433
             },
             {
               "type": "component_pin",
@@ -20270,8 +20270,8 @@
       "id": "1795902165042-testPoint",
       "node_id": "node_15v_raw_592",
       "location": {
-        "x": -3617.2588,
-        "y": 950.8244
+        "x": -4179.7588,
+        "y": 1143.88
       },
       "layer": "top",
       "accessible": "top"
@@ -20280,8 +20280,8 @@
       "id": "1795902165044-testPoint",
       "node_id": "node_5vdc_339",
       "location": {
-        "x": -3454.889,
-        "y": -186.7552
+        "x": -4017.389,
+        "y": 6.3004
       },
       "layer": "top",
       "accessible": "top"
@@ -20290,8 +20290,8 @@
       "id": "1795902165045-testPoint",
       "node_id": "node_n_28_65",
       "location": {
-        "x": -1072.8033,
-        "y": 614.5226
+        "x": -1635.3033,
+        "y": 807.5782
       },
       "layer": "top",
       "accessible": "top"
@@ -20300,8 +20300,8 @@
       "id": "1795902165046-testPoint",
       "node_id": "node_n_200_1132",
       "location": {
-        "x": -1576.573,
-        "y": 1126.7936
+        "x": -2139.073,
+        "y": 1319.8492
       },
       "layer": "top",
       "accessible": "top"
@@ -20310,8 +20310,8 @@
       "id": "1795902165047-testPoint",
       "node_id": "node_n_40_603",
       "location": {
-        "x": -1657.8962,
-        "y": 1457.4312
+        "x": -2220.3962,
+        "y": 1650.4868
       },
       "layer": "top",
       "accessible": "top"
@@ -20320,8 +20320,8 @@
       "id": "1795902165048-testPoint",
       "node_id": "node_n_39_1074",
       "location": {
-        "x": -1915.3199,
-        "y": 1470.4216
+        "x": -2477.8199,
+        "y": 1663.4772
       },
       "layer": "top",
       "accessible": "top"
@@ -20330,8 +20330,8 @@
       "id": "1795902165049-testPoint",
       "node_id": "node_n_73_588",
       "location": {
-        "x": -1915.3199,
-        "y": 1374.7509
+        "x": -2477.8199,
+        "y": 1567.8065
       },
       "layer": "top",
       "accessible": "top"
@@ -20340,8 +20340,8 @@
       "id": "1795902165050-testPoint",
       "node_id": "node_n_75_595",
       "location": {
-        "x": -2270.8213,
-        "y": 1427.7287
+        "x": -2833.3213,
+        "y": 1620.7843
       },
       "layer": "top",
       "accessible": "top"
@@ -20350,8 +20350,8 @@
       "id": "1795902165051-testPoint",
       "node_id": "node_n_78_121",
       "location": {
-        "x": -2320.1586,
-        "y": 1857.0179
+        "x": -2882.6586,
+        "y": 2050.0735
       },
       "layer": "top",
       "accessible": "top"
@@ -20360,8 +20360,8 @@
       "id": "1795902165053-testPoint",
       "node_id": "node_n_45_600",
       "location": {
-        "x": -1740.7545,
-        "y": 1810.908
+        "x": -2303.2545,
+        "y": 2003.9636
       },
       "layer": "top",
       "accessible": "top"
@@ -20370,8 +20370,8 @@
       "id": "1795902165054-testPoint",
       "node_id": "node_n_44_611",
       "location": {
-        "x": -1690.3961,
-        "y": 1811.8125
+        "x": -2252.8961,
+        "y": 2004.8681
       },
       "layer": "top",
       "accessible": "top"
@@ -20380,8 +20380,8 @@
       "id": "1795902165055-testPoint",
       "node_id": "node_n_20_693",
       "location": {
-        "x": -1716.6965,
-        "y": 1751.0206
+        "x": -2279.1965,
+        "y": 1944.0762
       },
       "layer": "top",
       "accessible": "top"
@@ -20390,8 +20390,8 @@
       "id": "1795902165056-testPoint",
       "node_id": "node_n_31_1034",
       "location": {
-        "x": -1208.7519,
-        "y": 964.9944
+        "x": -1771.2519,
+        "y": 1158.05
       },
       "layer": "top",
       "accessible": "top"
@@ -20400,8 +20400,8 @@
       "id": "1795902165057-testPoint",
       "node_id": "node_n_33_1040",
       "location": {
-        "x": -1001.1152,
-        "y": 964.9944
+        "x": -1563.6152,
+        "y": 1158.05
       },
       "layer": "top",
       "accessible": "top"
@@ -20410,8 +20410,8 @@
       "id": "1795902165058-testPoint",
       "node_id": "node_n_70_1041",
       "location": {
-        "x": -1001.1152,
-        "y": 1128.4246
+        "x": -1563.6152,
+        "y": 1321.4802
       },
       "layer": "top",
       "accessible": "top"
@@ -20420,8 +20420,8 @@
       "id": "1795902165059-testPoint",
       "node_id": "node_n_67_60",
       "location": {
-        "x": -1208.7519,
-        "y": 1128.4246
+        "x": -1771.2519,
+        "y": 1321.4802
       },
       "layer": "top",
       "accessible": "top"
@@ -20430,8 +20430,8 @@
       "id": "1795902165060-testPoint",
       "node_id": "node_12vdc_443",
       "location": {
-        "x": -1104.9336,
-        "y": 964.9944
+        "x": -1667.4336,
+        "y": 1158.05
       },
       "layer": "top",
       "accessible": "top"
@@ -20440,8 +20440,8 @@
       "id": "1795902165061-testPoint",
       "node_id": "node_n_187_820",
       "location": {
-        "x": -938.726,
-        "y": 928.5373
+        "x": -1501.226,
+        "y": 1121.5929
       },
       "layer": "top",
       "accessible": "top"
@@ -20450,8 +20450,8 @@
       "id": "1795902165062-testPoint",
       "node_id": "node_n_36_671",
       "location": {
-        "x": -943.8773,
-        "y": 852.2184
+        "x": -1506.3773,
+        "y": 1045.274
       },
       "layer": "top",
       "accessible": "top"
@@ -20460,8 +20460,8 @@
       "id": "1795902165063-testPoint",
       "node_id": "node_n_82_545",
       "location": {
-        "x": -2650.488,
-        "y": 1672.3067
+        "x": -3212.988,
+        "y": 1865.3623
       },
       "layer": "top",
       "accessible": "top"
@@ -20470,8 +20470,8 @@
       "id": "1795902165064-testPoint",
       "node_id": "node_n_131_985",
       "location": {
-        "x": -3848.244,
-        "y": -312.8096
+        "x": -4410.744,
+        "y": -119.754
       },
       "layer": "top",
       "accessible": "top"
@@ -20480,8 +20480,8 @@
       "id": "1795902165066-testPoint",
       "node_id": "node_n_123_497",
       "location": {
-        "x": -3788.8005,
-        "y": 428.2688
+        "x": -4351.3005,
+        "y": 621.3244
       },
       "layer": "top",
       "accessible": "top"
@@ -20490,8 +20490,8 @@
       "id": "1795902165067-testPoint",
       "node_id": "node_n_133_1191",
       "location": {
-        "x": -1423.454,
-        "y": 773.8028
+        "x": -1985.954,
+        "y": 966.8584
       },
       "layer": "top",
       "accessible": "top"
@@ -20500,8 +20500,8 @@
       "id": "1795902165069-testPoint",
       "node_id": "node_n_199_750",
       "location": {
-        "x": -1578.3837,
-        "y": 393.3881
+        "x": -2140.8837,
+        "y": 586.4437
       },
       "layer": "top",
       "accessible": "top"
@@ -20510,8 +20510,8 @@
       "id": "1795902165070-testPoint",
       "node_id": "node_n_12_407",
       "location": {
-        "x": -2383.1287,
-        "y": -88.651
+        "x": -2945.6287,
+        "y": 104.4046
       },
       "layer": "top",
       "accessible": "top"
@@ -20520,8 +20520,8 @@
       "id": "1795902165071-testPoint",
       "node_id": "node_n_76_833",
       "location": {
-        "x": -2438.2966,
-        "y": 1357.7498
+        "x": -3000.7966,
+        "y": 1550.8054
       },
       "layer": "top",
       "accessible": "top"
