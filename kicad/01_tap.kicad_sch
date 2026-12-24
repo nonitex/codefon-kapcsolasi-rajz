@@ -1831,7 +1831,7 @@
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "68"
+		(property "Value" "1.3"
 			(at 137.16 53.34 270)
 			(effects
 				(font
