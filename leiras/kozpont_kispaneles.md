@@ -574,7 +574,8 @@ A párosítás a panelen ellenőrizve (2026.11.18.): **ugyanaz a kimenetszám az
 átszámozás után az n-edik sugár minden alkatrésze n-re végződik (R40n, Q40n, LED40n, D40nA,
 PD40n). Hogy melyik sugár melyik gombokat fedi, azt a LED-ek és a számlap-LED-ek helyzetéből
 vezettem le (rajz, nem mérve): 1 = „kulcs 0 DEL” sor, 2 = „7 8 9”, 3 = „4 5 6”, 4 = „1 2 3”;
-5 = „3 6 9 DEL” oszlop, 6 = „2 5 8 0”, 7 = „1 4 7 kulcs”. A számlapon a 0-tól balra a kulcs gomb.
+5 = „1 4 7 kulcs” oszlop, 6 = „2 5 8 0”, 7 = „3 6 9 DEL”. A két szélső oszlop korábban fel volt cserélve a rajzon
+(az LK-jelekkel együtt); a 7. sugár mérve: a PD407 takarása a „3 6 9 DEL” oszlopot szakítja meg (2026.12.25.). A számlapon a 0-tól balra a kulcs gomb.
 
 **Erősítés:** a közös katódpont → R431 43k → **LM324 3-as** + bemenete. Visszacsatolás R432
 270k, a − bemenet R433 10k-n és C431-n át (váltóáramra ≈ 28×, egyenáramra 1×; az R434/C432 a
@@ -614,8 +615,8 @@ proxison nyomtatott áramkörön van: a gyártó a hibát a későbbi kiadásban
 helye kézi.
 
 **Számlapvilágítás (rajz, 2026.11.18.):** három, egyenként 4 LED-es soros füzér a +12 V-ról,
-gombsoronként: R441 220 Ω → LK1 → LK4 → LK7 → LKKULCS → GND; R442 → LK2 → LK5 → LK8 → LK0 → GND;
-R443 → LK3 → LK6 → LK9 → LKDEL → GND (az LKKULCS és az LKDEL GND-kötése és az LK5/LK8 pont
+gombsoronként: R441 220 Ω → LK3 → LK6 → LK9 → LKDEL → GND; R442 → LK2 → LK5 → LK8 → LK0 → GND;
+R443 → LK1 → LK4 → LK7 → LKKULCS → GND (az LKKULCS és az LKDEL GND-kötése és az LK5/LK8 pont
 téves zárkötése 2026.11.18-án javítva). 4 LED soros és 220 Ω 12 V-ról piros vagy zöld LED-nek
 felel meg (≈ 20 mA), fehérnek nem.
 

@@ -9,7 +9,7 @@
 		(date "2026-11-29")
 		(rev "1")
 		(company "Codefon visszafejtés")
-		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_02-20-13-34.json + Codefon-kispaneles_2026_12_08-00-05-36.json")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_25-00-55-55.json + Codefon-kispaneles_2026_12_25-00-55-55.json")
 		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
 		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
 	(lib_symbols
@@ -1848,7 +1848,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "+15V_RAW → stabilizátorok (mérve 1,3 Ω) / Blue-Grey-Black-Silver. Áramkörben mérve 1.3 Ohm"
+		(property "Description" "+15V_RAW → stabilizátorok. 1,3 Ω, üzem közben mérve (2026.12.24.): 99,6 Ω terhelés a tüskesor 5 V és GND tüskéje között (5,066 V, 50,9 mA), az R101-en 281,8 mV terhelve és 214,3 mV a terhelés leforrasztása után: 67,5 mV / 50,9 mA = 1,33 Ω. Nyugalomban ~214 mV, ~160 mA (78M12 + 78M05). A korábban leolvasott színkód (kék-szürke-fekete-ezüst, 68 Ω) téves."
 			(at 137.16 50.8 0)
 			(effects
 				(font

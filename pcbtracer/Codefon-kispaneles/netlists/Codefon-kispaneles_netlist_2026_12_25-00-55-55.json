@@ -2671,7 +2671,7 @@
     {
       "designator": "LED401",
       "package": "",
-      "description": "1. sugár IR-adó (sor: ? 0 DEL)",
+      "description": "1. sugár IR-adó (sor: kulcs 0 DEL)",
       "pins": [
         {
           "number": "1",
@@ -2747,7 +2747,7 @@
     {
       "designator": "LED405",
       "package": "",
-      "description": "5. sugár IR-adó (oszlop: 3 6 9 DEL)",
+      "description": "5. sugár IR-adó (oszlop: 1 4 7 kulcs)",
       "pins": [
         {
           "number": "1",
@@ -2785,7 +2785,7 @@
     {
       "designator": "LED407",
       "package": "",
-      "description": "7. sugár IR-adó (oszlop: 1 4 7 ?)",
+      "description": "7. sugár IR-adó (oszlop: 3 6 9 DEL)",
       "pins": [
         {
           "number": "1",
@@ -2821,9 +2821,9 @@
       ]
     },
     {
-      "designator": "LK1",
+      "designator": "LK3",
       "package": "",
-      "description": "számlapvilágítás, gomb: 1",
+      "description": "számlapvilágítás, gomb: 3",
       "pins": [
         {
           "number": "1",
@@ -2859,9 +2859,9 @@
       ]
     },
     {
-      "designator": "LK3",
+      "designator": "LK1",
       "package": "",
-      "description": "számlapvilágítás, gomb: 3",
+      "description": "számlapvilágítás, gomb: 1",
       "pins": [
         {
           "number": "1",
@@ -2878,9 +2878,9 @@
       ]
     },
     {
-      "designator": "LK4",
+      "designator": "LK6",
       "package": "",
-      "description": "számlapvilágítás, gomb: 4",
+      "description": "számlapvilágítás, gomb: 6",
       "pins": [
         {
           "number": "1",
@@ -2916,9 +2916,9 @@
       ]
     },
     {
-      "designator": "LK6",
+      "designator": "LK4",
       "package": "",
-      "description": "számlapvilágítás, gomb: 6",
+      "description": "számlapvilágítás, gomb: 4",
       "pins": [
         {
           "number": "1",
@@ -2935,9 +2935,9 @@
       ]
     },
     {
-      "designator": "LK7",
+      "designator": "LK9",
       "package": "",
-      "description": "számlapvilágítás, gomb: 7",
+      "description": "számlapvilágítás, gomb: 9",
       "pins": [
         {
           "number": "1",
@@ -2973,9 +2973,9 @@
       ]
     },
     {
-      "designator": "LK9",
+      "designator": "LK7",
       "package": "",
-      "description": "számlapvilágítás, gomb: 9",
+      "description": "számlapvilágítás, gomb: 7",
       "pins": [
         {
           "number": "1",
@@ -2992,9 +2992,9 @@
       ]
     },
     {
-      "designator": "LKDEL",
+      "designator": "LKKULCS",
       "package": "",
-      "description": "számlapvilágítás, gomb: DEL",
+      "description": "számlapvilágítás, gomb: kulcs",
       "pins": [
         {
           "number": "1",
@@ -3011,9 +3011,9 @@
       ]
     },
     {
-      "designator": "LKKULCS",
+      "designator": "LKDEL",
       "package": "",
-      "description": "számlapvilágítás, gomb: kulcs",
+      "description": "számlapvilágítás, gomb: DEL",
       "pins": [
         {
           "number": "1",
@@ -3050,7 +3050,7 @@
     {
       "designator": "PD401",
       "package": "",
-      "description": "1. sugár IR-vevő fotodióda (sor: ? 0 DEL)",
+      "description": "1. sugár IR-vevő fotodióda (sor: kulcs 0 DEL)",
       "pins": [
         {
           "number": "1",
@@ -3126,7 +3126,7 @@
     {
       "designator": "PD405",
       "package": "",
-      "description": "5. sugár IR-vevő fotodióda (oszlop: 3 6 9 DEL)",
+      "description": "5. sugár IR-vevő fotodióda (oszlop: 1 4 7 kulcs)",
       "pins": [
         {
           "number": "1",
@@ -3164,7 +3164,7 @@
     {
       "designator": "PD407",
       "package": "",
-      "description": "7. sugár IR-vevő fotodióda (oszlop: 1 4 7 ?)",
+      "description": "7. sugár IR-vevő fotodióda (oszlop: 3 6 9 DEL)",
       "pins": [
         {
           "number": "1",
@@ -3288,7 +3288,7 @@
       "designator": "Q401",
       "package": "",
       "part_number": "BC846B",
-      "description": "1. sugár adó meghajtó (sor: ? 0 DEL)",
+      "description": "1. sugár adó meghajtó (sor: kulcs 0 DEL)",
       "pins": [
         {
           "number": "1",
@@ -3392,7 +3392,7 @@
       "designator": "Q405",
       "package": "",
       "part_number": "BC846B",
-      "description": "5. sugár adó meghajtó (oszlop: 3 6 9 DEL)",
+      "description": "5. sugár adó meghajtó (oszlop: 1 4 7 kulcs)",
       "pins": [
         {
           "number": "1",
@@ -3444,7 +3444,7 @@
       "designator": "Q407",
       "package": "",
       "part_number": "BC846B",
-      "description": "7. sugár adó meghajtó (oszlop: 1 4 7 ?)",
+      "description": "7. sugár adó meghajtó (oszlop: 3 6 9 DEL)",
       "pins": [
         {
           "number": "1",
@@ -4823,7 +4823,7 @@
       "package": "",
       "value": "220Ohm",
       "tolerance": "+/-5%",
-      "description": "LK1 előtét",
+      "description": "LK3 előtét",
       "pins": [
         {
           "number": "1",
@@ -4865,7 +4865,7 @@
       "package": "",
       "value": "220Ohm",
       "tolerance": "+/-5%",
-      "description": "LK3 előtét",
+      "description": "LK1 előtét",
       "pins": [
         {
           "number": "1",
@@ -9074,7 +9074,7 @@
             },
             {
               "type": "component_pin",
-              "component": "LKKULCS",
+              "component": "LKDEL",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
@@ -9088,7 +9088,7 @@
             },
             {
               "type": "component_pin",
-              "component": "LKDEL",
+              "component": "LKKULCS",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
@@ -12880,14 +12880,14 @@
           "connections": [
             {
               "type": "component_pin",
-              "component": "LKKULCS",
+              "component": "LKDEL",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "LK7",
+              "component": "LK9",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
@@ -12913,14 +12913,14 @@
           "connections": [
             {
               "type": "component_pin",
-              "component": "LK7",
+              "component": "LK9",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "LK4",
+              "component": "LK6",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
@@ -12946,14 +12946,14 @@
           "connections": [
             {
               "type": "component_pin",
-              "component": "LK4",
+              "component": "LK6",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "LK1",
+              "component": "LK3",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
@@ -12986,7 +12986,7 @@
             },
             {
               "type": "component_pin",
-              "component": "LK1",
+              "component": "LK3",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
@@ -13085,7 +13085,7 @@
             },
             {
               "type": "component_pin",
-              "component": "LK3",
+              "component": "LK1",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
@@ -13111,14 +13111,14 @@
           "connections": [
             {
               "type": "component_pin",
-              "component": "LK3",
+              "component": "LK1",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "LK6",
+              "component": "LK4",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
@@ -13144,14 +13144,14 @@
           "connections": [
             {
               "type": "component_pin",
-              "component": "LK9",
+              "component": "LK7",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "LK6",
+              "component": "LK4",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"
@@ -13210,14 +13210,14 @@
           "connections": [
             {
               "type": "component_pin",
-              "component": "LKDEL",
+              "component": "LKKULCS",
               "pin": "2",
               "pin_name": "A",
               "pin_type": "passive"
             },
             {
               "type": "component_pin",
-              "component": "LK9",
+              "component": "LK7",
               "pin": "1",
               "pin_name": "K",
               "pin_type": "passive"

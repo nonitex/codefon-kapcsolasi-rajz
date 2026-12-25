@@ -9,7 +9,7 @@
 		(date "2026-11-29")
 		(rev "1")
 		(company "Codefon visszafejtés")
-		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_02-20-13-34.json + Codefon-kispaneles_2026_12_08-00-05-36.json")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_25-00-55-55.json + Codefon-kispaneles_2026_12_25-00-55-55.json")
 		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
 		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
 	(lib_symbols
@@ -767,7 +767,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "1. sugár IR-adó (sor: ? 0 DEL)"
+		(property "Description" "1. sugár IR-adó (sor: kulcs 0 DEL)"
 			(at 55.88 76.2 0)
 			(effects
 				(font
@@ -821,7 +821,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "1. sugár adó meghajtó (sor: ? 0 DEL)"
+		(property "Description" "1. sugár adó meghajtó (sor: kulcs 0 DEL)"
 			(at 53.34 91.44 0)
 			(effects
 				(font
@@ -1447,7 +1447,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "5. sugár IR-adó (oszlop: 3 6 9 DEL)"
+		(property "Description" "5. sugár IR-adó (oszlop: 1 4 7 kulcs)"
 			(at 177.8 76.2 0)
 			(effects
 				(font
@@ -1501,7 +1501,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "5. sugár adó meghajtó (oszlop: 3 6 9 DEL)"
+		(property "Description" "5. sugár adó meghajtó (oszlop: 1 4 7 kulcs)"
 			(at 175.26 91.44 0)
 			(effects
 				(font
@@ -1787,7 +1787,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "7. sugár IR-adó (oszlop: 1 4 7 ?)"
+		(property "Description" "7. sugár IR-adó (oszlop: 3 6 9 DEL)"
 			(at 238.76 76.2 0)
 			(effects
 				(font
@@ -1841,7 +1841,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "7. sugár adó meghajtó (oszlop: 1 4 7 ?)"
+		(property "Description" "7. sugár adó meghajtó (oszlop: 3 6 9 DEL)"
 			(at 236.22 91.44 0)
 			(effects
 				(font
@@ -2169,7 +2169,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "LK1 előtét"
+		(property "Description" "LK3 előtét"
 			(at 35.56 147.32 0)
 			(effects
 				(font
@@ -2198,13 +2198,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "00ef7680-7337-5175-85d8-26bdc2db5e4c")
-		(property "Reference" "LK1"
+		(uuid "b02e832b-9ca0-51f8-8b4d-c035950c1e0a")
+		(property "Reference" "LK3"
 			(at 53.34 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LK1"
+		(property "Value" "LK3"
 			(at 53.34 149.86 0)
 			(effects
 				(font
@@ -2221,7 +2221,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: 1"
+		(property "Description" "számlapvilágítás, gomb: 3"
 			(at 53.34 147.32 0)
 			(effects
 				(font
@@ -2234,13 +2234,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "1a83d177-354e-5662-ab1b-68d8515d1dee"))
+			(uuid "17a13617-6cc8-54c8-8340-8c4252d52577"))
 		(pin "2"
-			(uuid "b06ab85d-1168-59bb-ad77-ceca34cf684f"))
+			(uuid "3aab790b-8da1-5c04-ae91-4e11114281bb"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LK1")
+					(reference "LK3")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:LED")
@@ -2250,13 +2250,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7439e421-8995-5303-8fe7-5b54b9b84afd")
-		(property "Reference" "LK4"
+		(uuid "3dc6f228-382e-5b67-ac38-39d156313709")
+		(property "Reference" "LK6"
 			(at 68.58 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LK4"
+		(property "Value" "LK6"
 			(at 68.58 149.86 0)
 			(effects
 				(font
@@ -2273,7 +2273,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: 4"
+		(property "Description" "számlapvilágítás, gomb: 6"
 			(at 68.58 147.32 0)
 			(effects
 				(font
@@ -2286,13 +2286,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "9b9239ca-4f49-5bd8-9d67-d1a12cec814f"))
+			(uuid "4ec64aa0-b4c9-5ba5-a1d5-6cfe208cdb7d"))
 		(pin "2"
-			(uuid "699dd925-1132-5029-b5b5-900cde031b41"))
+			(uuid "399326b8-a149-571b-a8b4-ddb4c1a2bd3e"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LK4")
+					(reference "LK6")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:LED")
@@ -2302,13 +2302,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b8435ebe-4798-5666-b6c5-e1932d8b1864")
-		(property "Reference" "LK7"
+		(uuid "60e6c77d-d1ea-5d2e-9c95-792d812f6871")
+		(property "Reference" "LK9"
 			(at 83.82 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LK7"
+		(property "Value" "LK9"
 			(at 83.82 149.86 0)
 			(effects
 				(font
@@ -2325,7 +2325,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: 7"
+		(property "Description" "számlapvilágítás, gomb: 9"
 			(at 83.82 147.32 0)
 			(effects
 				(font
@@ -2338,13 +2338,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "90946f8a-9d2c-5448-882a-06f5a83efea9"))
+			(uuid "d4cc0556-6a66-5a0f-b8bc-e3a42475822e"))
 		(pin "2"
-			(uuid "c79975e3-ca83-5e18-8534-8ca5aed2bf15"))
+			(uuid "794ec0e3-9146-5bc7-b680-17c7081a1b17"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LK7")
+					(reference "LK9")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:LED")
@@ -2354,13 +2354,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b249b865-8883-51e8-9c7b-4ecea31a6824")
-		(property "Reference" "LKKULCS"
+		(uuid "99240539-7056-5133-8556-d9ed793b4887")
+		(property "Reference" "LKDEL"
 			(at 99.06 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LKKULCS"
+		(property "Value" "LKDEL"
 			(at 99.06 149.86 0)
 			(effects
 				(font
@@ -2377,7 +2377,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: kulcs"
+		(property "Description" "számlapvilágítás, gomb: DEL"
 			(at 99.06 147.32 0)
 			(effects
 				(font
@@ -2390,13 +2390,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "200eef19-3fc7-5560-bdaf-6c39e75e8ab8"))
+			(uuid "8b7b4be2-4445-5ef2-bc70-219162f91cea"))
 		(pin "2"
-			(uuid "d25c7558-70f6-5d30-bd21-51dbfd603f83"))
+			(uuid "c7f8eadf-bfb1-5696-81f2-42fa7d4e15dd"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LKKULCS")
+					(reference "LKDEL")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:R")
@@ -2689,7 +2689,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "LK3 előtét"
+		(property "Description" "LK1 előtét"
 			(at 35.56 177.8 0)
 			(effects
 				(font
@@ -2718,13 +2718,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b02e832b-9ca0-51f8-8b4d-c035950c1e0a")
-		(property "Reference" "LK3"
+		(uuid "00ef7680-7337-5175-85d8-26bdc2db5e4c")
+		(property "Reference" "LK1"
 			(at 53.34 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LK3"
+		(property "Value" "LK1"
 			(at 53.34 180.34 0)
 			(effects
 				(font
@@ -2741,7 +2741,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: 3"
+		(property "Description" "számlapvilágítás, gomb: 1"
 			(at 53.34 177.8 0)
 			(effects
 				(font
@@ -2754,13 +2754,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "17a13617-6cc8-54c8-8340-8c4252d52577"))
+			(uuid "1a83d177-354e-5662-ab1b-68d8515d1dee"))
 		(pin "2"
-			(uuid "3aab790b-8da1-5c04-ae91-4e11114281bb"))
+			(uuid "b06ab85d-1168-59bb-ad77-ceca34cf684f"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LK3")
+					(reference "LK1")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:LED")
@@ -2770,13 +2770,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3dc6f228-382e-5b67-ac38-39d156313709")
-		(property "Reference" "LK6"
+		(uuid "7439e421-8995-5303-8fe7-5b54b9b84afd")
+		(property "Reference" "LK4"
 			(at 68.58 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LK6"
+		(property "Value" "LK4"
 			(at 68.58 180.34 0)
 			(effects
 				(font
@@ -2793,7 +2793,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: 6"
+		(property "Description" "számlapvilágítás, gomb: 4"
 			(at 68.58 177.8 0)
 			(effects
 				(font
@@ -2806,13 +2806,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "4ec64aa0-b4c9-5ba5-a1d5-6cfe208cdb7d"))
+			(uuid "9b9239ca-4f49-5bd8-9d67-d1a12cec814f"))
 		(pin "2"
-			(uuid "399326b8-a149-571b-a8b4-ddb4c1a2bd3e"))
+			(uuid "699dd925-1132-5029-b5b5-900cde031b41"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LK6")
+					(reference "LK4")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:LED")
@@ -2822,13 +2822,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "60e6c77d-d1ea-5d2e-9c95-792d812f6871")
-		(property "Reference" "LK9"
+		(uuid "b8435ebe-4798-5666-b6c5-e1932d8b1864")
+		(property "Reference" "LK7"
 			(at 83.82 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LK9"
+		(property "Value" "LK7"
 			(at 83.82 180.34 0)
 			(effects
 				(font
@@ -2845,7 +2845,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: 9"
+		(property "Description" "számlapvilágítás, gomb: 7"
 			(at 83.82 177.8 0)
 			(effects
 				(font
@@ -2858,13 +2858,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "d4cc0556-6a66-5a0f-b8bc-e3a42475822e"))
+			(uuid "90946f8a-9d2c-5448-882a-06f5a83efea9"))
 		(pin "2"
-			(uuid "794ec0e3-9146-5bc7-b680-17c7081a1b17"))
+			(uuid "c79975e3-ca83-5e18-8534-8ca5aed2bf15"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LK9")
+					(reference "LK7")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:LED")
@@ -2874,13 +2874,13 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "99240539-7056-5133-8556-d9ed793b4887")
-		(property "Reference" "LKDEL"
+		(uuid "b249b865-8883-51e8-9c7b-4ecea31a6824")
+		(property "Reference" "LKKULCS"
 			(at 99.06 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "LKDEL"
+		(property "Value" "LKKULCS"
 			(at 99.06 180.34 0)
 			(effects
 				(font
@@ -2897,7 +2897,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "számlapvilágítás, gomb: DEL"
+		(property "Description" "számlapvilágítás, gomb: kulcs"
 			(at 99.06 177.8 0)
 			(effects
 				(font
@@ -2910,13 +2910,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "8b7b4be2-4445-5ef2-bc70-219162f91cea"))
+			(uuid "200eef19-3fc7-5560-bdaf-6c39e75e8ab8"))
 		(pin "2"
-			(uuid "c7f8eadf-bfb1-5696-81f2-42fa7d4e15dd"))
+			(uuid "d25c7558-70f6-5d30-bd21-51dbfd603f83"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/55de116a-769e-5cd7-b271-5b1404abbbce"
-					(reference "LKDEL")
+					(reference "LKKULCS")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:GND")

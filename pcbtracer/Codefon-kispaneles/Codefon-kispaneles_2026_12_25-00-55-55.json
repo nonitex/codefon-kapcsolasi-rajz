@@ -1,13 +1,13 @@
 {
   "version": 1,
   "fileType": "PCB_REVERSE_ENGINEERING_AUTOSAVE",
-  "savedAt": "2026-12-24T18:45:54.384Z",
+  "savedAt": "2026-12-24T23:51:27.019Z",
   "view": {
     "currentView": "overlay",
-    "viewScale": 0.36,
+    "viewScale": 0.5184,
     "cameraWorldCenter": {
-      "x": -3320.7820888746237,
-      "y": 837.3835490915817
+      "x": -3809.1808888009577,
+      "y": 725.2984499537697
     },
     "showBothLayers": true,
     "selectedDrawingLayer": "top"
@@ -65187,7 +65187,7 @@
         "ftUnit": "MHz",
         "abbreviation": "Q",
         "partNumber": "BC846B",
-        "description": "1. sugár adó meghajtó (sor: ? 0 DEL)"
+        "description": "1. sugár adó meghajtó (sor: kulcs 0 DEL)"
       },
       {
         "id": "comp-1794791444029-rc366qs6n",
@@ -65275,7 +65275,7 @@
         "vbeSat": "850",
         "power": "250",
         "ft": "100",
-        "description": "5. sugár adó meghajtó (oszlop: 3 6 9 DEL)"
+        "description": "5. sugár adó meghajtó (oszlop: 1 4 7 kulcs)"
       },
       {
         "id": "comp-1794791509806-i0ie301mf",
@@ -65363,7 +65363,7 @@
         "vbeSat": "850",
         "power": "250",
         "ft": "100",
-        "description": "7. sugár adó meghajtó (oszlop: 1 4 7 ?)"
+        "description": "7. sugár adó meghajtó (oszlop: 3 6 9 DEL)"
       },
       {
         "id": "comp-1794791552238-wyf41k6h6",
@@ -73784,7 +73784,7 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "1. sugár IR-vevő fotodióda (sor: ? 0 DEL)",
+        "description": "1. sugár IR-vevő fotodióda (sor: kulcs 0 DEL)",
         "componentDefinitionKey": "Diodes:Infrared",
         "diodeType": "Infrared",
         "polarized": true,
@@ -73810,7 +73810,7 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "7. sugár IR-vevő fotodióda (oszlop: 1 4 7 ?)",
+        "description": "7. sugár IR-vevő fotodióda (oszlop: 3 6 9 DEL)",
         "componentDefinitionKey": "Diodes:Infrared",
         "diodeType": "Infrared",
         "polarized": true,
@@ -73870,7 +73870,7 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "5. sugár IR-vevő fotodióda (oszlop: 3 6 9 DEL)",
+        "description": "5. sugár IR-vevő fotodióda (oszlop: 1 4 7 kulcs)",
         "componentDefinitionKey": "Diodes:Infrared",
         "diodeType": "Infrared",
         "polarized": true,
@@ -73994,7 +73994,7 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "1. sugár IR-adó (sor: ? 0 DEL)",
+        "description": "1. sugár IR-adó (sor: kulcs 0 DEL)",
         "componentDefinitionKey": "Diodes:LED",
         "diodeType": "LED",
         "polarized": true,
@@ -74024,7 +74024,7 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "5. sugár IR-adó (oszlop: 3 6 9 DEL)",
+        "description": "5. sugár IR-adó (oszlop: 1 4 7 kulcs)",
         "componentDefinitionKey": "Diodes:LED",
         "diodeType": "LED",
         "polarized": true,
@@ -74084,7 +74084,7 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "7. sugár IR-adó (oszlop: 1 4 7 ?)",
+        "description": "7. sugár IR-adó (oszlop: 3 6 9 DEL)",
         "componentDefinitionKey": "Diodes:LED",
         "diodeType": "LED",
         "polarized": true,
@@ -74152,7 +74152,7 @@
         "abbreviation": "R",
         "resistance": "220",
         "power": "1/4",
-        "description": "LK3 előtét"
+        "description": "LK1 előtét"
       },
       {
         "id": "comp-1794935531322-9bn9e87x3",
@@ -74180,12 +74180,12 @@
         "abbreviation": "R",
         "resistance": "220",
         "power": "1/4",
-        "description": "LK1 előtét"
+        "description": "LK3 előtét"
       },
       {
         "id": "comp-1794935757264-5eemq5tf4",
         "componentType": "Diode",
-        "designator": "LK3",
+        "designator": "LK1",
         "layer": "bottom",
         "x": -3630.4298,
         "y": 1342.0158,
@@ -74210,12 +74210,12 @@
         "voltageUnit": "V",
         "currentUnit": "mA",
         "abbreviation": "LK",
-        "description": "számlapvilágítás, gomb: 3"
+        "description": "számlapvilágítás, gomb: 1"
       },
       {
         "id": "comp-1794935759184-j8rixcz4v",
         "componentType": "Diode",
-        "designator": "LK6",
+        "designator": "LK4",
         "layer": "bottom",
         "x": -3086.8668,
         "y": 1342.0158,
@@ -74240,12 +74240,12 @@
         "voltageUnit": "V",
         "currentUnit": "mA",
         "abbreviation": "LK",
-        "description": "számlapvilágítás, gomb: 6"
+        "description": "számlapvilágítás, gomb: 4"
       },
       {
         "id": "comp-1794935760812-agsgruc6v",
         "componentType": "Diode",
-        "designator": "LK9",
+        "designator": "LK7",
         "layer": "bottom",
         "x": -2542.505,
         "y": 1342.0158,
@@ -74270,12 +74270,12 @@
         "voltageUnit": "V",
         "currentUnit": "mA",
         "abbreviation": "LK",
-        "description": "számlapvilágítás, gomb: 9"
+        "description": "számlapvilágítás, gomb: 7"
       },
       {
         "id": "comp-1794935769914-7zfu1vv4v",
         "componentType": "Diode",
-        "designator": "LKDEL",
+        "designator": "LKKULCS",
         "layer": "bottom",
         "x": -1996.4849,
         "y": 1342.0158,
@@ -74295,12 +74295,12 @@
         "polarized": true,
         "voltageUnit": "V",
         "currentUnit": "mA",
-        "abbreviation": "LKDEL",
+        "abbreviation": "LKKULCS",
         "pinPolarities": [
           "-",
           "+"
         ],
-        "description": "számlapvilágítás, gomb: DEL"
+        "description": "számlapvilágítás, gomb: kulcs"
       },
       {
         "id": "comp-1794935785855-wbrmpevgt",
@@ -74425,7 +74425,7 @@
       {
         "id": "comp-1794935811962-8vctr9s6h",
         "componentType": "Diode",
-        "designator": "LK1",
+        "designator": "LK3",
         "layer": "bottom",
         "x": -3630.4298,
         "y": 253.4789,
@@ -74450,12 +74450,12 @@
         "voltageUnit": "V",
         "currentUnit": "mA",
         "abbreviation": "LK",
-        "description": "számlapvilágítás, gomb: 1"
+        "description": "számlapvilágítás, gomb: 3"
       },
       {
         "id": "comp-1794935816266-d1cmcrjsj",
         "componentType": "Diode",
-        "designator": "LK4",
+        "designator": "LK6",
         "layer": "bottom",
         "x": -3086.8668,
         "y": 253.4789,
@@ -74480,12 +74480,12 @@
         "voltageUnit": "V",
         "currentUnit": "mA",
         "abbreviation": "LK",
-        "description": "számlapvilágítás, gomb: 4"
+        "description": "számlapvilágítás, gomb: 6"
       },
       {
         "id": "comp-1794935818269-rqkktwq2w",
         "componentType": "Diode",
-        "designator": "LK7",
+        "designator": "LK9",
         "layer": "bottom",
         "x": -2542.505,
         "y": 253.4789,
@@ -74510,12 +74510,12 @@
         "voltageUnit": "V",
         "currentUnit": "mA",
         "abbreviation": "LK",
-        "description": "számlapvilágítás, gomb: 7"
+        "description": "számlapvilágítás, gomb: 9"
       },
       {
         "id": "comp-1794935820940-n9rqeko3f",
         "componentType": "Diode",
-        "designator": "LKKULCS",
+        "designator": "LKDEL",
         "layer": "bottom",
         "x": -1996.4849,
         "y": 253.4789,
@@ -74540,7 +74540,7 @@
           "-",
           "+"
         ],
-        "description": "számlapvilágítás, gomb: kulcs"
+        "description": "számlapvilágítás, gomb: DEL"
       },
       {
         "id": "comp-1794939731700-7c1lshu7k",
@@ -75843,8 +75843,8 @@
     "showPowerLayer": true,
     "showGroundLayer": true,
     "showConnectionsLayer": true,
-    "showTraceCornerDots": true,
-    "showTraceEndDots": true,
+    "showTraceCornerDots": false,
+    "showTraceEndDots": false,
     "componentIconDisplay": "both",
     "netHighlightDimmingLevel": 70,
     "showICPinNumbers": true,
@@ -75852,7 +75852,7 @@
     "showComponentPinNames": true,
     "pinNumberPosition": "upper-right",
     "pinNumberFontSize": 12,
-    "transparency": 0,
+    "transparency": 100,
     "isBottomView": false
   },
   "autoSave": {
@@ -76104,10 +76104,10 @@
     }
   },
   "projectStats": {
-    "sessionCount": 48,
+    "sessionCount": 50,
     "lastPromptDate": null,
     "lastPromptSession": 0,
-    "totalWorkTimeMs": 231720000,
+    "totalWorkTimeMs": 233520000,
     "donatedDate": null,
     "declinedDate": null,
     "bomsGenerated": 4,
