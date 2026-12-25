@@ -9,9 +9,6 @@ fénykép és mérések alapján visszafejtve, átrajzolva, netlist-el.
 
 A repóban ott van a hozzá tartozó digitális lakástelefon, egy régi MKT lakástelefon, az MKT modul és a DP100 kódzár rajza is.
 
-**Saját firmware a központhoz:** a panel PIC16F648A-jára írt nyílt forrású firmware és a gyári működés leírása külön repóban van:
-**[codefon-kispaneles-firmware](https://github.com/nonitex/codefon-kispaneles-firmware)** ([részletek lent](#saját-firmware)).
-
 **Tartalom:** [A központ nyákrajza](#a-központ-nyákrajza) · [Kapcsolási rajz](#kapcsolási-rajz) · [A működés leírása](#a-működés-leírása) ·
 [Saját firmware](#saját-firmware) · [Digitális lakástelefon](#digitális-lakástelefon) · [MKT lakástelefon](#mkt-lakástelefon) ·
 [MKT modul](#mkt-modul) · [DP100 kódzár](#dp100-kódzár) · [Licensz](#licensz)
@@ -40,12 +37,6 @@ percenként ment bele, a régi mentéseket a `history/` mappába teszi). Az alka
   5xx vonalmeghajtó, 6xx vonali vevő, 7xx hang, 8xx proxi, 9xx relék és kapcsok.
 - **Kondenzátorértékek:** az SMD kondik feliratlanok. Fontosabb kondik lemérve, ahol a megjegyzés nem írja, hogy mért vagy
   szkópból becsült, ott az érték csak helykitöltő.
-
-### Saját átalakítás: gépelés a tüskesorról
-
-[A képen](kepek/kapuegyseg_atalakitas.jpg) látszik, hová kell forrasztani az R1000-et
-(2,2 kΩ, átvágott sáv fölött) és az R1001-et (100 kΩ), hogy a tüskesorra kötött ESP32-re épülő kapuegység gépelni tudjon a billentyűzeten
-és lássa a HEF4051 kimenetét.
 
 ## Kapcsolási rajz
 
@@ -123,10 +114,7 @@ Ezzel működnek a régi, analóg MKT lakástelefonok a Codefon központon: a k�
 
 ## DP100 kódzár
 
-<p align="center">
-  <a href="dp100-kodzar/"><img src="kepek/dp100-kodzar_szamlap.webp" height="360" alt="A DP100 kódzár számlapja"></a>
-  <a href="dp100-kodzar/"><img src="kepek/dp100-kodzar_rajz.webp" height="360" alt="A DP100 kódzár nyákrajza"></a>
-</p>
+<p align="center"><a href="kepek/dp100-kodzar_retegek.webp"><img src="kepek/dp100-kodzar_retegek.webp" width="560" alt="A DP100 kódzár rétegenként: számlap, antenna, LED-es oldal, alkatrészoldal, nyákrajz"></a></p>
 
 Önálló digitális kódzár 125 kHz-es kártyaolvasóval (DK2 V1.3, PR.4, PIC16F883), nem a Codefon rendszer része. A [`dp100-kodzar/`](dp100-kodzar/)
 mappában: visszafejtett nyákrajz PCB Tracer projektként, netlista, és a [leírás](dp100-kodzar/README.md) a csatlakozókkal és jumperekkel,

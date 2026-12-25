@@ -20,7 +20,7 @@ A két gyári PDF nem saját anyag, a repó licence nem vonatkozik rájuk.
 
 | Alkatrészoldal | A rajz a PCB Tracerben |
 |:---:|:---:|
-| <a href="../kepek/dp100-kodzar_alkatresz_oldal.webp"><img src="../kepek/dp100-kodzar_alkatresz_oldal.webp" width="400" alt="A DP100 panel alkatrészoldala"></a> | <a href="../kepek/dp100-kodzar_rajz.webp"><img src="../kepek/dp100-kodzar_rajz.webp" width="400" alt="A DP100 nyákrajza az alkatrészoldalon"></a> |
+| <a href="../kepek/dp100-kodzar_alkatresz_oldal.webp"><img src="../kepek/dp100-kodzar_alkatresz_oldal.webp" width="400" alt="A DP100 panel alkatrészoldala"></a> | <a href="../kepek/dp100-kodzar_rajz.webp"><img src="../kepek/dp100-kodzar_rajz.webp" width="400" alt="A DP100 nyákrajza, az alkatrészoldal felől"></a> |
 
 </div>
 
