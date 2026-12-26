@@ -72,7 +72,9 @@ beszerezhető, és gyakran cserélik proxisra). A kettő azonos, kivéve:
   kikapcsolási tüskéjét vágja le. Mindkettő mérve: varisztor.
 - Diódahíd D101–D104 (1N4007): a − ág a **GND**, a + ág a **+15V_RAW** (pufferkondik
   CE101, CE602; 14,95 V nyugalomban, mért 2026.10.17.). A D501 nem a híd része.
-- +15V_RAW → **R101** → a 78M12 (U101) és a 78M05 (U102) bemenete (közös, CE102).
+- +15V_RAW → **L101** szűrőtekercs → a 78M12 (U101) és a 78M05 (U102) bemenete (közös, CE102).
+  Színkódja kék-szürke-fekete-ezüst = 68 µH 10% (az induktivitás nem mért), egyenáramú ellenállása
+  1,3 Ω. (A rajz korábbi változataiban ellenállásként, R101 néven szerepelt.)
   U101 → **+12VDC** (TL074, K902 tekercse, Q902, Q721, a vonalmeghajtó egy része), U102 →
   **+5VDC** (PIC, 4051, EEPROM, LM324, 4094-ek).
 - **U304 (4094) VDD**: az R424-ön (100 Ω, mért: a VDD és az 5 V között 100 Ω, a 12 V felé

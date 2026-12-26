@@ -1,7 +1,7 @@
 {
   "version": 1,
   "fileType": "PCB_REVERSE_ENGINEERING_AUTOSAVE",
-  "savedAt": "2026-12-24T23:51:27.019Z",
+  "savedAt": "2026-12-26T02:29:59.000Z",
   "view": {
     "currentView": "overlay",
     "viewScale": 0.5184,
@@ -68693,8 +68693,8 @@
       },
       {
         "id": "comp-1794925974248-cp5z10m5i",
-        "componentType": "Resistor",
-        "designator": "R101",
+        "componentType": "Inductor",
+        "designator": "L101",
         "layer": "top",
         "x": -3894.0041,
         "y": 1119.223,
@@ -68709,15 +68709,16 @@
         "orientation": 0,
         "flipX": false,
         "flipY": false,
-        "description": "+15V_RAW → stabilizátorok. 1,3 Ω, üzem közben mérve (2026.12.24.): 99,6 Ω terhelés a tüskesor 5 V és GND tüskéje között (5,066 V, 50,9 mA), az R101-en 281,8 mV terhelve és 214,3 mV a terhelés leforrasztása után: 67,5 mV / 50,9 mA = 1,33 Ω. Nyugalomban ~214 mV, ~160 mA (78M12 + 78M05). A korábban leolvasott színkód (kék-szürke-fekete-ezüst, 68 Ω) téves.",
-        "componentDefinitionKey": "Resistors:Standard",
-        "resistorType": "Standard",
+        "description": "Soros szűrőtekercs: +15V_RAW → a 78M12 és a 78M05 bemenete. Színkód kék-szürke-fekete-ezüst = 68 µH 10%; az induktivitás a színkódból, nem mért. Egyenáramú ellenállása 1,3 Ω (üzem közben mérve, 2026.12.24.). Nyugalomban ~214 mV esik rajta, ez ~160 mA (78M12 + 78M05). Korábban ellenállásként, R101 néven szerepelt.",
+        "componentDefinitionKey": "Passive Components:Inductor",
         "resistanceUnit": "Ohm",
-        "powerUnit": "W",
-        "tolerance": "+/-5%",
-        "abbreviation": "R",
+        "tolerance": "+/-10%",
+        "abbreviation": "L",
+        "passiveType": "Inductor",
+        "inductance": "68",
+        "inductanceUnit": "uH",
         "resistance": "1.3",
-        "power": "1/2"
+        "currentUnit": "A"
       },
       {
         "id": "comp-1794926455387-w64cb1ua5",

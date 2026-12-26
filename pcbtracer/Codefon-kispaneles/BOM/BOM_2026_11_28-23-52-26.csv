@@ -60,7 +60,7 @@ Qty,Component Type,Value,Package,Manufacturer,Part Number,Layer,Designators,Note
 11,Resistor,4.7kOhm,,,,top,"R911, R923, R531, R541, R542, R543, R526, R741, R904, R807, R805",régi: R23,
 5,Resistor,43kOhm,,,433,top,"R522, R515, R431, R610, R609",régi: R8,
 4,Resistor,470kOhm,,,,top,"R901, R731, R808, R810",régi: R34,
-1,Resistor,68Ohm,,,,top,R101,régi: R22,
+1,Inductor,68uH,,,,top,L101,"korábban R101, 68 Ohm",
 1,Resistor,8.2kOhm,,,,top,R602,régi: R95,
 1,Resistor,82kOhm,,,823,top,R521,régi: R7,
 2,Resistor,VE09 0500 7K9U,,,VE09 0500 7K9U,top,"RV101, RV901",régi: RV1; 50 V a feliratból (VE09 … 0500) becsülve,

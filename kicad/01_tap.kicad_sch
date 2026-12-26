@@ -9,7 +9,7 @@
 		(date "2026-11-29")
 		(rev "1")
 		(company "Codefon visszafejtés")
-		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_25-00-55-55.json + Codefon-kispaneles_2026_12_25-00-55-55.json")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_26-03-29-59.json + Codefon-kispaneles_2026_12_26-03-29-59.json")
 		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
 		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
 	(lib_symbols
@@ -998,6 +998,116 @@
 							(font
 								(size 1.27 1.27))))))
 			(embedded_fonts no))
+		(symbol "kispaneles:L"
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(property "ki_fp_filters" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(hide yes)))
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
 		(symbol "kispaneles:PWR_FLAG"
 			(power)
 			(pin_numbers
@@ -1069,87 +1179,6 @@
 						(type default))
 					(fill
 						(type none))))
-			(embedded_fonts no))
-		(symbol "kispaneles:R"
-			(pin_numbers
-				(hide yes))
-			(pin_names
-				(offset 0))
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 2.032 0 90)
-				(effects
-					(font
-						(size 1.27 1.27))))
-			(property "Value" "R"
-				(at 0 0 90)
-				(effects
-					(font
-						(size 1.27 1.27))))
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(effects
-					(font
-						(size 1.27 1.27))
-					(hide yes)))
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27))
-					(hide yes)))
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27))
-					(hide yes)))
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27))
-					(hide yes)))
-			(property "ki_fp_filters" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27))
-					(hide yes)))
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
-					(stroke
-						(width 0.254)
-						(type default))
-					(fill
-						(type none))))
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27))))
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)))))
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27))))
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27))))))
 			(embedded_fonts no))
 		(symbol "kispaneles:Varistor"
 			(pin_numbers
@@ -1278,7 +1307,7 @@
 							(font
 								(size 1.27 1.27))))))
 			(embedded_fonts no)))
-	(text "12 V AC a trafóról (J101) → F101 biztosíték, RV101 varisztor → D101–D104 híd → +15V_RAW (CE101 puffer). R101-en át: U101 78M12 → +12VDC, U102 78M05 → +5VDC.\n(Designatorok: 1xx. Proxi nélküli kispanelesről visszafejtve; a csak proxison beültetett alkatrészek Beültetés mezője „proxis”.)"
+	(text "12 V AC a trafóról (J101) → F101 biztosíték, RV101 varisztor → D101–D104 híd → +15V_RAW (CE101 puffer). L101 szűrőtekercsen át: U101 78M12 → +12VDC, U102 78M05 → +5VDC.\n(Designatorok: 1xx. Proxi nélküli kispanelesről visszafejtve; a csak proxison beültetett alkatrészek Beültetés mezője „proxis”.)"
 		(exclude_from_sim no)
 		(at 12.7 12.7 0)
 		(effects
@@ -1818,20 +1847,20 @@
 					(reference "C101")
 					(unit 1)))))
 	(symbol
-		(lib_id "kispaneles:R")
+		(lib_id "kispaneles:L")
 		(at 137.16 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5d353dba-313c-516b-88bf-9eb1dd7933e4")
-		(property "Reference" "R101"
+		(uuid "b5ebd13a-9975-5629-9b65-640da9c93c2c")
+		(property "Reference" "L101"
 			(at 137.16 48.26 270)
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "Value" "1.3"
+		(property "Value" "68uH"
 			(at 137.16 53.34 270)
 			(effects
 				(font
@@ -1848,7 +1877,7 @@
 				(font
 					(size 1.27 1.27))
 				(hide yes)))
-		(property "Description" "+15V_RAW → stabilizátorok. 1,3 Ω, üzem közben mérve (2026.12.24.): 99,6 Ω terhelés a tüskesor 5 V és GND tüskéje között (5,066 V, 50,9 mA), az R101-en 281,8 mV terhelve és 214,3 mV a terhelés leforrasztása után: 67,5 mV / 50,9 mA = 1,33 Ω. Nyugalomban ~214 mV, ~160 mA (78M12 + 78M05). A korábban leolvasott színkód (kék-szürke-fekete-ezüst, 68 Ω) téves."
+		(property "Description" "Soros szűrőtekercs: +15V_RAW → a 78M12 és a 78M05 bemenete. Színkód kék-szürke-fekete-ezüst = 68 µH 10%; az induktivitás a színkódból, nem mért. Egyenáramú ellenállása 1,3 Ω (üzem közben mérve, 2026.12.24.). Nyugalomban ~214 mV esik rajta, ez ~160 mA (78M12 + 78M05). Korábban ellenállásként, R101 néven szerepelt."
 			(at 137.16 50.8 0)
 			(effects
 				(font
@@ -1861,13 +1890,13 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "5c542917-0fec-5dd2-8eba-e27aa15dcfd6"))
+			(uuid "f6799bd1-935f-5841-8f78-f81fe9f15bec"))
 		(pin "2"
-			(uuid "df651307-a80b-5bc6-9b2b-ee8ae1f39b94"))
+			(uuid "76370e68-ceb0-53c7-8628-35a378769ce3"))
 		(instances
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613/d17d9fac-e57c-54ac-a028-ec16d7df838e"
-					(reference "R101")
+					(reference "L101")
 					(unit 1)))))
 	(symbol
 		(lib_id "kispaneles:78M12")

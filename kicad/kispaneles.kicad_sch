@@ -9,7 +9,7 @@
 		(date "2026-11-29")
 		(rev "1")
 		(company "Codefon visszafejtés")
-		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_25-00-55-55.json + Codefon-kispaneles_2026_12_25-00-55-55.json")
+		(comment 1 "forrás: Codefon-kispaneles_netlist_2026_12_26-03-29-59.json + Codefon-kispaneles_2026_12_26-03-29-59.json")
 		(comment 2 "Rajzolt panel: proxi nélküli kispaneles (a proxis alkatrészek is, Beültetés mező)")
 		(comment 3 "Generálva: kicad/kispaneles/gen/gen.py – a javítást ott kell végezni"))
 	(lib_symbols)
@@ -51,7 +51,7 @@
 			(project "kispaneles"
 				(path "/b62210f2-b419-587c-a476-23089b943613"
 					(page "2")))))
-	(text "12 V AC a trafóról (J101) → F101 biztosíték, RV101 varisztor → D101–D104 híd → +15V_RAW\n(CE101 puffer). R101-en át: U101 78M12 → +12VDC, U102 78M05 → +5VDC."
+	(text "12 V AC a trafóról (J101) → F101 biztosíték, RV101 varisztor → D101–D104 híd → +15V_RAW\n(CE101 puffer). L101 szűrőtekercsen át: U101 78M12 → +12VDC, U102 78M05 → +5VDC."
 		(exclude_from_sim no)
 		(at 15.24 78.74 0)
 		(effects
