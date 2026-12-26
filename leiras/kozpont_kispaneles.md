@@ -75,6 +75,10 @@ beszerezhető, és gyakran cserélik proxisra). A kettő azonos, kivéve:
 - +15V_RAW → **L101** szűrőtekercs → a 78M12 (U101) és a 78M05 (U102) bemenete (közös, CE102).
   Színkódja kék-szürke-fekete-ezüst = 68 µH 10% (az induktivitás nem mért), egyenáramú ellenállása
   1,3 Ω. (A rajz korábbi változataiban ellenállásként, R101 néven szerepelt.)
+  Szerepe (a kapcsolásból következtetve): a CE102-vel LC-zavarszűrő, törésponti frekvenciája számolva
+  kb. 2 kHz. A gyors tüskéket (hálózat, relék, zár) távol tartja a stabilizátoroktól, visszafelé a
+  PIC, a kijelző és a proxi zaját a +15V_RAW-tól, amelyről a vonalmeghajtó (a hang) is jár. A
+  100 Hz-es hullámosságot nem szűri, azt a CE101 és a stabilizátorok simítják.
   U101 → **+12VDC** (TL074, K902 tekercse, Q902, Q721, a vonalmeghajtó egy része), U102 →
   **+5VDC** (PIC, 4051, EEPROM, LM324, 4094-ek).
 - **U304 (4094) VDD**: az R424-ön (100 Ω, mért: a VDD és az 5 V között 100 Ω, a 12 V felé
